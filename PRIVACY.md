@@ -15,14 +15,16 @@ There is no Aether account and no Aether server that collects data. We don’t r
 
 | Where | Why | Can you turn it off |
 |---|---|---|
-| GitHub (`github.com`, `github.io`, `githubusercontent.com`) | Aether Hub looks for updates and downloads them. GitHub sees your IP address, like any website | Yes, in Aether Hub |
+| GitHub (`github.com`, `github.io`, `githubusercontent.com`) | Aether Hub looks for updates and downloads them. GitHub sees your IP address and which file is requested, so also which program you install | Yes, in Aether Hub |
 | `easylist.to`, `cdn.jsdelivr.net`, `secure.fanboy.co.nz`, `ublockorigin.github.io` | Fresh filter lists for the ad blocker | Yes, by turning those lists off |
 | `update.googleapis.com`, `*.gvt1.com` | Chromium component updates, such as revoked certificates. The first one can include a small part of Chromium’s on-device AI model | No |
 | `clients2.google.com` | Extension updates, and the exact time, which the browser needs to check certificates | No |
 | `safebrowsing.googleapis.com` | An attempt to get lists of dangerous sites. Google refuses it because Aether has no key | No |
 | `translate.googleapis.com` | The list of languages for translation, without any page text | No |
 
-These requests to Google come from Chromium. We have removed some of them, such as sign-in to a Google account, form data sent to Google’s autofill server, and connections to Google before you choose a search engine. The rest are listed above.
+**If you use a proxy in a profile:** Aether Hub is a separate program and doesn’t use it. It connects the way Windows is set up, so GitHub sees your real address. Hub sends no cookies, no identifiers and no list of your programs.
+
+The requests to Google come from Chromium. We have removed some of them, such as sign-in to a Google account, form data sent to Google’s autofill server, and connections to Google before you choose a search engine. The rest are listed above.
 
 **What follows from this:** Aether doesn’t warn about phishing sites and dangerous downloads the way Chrome does. It does warn you when you type a saved password on a lookalike site.
 
