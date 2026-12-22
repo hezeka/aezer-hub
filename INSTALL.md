@@ -36,6 +36,6 @@ Aether Hub, installed together with the browser, checks for updates when the bro
 
 ## Uninstalling
 
-**Settings → Apps → Installed apps → Aether → Uninstall.** A window will offer to delete your browsing data too. Aether Hub, Aether Shot and Aether Duet are separate entries in the same list.
+**Settings → Apps → Installed apps → Aether → Uninstall.** A window opens with a checkbox: tick it to delete your browsing data too. Aether Hub, Aether Shot and Aether Duet are separate entries in the same list.
 
-If you don’t tick that box, your tabs, history and sign-ins stay on the disk. Data from Vault, Shot and Duet always stays. To erase everything, delete the folder `%LOCALAPPDATA%\Aether`. **Your passwords and documents in Aether Vault are there too, and they can’t be recovered.** Aether Duet keeps its API keys in Windows Credential Manager under names that start with `Aether/Duet`.
+Without the tick, your tabs, history and sign-ins stay on the disk. Data from Vault, Shot and Duet always stays. To erase everything, delete the folder `%LOCALAPPDATA%\Aether`. **Your passwords and documents in Aether Vault are there too, and they can’t be recovered.** Aether Duet keeps its API keys in Windows Credential Manager under names that start with `Aether/Duet`.
