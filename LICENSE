@@ -28,9 +28,9 @@ Aether, Aether Shot и Aether Duet (дальше — «программы»), а
    Внутри программ есть компоненты других авторов: Chromium, FFmpeg, uBlock Origin и
    другие. На них действуют их собственные лицензии, перечень — в THIRD-PARTY.md.
    Если такая лицензия даёт больше прав, чем эта, действует она. В частности, FFmpeg
-   и части движка Blink распространяются по LGPL: их можно изменять для себя и ради
-   этого, а также для отладки таких изменений, изучать программу, в которую они
-   входят. Мы не владеем этими компонентами.
+   и части движка Blink распространяются по LGPL версии 2.1. Поэтому программу, в
+   которую они входят, можно изменять для себя и разбирать, чтобы отладить такие
+   изменения. Мы не владеем этими компонентами.
 
    Не действует пункт 2 и там, где закон прямо разрешает то, что он запрещает.
 
@@ -78,9 +78,9 @@ this repository. By downloading or installing the programs you agree to it.
    and others. Those components are covered by their own licenses, listed in
    THIRD-PARTY.md. Where such a license gives you more rights than this one, it
    prevails. In particular, FFmpeg and parts of the Blink engine are distributed under
-   the LGPL: you may modify them for your own use and, for that purpose and for
-   debugging such modifications, reverse engineer the program that contains them. We do
-   not own these components.
+   the LGPL version 2.1. You may therefore modify the program that contains them for
+   your own use and reverse engineer it to debug such modifications. We do not own
+   these components.
 
    Section 2 also does not apply where the law expressly permits what it prohibits.
 

@@ -2,7 +2,7 @@ English · [Русский](INSTALL.ru.md)
 
 # Installing Aether
 
-You need 64-bit Windows 10 or 11. Aether installs for your account only and doesn’t need administrator rights.
+You need 64-bit Windows 10 or 11. Aether installs just for you, without administrator rights. If you choose to install it for all users, Windows asks for permission.
 
 ## The Windows warning
 
@@ -25,12 +25,17 @@ Get-FileHash .\AetherSetup.exe
 
 Compare the result with the SHA-256 on the [release page](https://github.com/hezeka/aether-hub/releases/latest). If even one character differs, delete the file and [tell us](https://github.com/hezeka/aether-hub/issues/new/choose).
 
+## What turns on right away
+
+- **Aether Vault** starts with Windows, shows an icon in the notification area and keeps your clipboard history, which opens with Win + V instead of the Windows one. You can turn each of these off in Vault’s settings.
+- **Aether Shot**, unless you untick it in the installer, also starts with Windows and takes over the PrtSc key. You can change both in its settings.
+
 ## Updates
 
 Aether Hub, installed together with the browser, checks for updates when the browser is running, at most once every six hours. A new version waits until you restart the browser. You can turn updates off in Hub.
 
 ## Uninstalling
 
-**Settings → Apps → Installed apps → Aether → Uninstall.** Windows will ask whether to delete your browsing data too. Aether Hub, Aether Shot and Aether Duet are separate entries in the same list.
+**Settings → Apps → Installed apps → Aether → Uninstall.** A window will offer to delete your browsing data too. Aether Hub, Aether Shot and Aether Duet are separate entries in the same list.
 
-Uninstalling keeps your saved data. To erase it, delete the folder `%LOCALAPPDATA%\Aether`. **Your passwords and documents in Aether Vault are there too, and they can’t be recovered.** Aether Duet keeps its API keys in Windows Credential Manager under names that start with `Aether/Duet`.
+If you don’t tick that box, your tabs, history and sign-ins stay on the disk. Data from Vault, Shot and Duet always stays. To erase everything, delete the folder `%LOCALAPPDATA%\Aether`. **Your passwords and documents in Aether Vault are there too, and they can’t be recovered.** Aether Duet keeps its API keys in Windows Credential Manager under names that start with `Aether/Duet`.

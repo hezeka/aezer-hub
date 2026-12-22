@@ -79,7 +79,7 @@ Prism asks which profile or browser to open a link in, and remembers your answer
 </picture>
 </p>
 
-Tick them in the installer, or add them later in Aether Hub, which also keeps everything up to date.
+The installer offers both: Aether Shot is already ticked, Aether Duet isn’t. You can add them later in Aether Hub, which also keeps everything up to date.
 
 ## Good to know first
 
