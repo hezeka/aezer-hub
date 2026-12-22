@@ -1,0 +1,38 @@
+name: Something isn’t working · Что-то не работает
+description: A crash, an error or something that looks wrong · Сбой, ошибка или что-то выглядит не так
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Everyone can see this. Please leave out passwords, proxy addresses and personal data, and check your screenshots.
+
+        Это увидят все. Не пишите сюда пароли, адреса прокси и личные данные, проверьте и снимки экрана.
+  - type: dropdown
+    id: program
+    attributes:
+      label: Program · Программа
+      options: [Aether (browser · браузер), Aether Hub, Aether Vault, Prism · Призма, Calculator · Калькулятор, Aether Shot, Aether Duet, Installer · Установщик]
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version · Версия
+      description: In the browser, Settings → About. For other programs, Aether Hub · В браузере — «Настройки → О браузере», у остальных программ — в Aether Hub
+      placeholder: 159.0.8154.1001
+    validations:
+      required: true
+  - type: dropdown
+    id: windows
+    attributes:
+      label: Windows
+      options: [Windows 11, Windows 10]
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened and how to repeat it · Что случилось и как это повторить
+      description: Step by step. What did you expect instead? · По шагам. А что должно было произойти?
+    validations:
+      required: true

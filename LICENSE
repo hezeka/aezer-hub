@@ -1,0 +1,98 @@
+Aether: лицензия на использование программ
+==========================================
+
+Copyright (c) 2026 hezeka («The Aether Authors»)
+
+Эта лицензия относится к Aether, Aether Hub, Aether Vault, Aether Prism, калькулятору
+Aether, Aether Shot и Aether Duet (дальше — «программы»), а также к текстам и
+картинкам этого репозитория. Скачивая или устанавливая программы, вы соглашаетесь
+с ней.
+
+1. Что можно
+
+   - Бесплатно скачивать программы и пользоваться ими, дома и на работе, на любом
+     числе компьютеров.
+   - Делиться ссылкой на этот репозиторий, показывать программы и рассказывать о них,
+     в том числе за деньги: в обзорах, статьях и видео.
+
+2. Чего нельзя
+
+   - Продавать программы и доступ к ним или включать их в платный продукт.
+   - Выдавать их за свои, менять название, значки и сведения об авторе.
+   - Изменять программы и распространять изменённые.
+   - Разбирать их на части: декомпилировать, дизассемблировать, восстанавливать
+     исходный код.
+
+3. Когда пункт 2 не действует
+
+   Внутри программ есть компоненты других авторов: Chromium, FFmpeg, uBlock Origin и
+   другие. На них действуют их собственные лицензии, перечень — в THIRD-PARTY.md.
+   Если такая лицензия даёт больше прав, чем эта, действует она. В частности, FFmpeg
+   и части движка Blink распространяются по LGPL: их можно изменять для себя и ради
+   этого, а также для отладки таких изменений, изучать программу, в которую они
+   входят. Мы не владеем этими компонентами.
+
+   Не действует пункт 2 и там, где закон прямо разрешает то, что он запрещает.
+
+4. Без гарантий
+
+   Программы предоставляются «как есть», без каких-либо гарантий. В той мере, в какой
+   это допускает закон, авторы не отвечают за ущерб от их использования, включая
+   потерю данных. Делайте резервные копии важного.
+
+5. Если условия нарушены
+
+   Права по этой лицензии прекращаются, и программы нужно удалить. Данные, которые вы
+   в них создали, остаются вашими.
+
+Если русский и английский тексты расходятся, верен русский.
+
+------------------------------------------------------------------------------
+
+Aether Software License
+=======================
+
+Copyright (c) 2026 hezeka ("The Aether Authors")
+
+This license covers Aether, Aether Hub, Aether Vault, Aether Prism, the Aether
+calculator, Aether Shot and Aether Duet (the "programs"), and the texts and pictures in
+this repository. By downloading or installing the programs you agree to it.
+
+1. You may
+
+   - Download and use the programs free of charge, at home and at work, on any number
+     of computers.
+   - Share links to this repository, show the programs and talk about them, including
+     in paid reviews, articles and videos.
+
+2. You may not
+
+   - Sell the programs or access to them, or include them in a paid product.
+   - Present them as your own, or change their name, icons or author information.
+   - Modify the programs or distribute modified versions.
+   - Take them apart: decompile, disassemble or reverse engineer them.
+
+3. When section 2 does not apply
+
+   The programs contain components by other authors: Chromium, FFmpeg, uBlock Origin
+   and others. Those components are covered by their own licenses, listed in
+   THIRD-PARTY.md. Where such a license gives you more rights than this one, it
+   prevails. In particular, FFmpeg and parts of the Blink engine are distributed under
+   the LGPL: you may modify them for your own use and, for that purpose and for
+   debugging such modifications, reverse engineer the program that contains them. We do
+   not own these components.
+
+   Section 2 also does not apply where the law expressly permits what it prohibits.
+
+4. No warranty
+
+   The programs are provided "as is", without warranty of any kind. To the extent
+   permitted by law, the authors are not liable for any damage arising from their use,
+   including loss of data. Back up what matters to you.
+
+5. If you break these terms
+
+   Your rights under this license end and you must delete the programs. The data you
+   created with them remains yours.
+
+If the Russian and English texts differ, the Russian text prevails.

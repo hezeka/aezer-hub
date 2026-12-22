@@ -1,0 +1,45 @@
+English · [Русский](PRIVACY.ru.md)
+
+# What goes online and what doesn’t
+
+There is no Aether account and no Aether server that collects data. We don’t receive usage statistics or crash reports: crash reports stay on your disk.
+
+## Stays on your computer
+
+- Passwords, cards, documents and pinned clipboard items: encrypted in Aether Vault.
+- Clipboard history: in memory only, gone when you sign out of Windows.
+- Text you type into forms, saved so you don’t lose it: encrypted, for 24 hours by default. Passwords and card numbers are never saved this way.
+- Text of the pages you translate: the translation runs on your computer.
+
+## Aether connects to these on its own
+
+| Where | Why | Can you turn it off |
+|---|---|---|
+| GitHub (`github.com`, `github.io`, `githubusercontent.com`) | Aether Hub looks for updates and downloads them. GitHub sees your IP address, like any website | Yes, in Aether Hub |
+| `easylist.to`, `cdn.jsdelivr.net`, `secure.fanboy.co.nz`, `ublockorigin.github.io` | Fresh filter lists for the ad blocker | Yes, by turning those lists off |
+| `update.googleapis.com`, `*.gvt1.com` | Chromium component updates, such as revoked certificates. The first one can include a small part of Chromium’s on-device AI model | No |
+| `clients2.google.com` | Extension updates, and the exact time, which the browser needs to check certificates | No |
+| `safebrowsing.googleapis.com` | An attempt to get lists of dangerous sites. Google refuses it because Aether has no key | No |
+| `translate.googleapis.com` | The list of languages for translation, without any page text | No |
+
+These requests to Google come from Chromium. We have removed some of them, such as sign-in to a Google account, form data sent to Google’s autofill server, and connections to Google before you choose a search engine. The rest are listed above.
+
+**What follows from this:** Aether doesn’t warn about phishing sites and dangerous downloads the way Chrome does. It does warn you when you type a saved password on a lookalike site.
+
+## Only if you turn it on or use it
+
+- **Search suggestions** go to the search engine you choose.
+- **Page translation** downloads a language model from Mozilla’s storage on `storage.googleapis.com`.
+- **Cloud translation** sends page text to Google. It’s off by default.
+- **Weather on the new tab** sends the city’s coordinates to `open-meteo.com`.
+- **Location “by IP address”** for a profile asks `ipinfo.io`.
+- **Aether Shot** sends screenshots only to an address you enter in its settings. There is none by default.
+- **Aether Duet** sends the text and pictures you translate to the AI provider whose key you entered. Their privacy policy applies.
+
+## Extensions from other programs
+
+Aether reads the same place in the Windows registry as Chrome does. If a program has registered its extension there, Aether may download it and ask you whether to enable it.
+
+## How we know
+
+We recorded the browser’s network activity on a clean profile in December 2026 and compared it with the code. That isn’t an independent audit. If you see a connection that isn’t listed here, [tell us](https://github.com/hezeka/aether-hub/issues/new/choose).
