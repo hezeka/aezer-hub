@@ -20,6 +20,8 @@ Aether построен на труде многих людей. Их части
 | [flag-icons](https://github.com/lipis/flag-icons) | [MIT](licenses/MIT-flag-icons.txt) | |
 | [Simple Icons](https://simpleicons.org/): search engine logos · знаки поисковых систем | CC0 1.0 | The logos are trademarks of their owners · Знаки принадлежат их владельцам |
 
+Countries by IP address come from [api.country.is](https://country.is/), which uses GeoLite2 data created by [MaxMind](https://www.maxmind.com) and Cloudflare. · Страну по IP-адресу сообщает [api.country.is](https://country.is/) по данным GeoLite2 от [MaxMind](https://www.maxmind.com) и Cloudflare.
+
 ## In Aether Shot and Aether Duet · В Aether Shot и Aether Duet
 
 | Part · Часть | License · Лицензия |

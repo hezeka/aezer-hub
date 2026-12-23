@@ -34,7 +34,8 @@ The requests to Google come from Chromium. We have removed some of them, such as
 - **Page translation** downloads a language model from Mozilla’s storage on `storage.googleapis.com`.
 - **Cloud translation** sends page text to Google. It’s off by default.
 - **Weather on the new tab** sends the city’s coordinates to `open-meteo.com`.
-- **Location “by IP address”** for a profile asks `ipinfo.io`.
+- **A proxy’s country** comes from `api.country.is` when you add, edit or check the proxy. The request goes through that proxy, so the service sees its address, not yours.
+- **Location “by IP address”** for a profile asks the same service for the country, city and time zone. If the profile has no proxy, the service sees your address. Its [website](https://country.is/) says requests aren’t logged.
 - **Aether Shot** sends screenshots only to an address you enter in its settings. There is none by default.
 - **Aether Duet** sends the text and pictures you translate to the AI provider whose key you entered. Their privacy policy applies.
 
