@@ -44,4 +44,4 @@ Aether reads the same place in the Windows registry as Chrome does. If a program
 
 ## How we know
 
-On December 17, 2026 we recorded the network activity of a test build based on Chromium 158, on a clean profile, and later compared the list with the code of the current version. We haven’t repeated the recording since. That isn’t an independent audit. If you see a connection that isn’t listed here, [tell us](https://github.com/hezeka/aether-hub/issues/new/choose).
+On December 17, 2026 we recorded the network activity of a test build based on Chromium 158, on a clean profile, and later compared the list with the code of the current version. We haven’t repeated the recording since. That isn’t an independent audit. If you see a connection that isn’t listed here, [tell us](https://github.com/hezeka/aezer-hub/issues/new/choose).

@@ -8,7 +8,7 @@ English · [Русский](README.ru.md)
 
 A Chromium browser for Windows where every profile is a browser of its own.
 
-<a href="https://github.com/hezeka/aether-hub/releases/latest/download/AetherSetup.exe"><img src="assets/download-en.webp" height="48" alt="Download Aether"></a>
+<a href="https://github.com/hezeka/aezer-hub/releases/latest/download/AetherSetup.exe"><img src="assets/download-en.webp" height="48" alt="Download Aether"></a>
 <br><br>
 <sub>Free · Windows 10 and 11, 64-bit · about 200 MB · [Before you install](INSTALL.md)</sub>
 <br><br>
@@ -87,4 +87,4 @@ The installer offers both: Aether Shot is already ticked, Aether Duet isn’t. Y
 - **Aether doesn’t warn about dangerous sites and downloads the way Chrome does.** That service from Google doesn’t work here. [What goes online and what doesn’t](PRIVACY.md)
 - **Aether is free, but its code is closed.** [License](LICENSE) · [Open-source parts](THIRD-PARTY.md)
 
-Something not working? [Open an issue](https://github.com/hezeka/aether-hub/issues/new/choose). Found a security problem? [Report it privately](SECURITY.md).
+Something not working? [Open an issue](https://github.com/hezeka/aezer-hub/issues/new/choose). Found a security problem? [Report it privately](SECURITY.md).

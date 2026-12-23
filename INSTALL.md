@@ -23,7 +23,7 @@ Open PowerShell in the folder with the file and run:
 Get-FileHash .\AetherSetup.exe
 ```
 
-Compare the result with the SHA-256 on the [release page](https://github.com/hezeka/aether-hub/releases/latest). If even one character differs, delete the file and [tell us](https://github.com/hezeka/aether-hub/issues/new/choose).
+Compare the result with the SHA-256 on the [release page](https://github.com/hezeka/aezer-hub/releases/latest). If even one character differs, delete the file and [tell us](https://github.com/hezeka/aezer-hub/issues/new/choose).
 
 ## What turns on right away
 

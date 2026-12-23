@@ -23,7 +23,7 @@
 Get-FileHash .\AetherSetup.exe
 ```
 
-Сравните результат с SHA-256 на [странице выпуска](https://github.com/hezeka/aether-hub/releases/latest). Если не сходится хотя бы один знак, удалите файл и [напишите нам](https://github.com/hezeka/aether-hub/issues/new/choose).
+Сравните результат с SHA-256 на [странице выпуска](https://github.com/hezeka/aezer-hub/releases/latest). Если не сходится хотя бы один знак, удалите файл и [напишите нам](https://github.com/hezeka/aezer-hub/issues/new/choose).
 
 ## Что включится сразу
 

@@ -8,7 +8,7 @@
 
 Браузер на Chromium для Windows, где каждый профиль — отдельный браузер.
 
-<a href="https://github.com/hezeka/aether-hub/releases/latest/download/AetherSetup.exe"><img src="assets/download-ru.webp" height="48" alt="Скачать Aether"></a>
+<a href="https://github.com/hezeka/aezer-hub/releases/latest/download/AetherSetup.exe"><img src="assets/download-ru.webp" height="48" alt="Скачать Aether"></a>
 <br><br>
 <sub>Бесплатно · Windows 10 и 11, 64-разрядная · около 200 МБ · [Перед установкой](INSTALL.ru.md)</sub>
 <br><br>
@@ -87,4 +87,4 @@ Aether Vault хранит пароли и документы зашифрова�
 - **Aether не предупреждает об опасных сайтах и загрузках, как Chrome.** Эта служба Google здесь не работает. [Что уходит в сеть, а что нет](PRIVACY.ru.md)
 - **Aether бесплатный, но код его закрыт.** [Лицензия](LICENSE) · [Открытые компоненты](THIRD-PARTY.md)
 
-Что-то не работает? [Напишите нам](https://github.com/hezeka/aether-hub/issues/new/choose). Нашли уязвимость? [Сообщите о ней закрыто](SECURITY.md).
+Что-то не работает? [Напишите нам](https://github.com/hezeka/aezer-hub/issues/new/choose). Нашли уязвимость? [Сообщите о ней закрыто](SECURITY.md).
