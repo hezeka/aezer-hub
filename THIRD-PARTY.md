@@ -19,8 +19,7 @@ Aether построен на труде многих людей. Их части
 | [Lucide](https://lucide.dev/) icons · значки | [ISC](licenses/ISC-lucide.txt) | |
 | [flag-icons](https://github.com/lipis/flag-icons) | [MIT](licenses/MIT-flag-icons.txt) | |
 | [Simple Icons](https://simpleicons.org/): search engine and Telegram logos · знаки поисковых систем и Telegram | CC0 1.0 | The logos are trademarks of their owners · Знаки принадлежат их владельцам |
-| [gilbarbara/logos](https://github.com/gilbarbara/logos): Chrome, Edge, Firefox, Opera logos · знаки Chrome, Edge, Firefox, Opera | CC0 1.0 | Same · То же |
-| [Yandex Browser logo](https://commons.wikimedia.org/wiki/File:Yandex_Browser_icon.svg) and [Yandex letter](https://commons.wikimedia.org/wiki/File:Yandex_icon.svg) · знак Яндекс Браузера и буква Яндекса | Public domain · Общественное достояние | Trademarks of Yandex, from Wikimedia Commons · Товарные знаки Яндекса, взяты с Wikimedia Commons |
+| [Yandex letter](https://commons.wikimedia.org/wiki/File:Yandex_icon.svg) in search engine logos · буква Яндекса среди знаков поисковых систем | Public domain · Общественное достояние | Trademark of Yandex, from Wikimedia Commons · Товарный знак Яндекса, взят с Wikimedia Commons |
 
 Countries by IP address come from the [api.country.is](https://country.is/) service, which uses Cloudflare and GeoLite2 data. This product includes GeoLite2 data created by MaxMind, available from https://www.maxmind.com. · Страну по IP-адресу сообщает сервис [api.country.is](https://country.is/) по данным Cloudflare и GeoLite2, созданным [MaxMind](https://www.maxmind.com).
 
