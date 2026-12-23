@@ -83,8 +83,10 @@ The installer offers both: Aether Shot is already ticked, Aether Duet isn’t. Y
 
 ## Good to know first
 
-- **Windows will warn you about the installer.** It isn’t signed yet. [What you’ll see and how to check the file](INSTALL.md)
+- **Windows will warn you about the installer.** It isn’t signed yet, and with Smart App Control on, Aether won’t install at all. [What you’ll see and how to check the file](INSTALL.md)
 - **Aether doesn’t warn about dangerous sites and downloads the way Chrome does.** That service from Google doesn’t work here. [What goes online and what doesn’t](PRIVACY.md)
 - **Aether is free, but its code is closed.** [License](LICENSE) · [Open-source parts](THIRD-PARTY.md)
+
+**What’s new:** [Aether](changes/aether.md) · [Vault](changes/vault.md) · [Prism](changes/prism.md) · [Calculator](changes/calc.md) · [Shot](changes/shot.md) · [Duet](changes/duet.md) · [Hub](changes/hub.md)
 
 Something not working? [Open an issue](https://github.com/hezeka/aezer-hub/issues/new/choose). Found a security problem? [Report it privately](SECURITY.md).

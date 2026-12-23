@@ -83,8 +83,10 @@ Aether Vault хранит пароли и документы зашифрова�
 
 ## Что стоит знать заранее
 
-- **Windows предупредит об установщике.** Он пока не подписан. [Что вы увидите и как проверить файл](INSTALL.ru.md)
+- **Windows предупредит об установщике.** Он пока не подписан, а с включённым Smart App Control Aether не установится совсем. [Что вы увидите и как проверить файл](INSTALL.ru.md)
 - **Aether не предупреждает об опасных сайтах и загрузках, как Chrome.** Эта служба Google здесь не работает. [Что уходит в сеть, а что нет](PRIVACY.ru.md)
 - **Aether бесплатный, но код его закрыт.** [Лицензия](LICENSE) · [Открытые компоненты](THIRD-PARTY.md)
+
+**Что нового:** [Aether](changes/aether.md#русский) · [Vault](changes/vault.md#русский) · [Призма](changes/prism.md#русский) · [Калькулятор](changes/calc.md#русский) · [Shot](changes/shot.md#русский) · [Duet](changes/duet.md#русский) · [Hub](changes/hub.md#русский)
 
 Что-то не работает? [Напишите нам](https://github.com/hezeka/aezer-hub/issues/new/choose). Нашли уязвимость? [Сообщите о ней закрыто](SECURITY.md).
