@@ -20,7 +20,7 @@ Aether построен на труде многих людей. Их части
 | [flag-icons](https://github.com/lipis/flag-icons) | [MIT](licenses/MIT-flag-icons.txt) | |
 | [Simple Icons](https://simpleicons.org/): search engine logos · знаки поисковых систем | CC0 1.0 | The logos are trademarks of their owners · Знаки принадлежат их владельцам |
 
-Countries by IP address come from [api.country.is](https://country.is/), which uses GeoLite2 data created by [MaxMind](https://www.maxmind.com) and Cloudflare. · Страну по IP-адресу сообщает [api.country.is](https://country.is/) по данным GeoLite2 от [MaxMind](https://www.maxmind.com) и Cloudflare.
+Countries by IP address come from the [api.country.is](https://country.is/) service, which uses Cloudflare and GeoLite2 data. This product includes GeoLite2 data created by MaxMind, available from https://www.maxmind.com. · Страну по IP-адресу сообщает сервис [api.country.is](https://country.is/) по данным Cloudflare и GeoLite2, созданным [MaxMind](https://www.maxmind.com).
 
 ## In Aether Shot and Aether Duet · В Aether Shot и Aether Duet
 
@@ -250,8 +250,11 @@ Used unmodified. License texts are in [`licenses/rust-crates.txt`](licenses/rust
 | [rusqlite](https://crates.io/crates/rusqlite/0.40.2) | 0.40.2 | MIT | Aether |
 | [rustc-hash](https://crates.io/crates/rustc-hash/2.1.3) | 2.1.3 | Apache-2.0 OR MIT | Aether, Aether Duet |
 | [rustls](https://crates.io/crates/rustls/0.23.46) | 0.23.46 | Apache-2.0 OR ISC OR MIT | Aether Duet |
+| [rustls](https://crates.io/crates/rustls/0.23.49) | 0.23.49 | Apache-2.0 OR ISC OR MIT | Aether |
 | [rustls-pki-types](https://crates.io/crates/rustls-pki-types/1.15.1) | 1.15.1 | MIT OR Apache-2.0 | Aether Duet |
+| [rustls-pki-types](https://crates.io/crates/rustls-pki-types/1.16.0) | 1.16.0 | MIT OR Apache-2.0 | Aether |
 | [rustls-webpki](https://crates.io/crates/rustls-webpki/0.103.16) | 0.103.16 | ISC | Aether Duet |
+| [rustls-webpki](https://crates.io/crates/rustls-webpki/0.103.17) | 0.103.17 | ISC | Aether |
 | [ryu](https://crates.io/crates/ryu/1.0.23) | 1.0.23 | Apache-2.0 OR BSL-1.0 | Aether, Aether Duet |
 | [same-file](https://crates.io/crates/same-file/1.0.6) | 1.0.6 | Unlicense/MIT | Aether Duet |
 | [schannel](https://crates.io/crates/schannel/0.1.30) | 0.1.30 | MIT | Aether Duet |
@@ -336,6 +339,7 @@ Used unmodified. License texts are in [`licenses/rust-crates.txt`](licenses/rust
 | [want](https://crates.io/crates/want/0.3.2) | 0.3.2 | MIT | Aether Duet |
 | [web-time](https://crates.io/crates/web-time/1.1.0) | 1.1.0 | MIT OR Apache-2.0 | Aether Duet |
 | [web_atoms](https://crates.io/crates/web_atoms/0.2.6) | 0.2.6 | MIT OR Apache-2.0 | Aether Duet |
+| [webpki-roots](https://crates.io/crates/webpki-roots/1.0.12) | 1.0.12 | CDLA-Permissive-2.0 | Aether |
 | [webview2-com](https://crates.io/crates/webview2-com/0.39.1) | 0.39.1 | MIT | Aether Duet |
 | [webview2-com-sys](https://crates.io/crates/webview2-com-sys/0.39.1) | 0.39.1 | MIT | Aether Duet |
 | [winapi-util](https://crates.io/crates/winapi-util/0.1.11) | 0.1.11 | Unlicense OR MIT | Aether Duet |
