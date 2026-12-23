@@ -25,6 +25,10 @@ Get-FileHash .\AetherSetup.exe
 
 Compare the result with the SHA-256 on the [release page](https://github.com/hezeka/aezer-hub/releases/latest). If even one character differs, delete the file and [tell us](https://github.com/hezeka/aezer-hub/issues/new/choose).
 
+## What won’t play
+
+Netflix, Spotify, Kinopoisk and Okko need copy protection that Aether doesn’t have. Use another browser for them. Regular video plays.
+
 ## What turns on right away
 
 - **Aether Vault** starts with Windows, shows an icon in the notification area and keeps your clipboard history, which opens with Win + V instead of the Windows one. You can turn each of these off in Vault’s settings.

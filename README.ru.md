@@ -85,6 +85,7 @@ Aether Vault хранит пароли и документы зашифрова�
 
 - **Windows предупредит об установщике.** Он пока не подписан, а с включённым Smart App Control Aether не установится совсем. [Что вы увидите и как проверить файл](INSTALL.ru.md)
 - **Aether не предупреждает об опасных сайтах и загрузках, как Chrome.** Эта служба Google здесь не работает. [Что уходит в сеть, а что нет](PRIVACY.ru.md)
+- **Кинопоиск, Okko, Netflix и Spotify в Aether не играют.** Для них нужен другой браузер. Обычное видео играет.
 - **Aether бесплатный, но код его закрыт.** [Лицензия](LICENSE) · [Открытые компоненты](THIRD-PARTY.md)
 
 **Что нового:** [Aether](changes/aether.md#русский) · [Vault](changes/vault.md#русский) · [Призма](changes/prism.md#русский) · [Калькулятор](changes/calc.md#русский) · [Shot](changes/shot.md#русский) · [Duet](changes/duet.md#русский) · [Hub](changes/hub.md#русский)
