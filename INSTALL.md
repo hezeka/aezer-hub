@@ -38,6 +38,8 @@ Netflix, Spotify, Kinopoisk and Okko need copy protection that Aether doesn’t 
 - **Aether Vault** starts with Windows, shows an icon in the notification area and keeps your clipboard history, which opens with Win + V instead of the Windows one. You can turn each of these off in Vault’s settings.
 - **Aether Shot**, unless you untick it in the installer, also starts with Windows and takes over the PrtSc key. You can change both in its settings.
 
+Aether Duet needs a Windows component called WebView2. Windows 11 includes it, and Windows 10 usually gets it with updates. If Duet says “Could not find the WebView2 Runtime”, install it [from Microsoft](https://developer.microsoft.com/microsoft-edge/webview2/).
+
 ## Updates
 
 Aether Hub, installed together with the browser, checks for updates when the browser is running, at most once every six hours. A new version waits until you restart the browser. You can turn updates off in Hub.

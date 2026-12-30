@@ -14,7 +14,7 @@
 <!-- release
 <a href="https://github.com/hezeka/aezer-hub/releases/latest/download/AetherSetup.exe"><img src="assets/download-ru.webp" height="48" alt="Скачать Aether"></a>
 <br><br>
-<sub>Бесплатно · Windows 10 и 11, 64-разрядная · около 200 МБ · [Перед установкой](INSTALL.ru.md)</sub>
+<sub>Бесплатно · Windows 10 и 11, 64-разрядная · около 220 МБ · [Перед установкой](INSTALL.ru.md)</sub>
 -->
 <br><br>
 
