@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="{{t:lang}}" data-profile="personal" data-shield="mid">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{t:title}}</title>
+<meta name="description" content="{{t:description}}">
+<link rel="canonical" href="{{t:url}}">
+<link rel="alternate" hreflang="en" href="https://hezeka.github.io/aezer-hub/">
+<link rel="alternate" hreflang="ru" href="https://hezeka.github.io/aezer-hub/ru/">
+<meta property="og:title" content="{{t:title}}">
+<meta property="og:description" content="{{t:description}}">
+<meta property="og:type" content="website">
+<meta property="og:url" content="{{t:url}}">
+<meta property="og:image" content="https://hezeka.github.io/aezer-hub/img/share-{{t:lang}}.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="{{t:root}}img/icon.png">
+<script>
+(function (d) {
+  var t; try { t = localStorage.getItem('theme'); } catch (e) {}
+  d.dataset.theme = t || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+  try {
+    if (d.lang === 'en' && !localStorage.getItem('lang') && /^ru\b/i.test(navigator.language)) location.replace('ru/' + location.hash);
+  } catch (e) {}
+})(document.documentElement);
+</script>
+<link rel="stylesheet" href="{{t:root}}site.css">
+</head>
+<body>
+<a class="skip" href="#main">{{t:skip}}</a>
+<div class="wall" aria-hidden="true"><i></i><i></i></div>
+
+<header class="bar">
+  <a class="brand" href="#top"><img src="{{t:root}}img/logo.webp" width="26" height="26" alt="">Aether</a>
+  <nav aria-label="{{t:nav}}">
+    <a href="#profiles">{{t:nav-profiles}}</a><a href="#shield">{{t:nav-shield}}</a><a href="#vault">{{t:nav-vault}}</a><a href="#apps">{{t:nav-apps}}</a>
+  </nav>
+  <a class="tool" id="other" href="{{t:other-href}}" hreflang="{{t:other-lang}}" lang="{{t:other-lang}}" aria-label="{{t:other-name}}">{{t:other-short}}</a>
+  <button class="tool" id="theme" type="button" aria-label="{{t:theme}}" title="{{t:theme}}"><span class="when-light">{{i:moon}}</span><span class="when-dark">{{i:sun}}</span></button>
+  <a class="act small soon" href="https://github.com/hezeka/aezer-hub">GitHub</a>
+  <a class="act small ready" href="https://github.com/hezeka/aezer-hub/releases/latest/download/AetherSetup.exe">{{t:cta-short}}</a>
+</header>
+
+<main id="main">
+<section class="hero" id="top">
+  <h1>{{t:h1}}</h1>
+  <p class="lead">{{t:lead}}</p>
+  <div class="cta soon">
+    <a class="act" href="https://github.com/hezeka/aezer-hub">{{t:cta-soon}}</a>
+    <p>{{t:cta-soon-note}}</p>
+  </div>
+  <div class="cta ready">
+    <a class="act" href="https://github.com/hezeka/aezer-hub/releases/latest/download/AetherSetup.exe">{{i:download}}{{t:cta}}</a>
+    <p>{{t:cta-note}} · <a href="{{t:install}}">{{t:before}}</a></p>
+  </div>
+
+  <div class="window" role="group" aria-label="{{t:window}}">
+    <div class="pane-back" aria-hidden="true"><i></i><i></i></div>
+    <div class="tabs" aria-hidden="true">
+      <div class="tabset for-personal"><span class="tab on"><img src="{{t:root}}img/logo.webp" alt="">{{t:new-tab}}</span><span class="tab"><b style="--c:#d9563f"></b>{{t:tab-recipes}}</span><span class="tab"><b style="--c:#2b8ae0"></b>{{t:tab-trip}}</span><span class="add">{{i:plus}}</span></div>
+      <div class="tabset for-work"><span class="tab on"><b style="--c:#4c6bff"></b>{{t:tab-mail}}</span><span class="tab"><b style="--c:#1f9d6b"></b>{{t:tab-plan}}</span><span class="tab"><b style="--c:#b0642a"></b>{{t:tab-report}}</span><span class="add">{{i:plus}}</span></div>
+      <div class="tabset for-test"><span class="tab on"><b style="--c:#4c6bff"></b>{{t:tab-mail}}</span><span class="add">{{i:plus}}</span></div>
+      <span class="caption">{{i:more}}{{i:min}}{{i:square}}{{i:x}}</span>
+    </div>
+    <div class="tools" aria-hidden="true">
+      {{i:back}}{{i:forward}}{{i:reload}}
+      <span class="omni"><span class="for-personal">{{i:search}}{{t:omni}}</span><span class="for-work">{{i:lock}}<em>mail.example</em></span><span class="for-test">{{i:lock}}<em>mail.example</em></span></span>
+      {{i:puzzle}}{{i:key}}{{i:download}}
+    </div>
+    <div class="rail">
+      <span class="rail-top" aria-hidden="true"><span class="on">{{i:grid}}</span><span>{{i:bookmark}}</span><span>{{i:history}}</span></span>
+      <span class="ghost" aria-hidden="true">{{i:incognito}}</span>
+      <button type="button" data-set="personal" aria-label="{{t:switch}}: {{t:personal}}" title="{{t:personal}}"><img src="{{t:root}}img/logo.webp" alt=""></button>
+      <button type="button" data-set="work" aria-label="{{t:switch}}: {{t:work}}" title="{{t:work}}"><span class="face work">{{i:case}}</span></button>
+      <button type="button" data-set="test" aria-label="{{t:switch}}: {{t:test}}" title="{{t:test}}"><span class="face test">{{i:flask}}</span></button>
+    </div>
+    <div class="page" aria-hidden="true">
+      <div class="view for-personal home">
+        <div class="picture"><i></i><i></i></div>
+        <time id="clock">14:32</time><span id="date"></span>
+        <div class="ask">{{i:search}}{{t:search}}</div>
+        <span class="custom">{{i:sliders}}{{t:customize}}</span>
+      </div>
+      <div class="view for-work mail">
+        <aside><b>{{t:inbox}}<small>3</small></b><span>{{t:sent}}</span><span>{{t:drafts}}</span></aside>
+        <div class="letters">
+          <header><strong>{{t:inbox}}</strong><span>anna@studio.example</span></header>
+          <p class="new"><b>{{t:from-1}}</b><span>{{t:mail-1}}</span><time>14:05</time></p>
+          <p class="new"><b>{{t:from-2}}</b><span>{{t:mail-2}}</span><time>13:20</time></p>
+          <p class="new"><b>{{t:from-3}}</b><span>{{t:mail-3}}</span><time>12:48</time></p>
+          <p><b>{{t:from-4}}</b><span>{{t:mail-4}}</span><time>11:02</time></p>
+          <p><b>{{t:from-5}}</b><span>{{t:mail-5}}</span><time>09:31</time></p>
+        </div>
+      </div>
+      <div class="view for-test signin">
+        <div><strong>{{t:signin}}</strong><span class="input">{{t:signin-mail}}</span><span class="next">{{t:signin-next}}</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="who">
+    <div class="seg" role="group" aria-label="{{t:switch}}">
+      <button type="button" data-set="personal">{{t:personal}}</button><button type="button" data-set="work">{{t:work}}</button><button type="button" data-set="test">{{t:test}}</button>
+    </div>
+    <p aria-live="polite"><span class="for-personal">{{t:say-personal}}</span><span class="for-work">{{t:say-work}}</span><span class="for-test">{{t:say-test}}</span></p>
+  </div>
+</section>
+
+<section class="split" id="profiles">
+  <div class="words">
+    <h2>{{t:p-h}}</h2>
+    <p>{{t:p-1}}</p>
+    <p>{{t:p-2}}</p>
+  </div>
+  <div class="card route" id="route">
+    <header aria-live="polite">
+      <h3><span class="up">{{t:p-on-t}}</span><span class="fail">{{t:p-off-t}}</span></h3>
+      <p><span class="up">{{t:p-on-s}}</span><span class="fail">{{t:p-off-s}}</span></p>
+    </header>
+    <div class="path">
+      <div class="stop"><img src="{{t:root}}img/logo.webp" width="56" height="56" alt=""><b>{{t:personal}}</b><small>{{t:p-me}}</small></div>
+      <i class="line a"></i>
+      <div class="stop"><span class="flag" aria-hidden="true"></span><b>{{t:p-de}}</b><small><span class="up">{{t:p-ms}}</span><span class="fail">{{t:p-none}}</span></small></div>
+      <i class="line b"></i>
+      <div class="stop"><span class="net" aria-hidden="true">{{i:globe}}</span><b>{{t:p-sites}}</b><small><span class="up">{{t:p-see}}</span><span class="fail">{{t:p-dont}}</span></small></div>
+    </div>
+    <label class="switch"><span>{{t:p-switch}}</span><input type="checkbox" role="switch" id="proxy" checked><i></i></label>
+  </div>
+</section>
+
+<section class="split" id="shield">
+  <div class="words">
+    <h2>{{t:s-h}}</h2>
+    <p>{{t:s-1}}</p>
+    <p>{{t:s-2}}</p>
+    <fieldset class="levels">
+      <legend>{{t:s-q}}</legend>
+      <label><input type="radio" name="level" value="off"><span><b>{{t:s-off}}</b>{{t:s-off-d}}</span></label>
+      <label><input type="radio" name="level" value="soft"><span><b>{{t:s-soft}}</b>{{t:s-soft-d}}</span></label>
+      <label><input type="radio" name="level" value="mid" checked><span><b>{{t:s-mid}}</b>{{t:s-mid-d}}</span></label>
+      <label><input type="radio" name="level" value="hard"><span><b>{{t:s-hard}}</b>{{t:s-hard-d}}</span></label>
+    </fieldset>
+  </div>
+  <div class="card news" aria-hidden="true">
+    <div class="url">{{i:lock}}<span>herald.example/north<em>?utm_source=mail&amp;click_id=81f2</em></span></div>
+    <div class="paper">
+      <div class="banner"><small>{{t:n-ad}}</small><b>{{t:n-ad-t}}</b><span>{{t:n-ad-s}}</span></div>
+      <div class="mast"><strong>{{t:n-name}}</strong><span class="me"><i>A</i>{{t:n-signed}}</span><span class="guest">{{t:n-signin}}</span></div>
+      <h3>{{t:n-title}}</h3>
+      <div class="sky"></div>
+      <div class="cols"><div class="lines"><i></i><i></i><i></i><i></i><i></i></div><div class="side"><small>{{t:n-ad}}</small><b>−50%</b></div></div>
+      <div class="cookie"><span>{{t:n-cookie}}</span><b>{{t:n-accept}}</b></div>
+    </div>
+  </div>
+</section>
+
+<section class="split" id="vault">
+  <div class="words">
+    <h2>{{t:v-h}}</h2>
+    <p>{{t:v-1}}</p>
+    <dl class="keys">
+      <div><dt><kbd>Ctrl</kbd><kbd>Shift</kbd><kbd>Space</kbd></dt><dd>{{t:v-k1}}</dd></div>
+      <div><dt><kbd>Win</kbd><kbd>V</kbd></dt><dd>{{t:v-k2}}</dd></div>
+    </dl>
+  </div>
+  <div class="card vault" data-tab="pass">
+    <header>{{i:search}}<span class="find">{{t:v-find}}</span><div class="seg"><button type="button" data-vault="pass" aria-pressed="true">{{t:v-pass}}</button><button type="button" data-vault="clip" aria-pressed="false">{{t:v-clip}}</button></div></header>
+    <ul class="list pass">
+      <li><b class="ico" style="--c:#1a8f76">G</b><span>garden.example<small>anna@example.com</small></span></li>
+      <li class="on"><b class="ico" style="--c:#4c6bff">C</b><span>code.example<small>anna-dev</small></span><span class="otp"><em>324 550</em><i></i></span>{{i:user}}{{i:key}}</li>
+      <li><b class="ico" style="--c:#c8488f">D</b><span>design.example<small>anna@studio.example</small></span></li>
+      <li><b class="ico" style="--c:#7a55d8">F</b><span>films.example<small>anna@example.com</small></span></li>
+      <li><b class="ico" style="--c:#c4522f">M</b><span>mail.example<small>anna@studio.example</small></span></li>
+    </ul>
+    <ul class="list clip">
+      <li class="on"><b class="ico flat">{{i:link}}</b><span>https://code.example/notes/42<small>Aether · 14:30</small></span>{{i:copy}}</li>
+      <li><b class="ico flat">{{i:text}}</b><span>{{t:v-c1}}<small>{{t:v-c1s}}</small></span></li>
+      <li><b class="ico flat">{{i:key}}</b><span>••••••••••<small>{{t:v-c2s}}</small></span></li>
+      <li><b class="ico" style="--c:#4f6bff"></b><span>#4F6BFF<small>{{t:v-c3s}}</small></span></li>
+      <li><b class="ico flat">{{i:text}}</b><span>{{t:v-c4}}<small>{{t:v-c4s}}</small></span></li>
+    </ul>
+  </div>
+</section>
+
+<section class="walls" id="background">
+  <h2>{{t:b-h}}</h2>
+  <p class="lead">{{t:b-1}}</p>
+  <div class="picks" role="group" aria-label="{{t:b-h}}">
+    <button type="button" data-wall="dunes"><i></i>{{t:dunes}}</button>
+    <button type="button" data-wall="ridges"><i></i>{{t:ridges}}</button>
+    <button type="button" data-wall="silk"><i></i>{{t:silk}}</button>
+    <button type="button" data-wall="aurora"><i></i>{{t:aurora}}</button>
+    <button type="button" data-wall="fluted"><i></i>{{t:fluted}}</button>
+    <button type="button" data-wall="orbit"><i></i>{{t:orbit}}</button>
+    <button type="button" data-wall="paper"><i></i>{{t:paper}}</button>
+  </div>
+</section>
+
+<section id="apps">
+  <h2>{{t:a-h}}</h2>
+  <p class="lead">{{t:a-1}}</p>
+  <div class="pair">
+    <div class="card demo">
+      <header><img src="{{t:root}}img/prism.webp" width="44" height="44" alt=""><div><h3>{{t:prism}}</h3><p>{{t:pr-1}}</p></div></header>
+      <div class="inner prism">
+        <p class="from"><b>code.example</b>{{t:pr-from}}</p>
+        <button type="button" data-open aria-pressed="false"><img src="{{t:root}}img/logo.webp" alt="">{{t:personal}}{{i:check}}</button>
+        <button type="button" data-open aria-pressed="true"><span class="face work">{{i:case}}</span>{{t:work}}{{i:check}}</button>
+        <button type="button" data-open aria-pressed="false"><span class="face test">{{i:flask}}</span>{{t:test}}{{i:check}}</button>
+        <button type="button" data-open aria-pressed="false"><span class="face none">{{i:globe}}</span>{{t:pr-other}}{{i:check}}</button>
+        <label class="tick"><input type="checkbox" checked>{{t:pr-remember}}</label>
+      </div>
+    </div>
+    <div class="card demo">
+      <header><img src="{{t:root}}img/calc.webp" width="44" height="44" alt=""><div><h3>{{t:calc}}</h3><p>{{t:c-1}}</p></div></header>
+      <div class="inner calc">
+        <div class="display"><span class="tape">48 × 3 = 144</span><span id="expr">{{t:c-e1}}</span><output id="sum" aria-live="polite">{{t:c-r1}}</output></div>
+        <div class="tries" role="group" aria-label="{{t:c-try}}">
+          <button type="button" data-sum="{{t:c-r1}}" aria-pressed="true">{{t:c-e1}}</button>
+          <button type="button" data-sum="{{t:c-r2}}" aria-pressed="false">{{t:c-e2}}</button>
+          <button type="button" data-days="45" aria-pressed="false">{{t:c-e3}}</button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <ul class="more">
+    <li><img src="{{t:root}}img/shot.webp" width="56" height="56" alt=""><h3>Aether Shot</h3><p>{{t:shot-1}}</p></li>
+    <li><img src="{{t:root}}img/duet.webp" width="56" height="56" alt=""><h3>Aether Duet</h3><p>{{t:duet-1}}</p></li>
+    <li><img src="{{t:root}}img/hub.webp" width="56" height="56" alt=""><h3>Aether Hub</h3><p>{{t:hub-1}}</p></li>
+  </ul>
+</section>
+
+<section class="split know" id="know">
+  <h2>{{t:k-h}}</h2>
+  <ul>
+    <li><h3>{{t:k-1}}</h3><p>{{t:k-1d}} <a href="{{t:install}}">{{t:k-1a}}</a></p></li>
+    <li><h3>{{t:k-2}}</h3><p>{{t:k-2d}} <a href="{{t:privacy}}">{{t:k-2a}}</a></p></li>
+    <li><h3>{{t:k-3}}</h3><p>{{t:k-3d}}</p></li>
+    <li><h3>{{t:k-4}}</h3><p><a href="https://github.com/hezeka/aezer-hub/blob/main/LICENSE">{{t:k-4a}}</a> · <a href="https://github.com/hezeka/aezer-hub/blob/main/THIRD-PARTY.md">{{t:k-4b}}</a></p></li>
+  </ul>
+</section>
+</main>
+
+<footer>
+  <img src="{{t:root}}img/logo.webp" width="64" height="64" alt="">
+  <div class="cta soon"><a class="act" href="https://github.com/hezeka/aezer-hub">{{t:cta-soon}}</a><p>{{t:cta-soon-note}}</p></div>
+  <div class="cta ready"><a class="act" href="https://github.com/hezeka/aezer-hub/releases/latest/download/AetherSetup.exe">{{i:download}}{{t:cta}}</a><p>{{t:cta-note}}</p></div>
+  <p class="links"><a href="{{t:readme}}">GitHub</a><a href="{{t:privacy}}">{{t:f-privacy}}</a><a href="https://github.com/hezeka/aezer-hub/issues/new/choose">{{t:f-issue}}</a></p>
+</footer>
+<script src="{{t:root}}site.js"></script>
+</body>
+</html>
