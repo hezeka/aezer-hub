@@ -203,7 +203,7 @@
       await glide([T[0] + T[2] * .45, T[1] + T[3] * .5], 800, null, true); await wait(350); down(S.mouse); up(); await wait(450);
       pick('blur'); await glide([P[0] - 8, P[1] - 5], 600); down(S.mouse); await glide([P[0] + P[2] + 10, P[1] + P[3] + 6], 500, null, true); up(); await wait(250);
       pick('arrow'); S.color = '#ff453a'; paintUi(); const from = [A[0] - 170, A[1] + 96], to = [A[0] - 14, A[1] + 34]; await glide(from, 500); down(S.mouse); await glide(to, 700, [A[0] - 66, A[1] + 100], true); up(); await wait(200);
-      pick('text'); await glide([from[0] - (en ? 128 : 160), from[1]], 350); const m = { tool: 'text', p: [S.mouse], text: '', color: S.color, size: 1 }; S.ink.push(m); for (const ch of word('hello')) { m.text += ch; draw(); await wait(60); } await wait(700);
+      pick('text'); await glide([from[0] - (en ? 138 : 170), from[1]], 350); const m = { tool: 'text', p: [S.mouse], text: '', color: S.color, size: 1 }; S.ink.push(m); for (const ch of word('hello')) { m.text += ch; draw(); await wait(60); } await wait(700);
       const b = one('[data-do=copy]').getBoundingClientRect(); await glide(at({ clientX: b.left + b.width / 2, clientY: b.top + b.height / 2 }), 600); await wait(200); DO.copy(); await wait(1200);
     } catch (e) { if (e !== 'stop') throw e; }
     auto.on = false; auto.done = true; box.classList.remove('auto', 'press');
