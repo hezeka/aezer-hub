@@ -25,6 +25,7 @@
   } catch (e) {}
 })(document.documentElement);
 </script>
+<link rel="preload" href="fonts/onest-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="site.css">
 </head>
 <body>
@@ -33,7 +34,7 @@
 <header class="bar">
   <a class="brand" href="#top"><img src="img/logo-s.webp" width="28" height="26" alt="">Aether</a>
   <nav aria-label="Sections">
-    <a href="#profiles">Profiles</a><a href="#shield">Protection</a><a href="#vault">Passwords</a><a href="#apps">Apps</a><a href="#compare">Compare</a>
+    <a href="#profiles">Profiles</a><a href="#shield">Protection</a><a href="#vault">Passwords</a><a href="#video">Video</a><a href="#shot">Screenshots</a><a href="#compare">Compare</a>
   </nav>
   <a class="tool" id="other" href="ru/" hreflang="ru" lang="ru" aria-label="Русский">RU</a>
   <button class="tool" id="theme" type="button" aria-label="Switch theme" title="Switch theme"><span class="when-light"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401" /></svg></span><span class="when-dark"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" /><path d="M12 2v2" /><path d="M12 20v2" /><path d="m4.93 4.93 1.41 1.41" /><path d="m17.66 17.66 1.41 1.41" /><path d="M2 12h2" /><path d="M20 12h2" /><path d="m6.34 17.66-1.41 1.41" /><path d="m19.07 4.93-1.41 1.41" /></svg></span></button>
@@ -42,14 +43,14 @@
 </header>
 
 <main id="main">
-<section class="scene hero" id="top">
+<section class="hero" id="top">
   <div class="wall" aria-hidden="true"><i></i><i></i></div>
   <h1>Every profile is <br>a browser of its own</h1>
   <p class="lead">Work, home and a test account sit side by side and never mix.</p>
   <div class="cta soon"><a class="act" href="https://github.com/hezeka/aezer-hub">Follow the release</a><p>Coming soon to Windows 10 and 11. Free.</p></div>
   <div class="cta ready"><a class="act" href="https://github.com/hezeka/aezer-hub/releases/latest/download/AetherSetup.exe"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V3" /><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" /><path d="m7 10 5 5 5-5" /></svg>Download for Windows</a><p>Free · Windows 10 and 11 · about 200 MB · <a href="https://github.com/hezeka/aezer-hub/blob/main/INSTALL.md">Before you install</a></p></div>
-
-  <div class="window" role="group" aria-label="The Aether window: switch between profiles">
+  <div class="live" id="live" data-src="demo/index.html" data-title="A live Aether window">
+  <div class="window" role="group" aria-label="A live Aether window" id="flat">
     <div class="tabs" aria-hidden="true">
       <div class="tabset for-personal"><span class="tab on"><img src="img/logo-s.webp" alt="">New tab</span><span class="tab"><b style="--c:#d9563f"></b>Dinner recipes</span><span class="tab"><b style="--c:#2b8ae0"></b>Train tickets</span><span class="add"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14" /><path d="M12 5v14" /></svg></span></div>
       <div class="tabset for-work"><span class="tab on"><b style="--c:#4c6bff"></b>Mail</span><span class="tab"><b style="--c:#1f9d6b"></b>January plan</span><span class="tab"><b style="--c:#b0642a"></b>Report</span><span class="add"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14" /><path d="M12 5v14" /></svg></span></div>
@@ -73,7 +74,7 @@
         <div class="picture"><i></i><i></i></div>
         <time id="clock">14:32</time><span id="date"></span>
         <div class="ask"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m21 21-4.34-4.34" /><circle cx="11" cy="11" r="8" /></svg>Search the web</div>
-        <span class="custom"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 5H3" /><path d="M12 19H3" /><path d="M14 3v4" /><path d="M16 17v4" /><path d="M21 12h-9" /><path d="M21 19h-5" /><path d="M21 5h-7" /><path d="M8 10v4" /><path d="M8 12H3" /></svg>Customize</span>
+        <div class="flat-tiles"><i><img src="demo/assets/favicons/youtube.webp" alt="" loading="lazy"></i><i><img src="demo/assets/favicons/gmail.webp" alt="" loading="lazy"></i><i><img src="demo/assets/favicons/telegram.webp" alt="" loading="lazy"></i><i><img src="demo/assets/favicons/habr.webp" alt="" loading="lazy"></i><i><img src="demo/assets/favicons/kinopoisk.webp" alt="" loading="lazy"></i><i><img src="demo/assets/favicons/vk.webp" alt="" loading="lazy"></i><i><img src="demo/assets/favicons/maps.webp" alt="" loading="lazy"></i><i><img src="demo/assets/favicons/music.webp" alt="" loading="lazy"></i></div><span class="custom"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 5H3" /><path d="M12 19H3" /><path d="M14 3v4" /><path d="M16 17v4" /><path d="M21 12h-9" /><path d="M21 19h-5" /><path d="M21 5h-7" /><path d="M8 10v4" /><path d="M8 12H3" /></svg>Customize</span>
       </div>
       <div class="view for-work mail">
         <aside><b>Inbox<small>3</small></b><span>Sent</span><span>Drafts</span></aside>
@@ -93,89 +94,82 @@
     </div>
   </div>
 
-  <div class="dock">
-    <div class="seg" role="group" aria-label="Profile">
-      <button type="button" data-set="personal">Personal</button><button type="button" data-set="work">Work</button><button type="button" data-set="test">Test</button>
+  </div>
+</section>
+<div class="try">
+  <p>This window is live. Click around.</p>
+  <div class="chips">
+    <button type="button" data-try="tune"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 5H3" /><path d="M12 19H3" /><path d="M14 3v4" /><path d="M16 17v4" /><path d="M21 12h-9" /><path d="M21 19h-5" /><path d="M21 5h-7" /><path d="M8 10v4" /><path d="M8 12H3" /></svg>Customize the new tab</button><button type="button" data-try="profile"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 21a8 8 0 0 0-16 0" /><circle cx="10" cy="8" r="5" /><path d="M22 20c0-3.37-2-6.5-4-8a5 5 0 0 0-.45-8.3" /></svg>Switch profile</button><button type="button" data-try="shield"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" /><path d="m9 12 2 2 4-4" /></svg>Check the shield</button><button type="button" data-try="menu"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="1" /><circle cx="19" cy="12" r="1" /><circle cx="5" cy="12" r="1" /></svg>Open the menu</button><button type="button" data-try="set"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9.671 4.136a2.34 2.34 0 0 1 4.659 0 2.34 2.34 0 0 0 3.319 1.915 2.34 2.34 0 0 1 2.33 4.033 2.34 2.34 0 0 0 0 3.831 2.34 2.34 0 0 1-2.33 4.033 2.34 2.34 0 0 0-3.319 1.915 2.34 2.34 0 0 1-4.659 0 2.34 2.34 0 0 0-3.32-1.915 2.34 2.34 0 0 1-2.33-4.033 2.34 2.34 0 0 0 0-3.831A2.34 2.34 0 0 1 6.35 6.051a2.34 2.34 0 0 0 3.319-1.915" /><circle cx="12" cy="12" r="3" /></svg>Open settings</button>
+  </div>
+  <div class="picks" role="group" aria-label="Background"><button type="button" data-wall="dunes" aria-label="Dunes" title="Dunes"></button><button type="button" data-wall="ridges" aria-label="Ridges" title="Ridges"></button><button type="button" data-wall="lake" aria-label="Lake" title="Lake"></button></div>
+</div>
+
+<section class="net" id="profiles">
+  <header class="side"><h2>Every profile gets <br>its own internet</h2><p>Its own tabs, sign-ins, extensions and proxy. Turn on a proxy for one profile and the others won’t notice.</p></header>
+  <div class="wire" id="route">
+    <i class="thread" aria-hidden="true"></i>
+    <div class="stop"><span class="face test big"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2v6a2 2 0 0 0 .245.96l5.51 10.08A2 2 0 0 1 18 22H6a2 2 0 0 1-1.755-2.96l5.51-10.08A2 2 0 0 0 10 8V2" /><path d="M6.453 15h11.094" /><path d="M8.5 2h7" /></svg></span><b>Test</b><small>this profile</small></div>
+    <div class="stop"><span class="flag de" id="flag" aria-hidden="true"></span><b id="land"></b><small id="ping"></small></div>
+    <div class="stop"><span class="netface" aria-hidden="true"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" /><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20" /><path d="M2 12h20" /></svg></span><b>Websites</b></div>
+  </div>
+  <div class="lands" role="group" aria-label="Choose where to go online from" id="lands"></div>
+  <dl class="sees" aria-live="polite" id="sees"><div><dt>City sites see</dt><dd id="city"></dd></div><div><dt>Time</dt><dd id="there"></dd></div><div><dt>Language</dt><dd id="tongue"></dd></div><p>Pages don’t load. Nobody has learned your real address.</p></dl>
+</section>
+
+<section class="links" id="links">
+  <img class="gem" data-drift="-.14" src="img/prism.webp" width="560" height="520" alt="">
+  <div class="words"><h2>Links land in <br>the right profile</h2><p>Click the link in the message. Prism asks where to open it and remembers your answer.</p></div>
+  <div class="chat" id="chat">
+    <p class="in"><b>Paul</b>The edits are ready, have a look<br><a href="#links" id="link">code.example/notes/42</a></p>
+    <p class="out">Thanks, opening it now</p>
+    <div class="menu" id="prism" hidden>
+      <p class="from"><b>code.example</b>a link from a chat</p>
+      <button type="button" data-open="Personal"><img src="img/logo-s.webp" alt="">Personal<kbd>1</kbd></button>
+      <button type="button" data-open="Work"><span class="face work"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 12h.01" /><path d="M16 6V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2" /><path d="M22 13a18.15 18.15 0 0 1-20 0" /><rect width="20" height="14" x="2" y="6" rx="2" /></svg></span>Work<kbd>2</kbd></button>
+      <button type="button" data-open="Test"><span class="face test"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2v6a2 2 0 0 0 .245.96l5.51 10.08A2 2 0 0 1 18 22H6a2 2 0 0 1-1.755-2.96l5.51-10.08A2 2 0 0 0 10 8V2" /><path d="M6.453 15h11.094" /><path d="M8.5 2h7" /></svg></span>Test<kbd>3</kbd></button>
+      <button type="button" data-open="Another browser"><span class="face none"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" /><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20" /><path d="M2 12h20" /></svg></span>Another browser<kbd>4</kbd></button>
+      <label class="tick"><input type="checkbox" checked>Remember my choice</label>
     </div>
-    <p aria-live="polite"><span class="for-personal">Its own tabs, bookmarks and background</span><span class="for-work">Mail is open from the work address</span><span class="for-test">Same mail site, not signed in yet</span></p>
-    <div class="picks" role="group" aria-label="Window background"><button type="button" data-wall="dunes" aria-label="Dunes" title="Dunes"></button><button type="button" data-wall="ridges" aria-label="Ridges" title="Ridges"></button><button type="button" data-wall="silk" aria-label="Silk" title="Silk"></button><button type="button" data-wall="aurora" aria-label="Aurora" title="Aurora"></button><button type="button" data-wall="fluted" aria-label="Glass" title="Glass"></button><button type="button" data-wall="orbit" aria-label="Orbit" title="Orbit"></button><button type="button" data-wall="paper" aria-label="Paper" title="Paper"></button></div>
+    <p class="done" id="opened" role="status" hidden><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg><span>Opened in <b></b></span></p>
   </div>
 </section>
 
-<section class="part" id="profiles">
-  <header class="intro"><h2>Profiles that <br>never mix</h2><p>Each has its own tabs, sign-ins, extensions and proxy, and its own frame color, so you always know where you are.</p></header>
-  <div class="grid">
-    <div class="card wide route" id="route">
-      <div class="say"><h3>Each takes its own route online</h3><p>Turn on a proxy for one profile and the others won’t notice. If it goes silent, pages don’t load, and sites never learn your real address.</p>
-        <label class="switch"><input type="checkbox" role="switch" id="proxy" checked><i></i><span>Proxy responds</span></label>
-      </div>
-      <div class="path" aria-live="polite">
-        <div class="stop"><span class="face test big"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2v6a2 2 0 0 0 .245.96l5.51 10.08A2 2 0 0 1 18 22H6a2 2 0 0 1-1.755-2.96l5.51-10.08A2 2 0 0 0 10 8V2" /><path d="M6.453 15h11.094" /><path d="M8.5 2h7" /></svg></span><b>Test</b><small>This window</small></div>
-        <i class="line"></i>
-        <div class="stop"><span class="flag" aria-hidden="true"></span><b>Germany</b><small><span class="up">38 ms</span><span class="fail bad">no response</span></small></div>
-        <i class="line"></i>
-        <div class="stop"><span class="net" aria-hidden="true"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" /><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20" /><path d="M2 12h20" /></svg></span><b>Websites</b><small><span class="up">see Germany</span><span class="fail">see nothing</span></small></div>
-      </div>
-    </div>
-    <div class="card half">
-      <h3>Sites see the right city</h3><p>The profile takes its time zone and language from the proxy’s address. Or set them yourself.</p>
-      <ul class="cities">
-        <li><img src="img/logo-s.webp" width="40" height="38" alt=""><span><b>Personal</b>Same as Windows</span><time data-zone=""></time></li>
-        <li><span class="face work mid"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 12h.01" /><path d="M16 6V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2" /><path d="M22 13a18.15 18.15 0 0 1-20 0" /><rect width="20" height="14" x="2" y="6" rx="2" /></svg></span><span><b>Work</b>London, English</span><time data-zone="Europe/London"></time></li>
-        <li><span class="face test mid"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2v6a2 2 0 0 0 .245.96l5.51 10.08A2 2 0 0 1 18 22H6a2 2 0 0 1-1.755-2.96l5.51-10.08A2 2 0 0 0 10 8V2" /><path d="M6.453 15h11.094" /><path d="M8.5 2h7" /></svg></span><span><b>Test</b>Berlin, German</span><time data-zone="Europe/Berlin"></time></li>
-      </ul>
-    </div>
-    <div class="card half">
-      <h3>Links land in the right profile</h3><p>Click a link in your mail or messenger, and Prism asks where to open it and remembers your answer.</p>
-      <div class="prism">
-        <img class="gem" src="img/prism.webp" width="150" height="139" alt="">
-        <div class="menu">
-          <p class="from"><b>code.example</b>a link from your mail app</p>
-          <button type="button" data-open aria-pressed="false"><img src="img/logo-s.webp" alt="">Personal<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg></button>
-          <button type="button" data-open aria-pressed="true"><span class="face work"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 12h.01" /><path d="M16 6V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2" /><path d="M22 13a18.15 18.15 0 0 1-20 0" /><rect width="20" height="14" x="2" y="6" rx="2" /></svg></span>Work<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg></button>
-          <button type="button" data-open aria-pressed="false"><span class="face test"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2v6a2 2 0 0 0 .245.96l5.51 10.08A2 2 0 0 1 18 22H6a2 2 0 0 1-1.755-2.96l5.51-10.08A2 2 0 0 0 10 8V2" /><path d="M6.453 15h11.094" /><path d="M8.5 2h7" /></svg></span>Test<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg></button>
-          <button type="button" data-open aria-pressed="false"><span class="face none"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" /><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20" /><path d="M2 12h20" /></svg></span>Another browser<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg></button>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="part" id="shield">
-  <header class="intro"><h2>Pages without the noise</h2><p>Ads, trackers and cookie pop‑ups are removed while the page loads. You pick how strict to be.</p></header>
-  <div class="card shield">
-    <div class="news" aria-hidden="true">
-      <div class="url"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="16" r="1" /><rect x="3" y="10" width="18" height="12" rx="2" /><path d="M7 10V7a5 5 0 0 1 10 0v3" /></svg><span>herald.example/north<em>?utm_source=mail&amp;click_id=81f2</em></span></div>
-      <div class="paper">
-        <div class="banner"><small>Advertisement</small><b>Sofas straight from the factory</b><span>Today only</span></div>
-        <div class="mast"><strong>Morning Herald</strong><span class="me"><i>A</i>Signed in as Anna</span><span class="guest">Sign in</span></div>
-        <h4>Northern lights over Murmansk for a third night</h4>
-        <div class="sky"></div>
-        <div class="cols"><div class="lines"><i></i><i></i><i></i><i></i></div><div class="side"><small>Advertisement</small><b>−50%</b></div></div>
-        <div class="cookie"><span>We use cookies</span><b>Accept all</b></div>
-      </div>
-    </div>
+<section class="shield" id="shield">
+  <div class="words">
+    <h2>Pages without <br>the noise</h2>
+    <p>Ads, trackers and cookie pop‑ups are removed while the page loads. Switch between levels and see what stays.</p>
     <fieldset class="levels">
-      <legend>How strict to be</legend>
+      <legend class="sr">How strict to be</legend>
       <label><input type="radio" name="level" value="off"><span><b>Off</b>Sites show whatever they want</span></label>
       <label><input type="radio" name="level" value="soft"><span><b>Light</b>Removes ads and trackers</span></label>
       <label><input type="radio" name="level" value="mid" checked><span><b>Standard</b>Also removes cookie pop‑ups and tracking tags in links</span></label>
       <label><input type="radio" name="level" value="hard"><span><b>Strict</b>Also blocks third-party cookies, so some sites may ask you to sign in again</span></label>
     </fieldset>
   </div>
+  <div class="news" aria-hidden="true">
+    <div class="url"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="16" r="1" /><rect x="3" y="10" width="18" height="12" rx="2" /><path d="M7 10V7a5 5 0 0 1 10 0v3" /></svg><span>herald.example/north<em>?utm_source=mail&amp;click_id=81f2</em></span></div>
+    <div class="paper">
+      <div class="ad banner"><div><small>Advertisement</small><b>Sofas straight from the factory</b><span>Today only</span></div></div>
+      <div class="mast"><strong>Morning Herald</strong><span class="me"><i>A</i>Signed in as Anna</span><span class="guest">Sign in</span></div>
+      <h4>Northern lights over Murmansk for a third night</h4>
+      <div class="cols"><div class="sky"></div><div class="ad tower"><div><small>Advertisement</small><b>−50%</b></div></div></div>
+      <div class="lines"><i></i><i></i><i></i><i></i></div>
+      <div class="cookie"><span>We use cookies</span><b>Accept all</b></div>
+    </div>
+  </div>
 </section>
 
-<section class="part" id="vault">
-  <div class="scene still silk vaults">
-    <div class="words">
-      <img src="img/vault.webp" width="118" height="140" alt="">
-      <h2>Passwords that <br>stay with you</h2>
-      <p>Aether Vault keeps passwords and documents encrypted on your computer. It opens with Windows Hello in any app, not just the browser.</p>
-      <dl class="keys">
-        <div><dt><kbd>Ctrl</kbd><kbd>Shift</kbd><kbd>Space</kbd></dt><dd>find a password</dd></div>
-        <div><dt><kbd>Win</kbd><kbd>V</kbd></dt><dd>bring back something you copied</dd></div>
-      </dl>
+<section class="vaults" id="vault">
+  <div class="back" aria-hidden="true"></div>
+  <img class="gem" data-drift="-.1" src="img/vault.webp" width="471" height="560" alt="">
+  <div class="words">
+    <h2>Passwords that <br>stay with you</h2>
+    <p>Aether Vault keeps passwords and documents encrypted on your computer. It opens with Windows Hello in any app, not just the browser.</p>
+    <div class="keys">
+      <button type="button" data-vault="pass" aria-pressed="true"><span><kbd>Ctrl</kbd><kbd>Shift</kbd><kbd>Space</kbd></span>find a password</button>
+      <button type="button" data-vault="clip" aria-pressed="false"><span><kbd>Win</kbd><kbd>V</kbd></span>bring back something you copied</button>
     </div>
+  </div>
     <div class="glass vault" data-tab="pass">
       <header><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m21 21-4.34-4.34" /><circle cx="11" cy="11" r="8" /></svg><span class="find">Search</span><div class="seg"><button type="button" data-vault="pass" aria-pressed="true">Passwords</button><button type="button" data-vault="clip" aria-pressed="false">Copied</button></div></header>
       <ul class="list pass">
@@ -193,63 +187,77 @@
         <li><b class="ico flat"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z" /><path d="M14 2v5a1 1 0 0 0 1 1h5" /><path d="M10 9H8" /><path d="M16 13H8" /><path d="M16 17H8" /></svg></b><span>12 Garden Street, apt. 45<small>Notepad · an hour ago</small></span></li>
       </ul>
     </div>
+</section>
+<div class="twins">
+  <div>
+    <h3>Fill in a flight form in one go</h3><p>Choose who’s flying. The name, date of birth and passport come from the vault.</p>
+    <div class="form">
+      <div class="seg" role="group" aria-label="Who’s flying"><button type="button" data-who="Smith|Anna Grace|03/14/1990|Passport •• 482" aria-pressed="true">Anna</button><button type="button" data-who="Smith|Paul Andrew|11/02/1987|Passport •• 157" aria-pressed="false">Paul</button><button type="button" data-who="Smith|Misha James|07/21/2018|Passport •• 930" aria-pressed="false">Misha</button></div>
+      <dl id="who"><div><dt>Last name</dt><dd></dd></div><div><dt>First and middle name</dt><dd></dd></div><div><dt>Date of birth</dt><dd></dd></div><div><dt>Document</dt><dd></dd></div></dl>
+    </div>
   </div>
-  <div class="grid">
-    <div class="card half">
-      <h3>Fill in a flight form in one go</h3><p>Choose who’s flying. The name, date of birth and passport come from the vault.</p>
-      <div class="form">
-        <div class="seg" role="group" aria-label="Who’s flying"><button type="button" data-who="Smith|Anna Grace|03/14/1990|Passport •• 482" aria-pressed="true">Anna</button><button type="button" data-who="Smith|Paul Andrew|11/02/1987|Passport •• 157" aria-pressed="false">Paul</button><button type="button" data-who="Smith|Misha James|07/21/2018|Passport •• 930" aria-pressed="false">Misha</button></div>
-        <dl id="who"><div><dt>Last name</dt><dd></dd></div><div><dt>First and middle name</dt><dd></dd></div><div><dt>Date of birth</dt><dd></dd></div><div><dt>Document</dt><dd></dd></div></dl>
-      </div>
+  <div>
+    <h3>Your draft survives a closed tab</h3><p>Type something and close the tab. One button brings it back.</p>
+    <div class="letter" id="letter">
+      <textarea class="typed" aria-label="Your draft survives a closed tab" spellcheck="false">Hello! We’ve looked through the estimate and like everything except the dates. Let’s move the installation to the second week of January, so that we have time</textarea>
+      <p class="lost">The tab was closed. Your text is safe</p>
+      <button type="button" class="plain typed" id="lose"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6 6 18" /><path d="m6 6 12 12" /></svg>Close the tab</button>
+      <button type="button" class="plain lost" id="restore"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 14 4 9l5-5" /><path d="M4 9h10.5a5.5 5.5 0 0 1 5.5 5.5a5.5 5.5 0 0 1-5.5 5.5H11" /></svg>Restore text</button>
     </div>
-    <div class="card half">
-      <h3>Your draft survives a closed tab</h3><p>The tab closed or the site returned an error? One button brings back what you typed.</p>
-      <div class="letter" id="letter">
-        <p class="typed">Hello! We’ve looked through the estimate and like everything except the dates. Let’s move the installation to the second week of January, so that we have time<i></i></p>
-        <p class="lost">The tab was closed. Your text is safe</p>
-        <button type="button" class="plain typed" id="lose"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6 6 18" /><path d="m6 6 12 12" /></svg>Close the tab</button>
-        <button type="button" class="plain lost" id="restore"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 14 4 9l5-5" /><path d="M4 9h10.5a5.5 5.5 0 0 1 5.5 5.5a5.5 5.5 0 0 1-5.5 5.5H11" /></svg>Restore text</button>
-      </div>
+  </div>
+</div>
+
+<section class="cinema" id="video">
+  <div class="seat" id="seat">
+    <div class="film" id="film">
+      <canvas width="1920" height="1080"></canvas>
+      <div class="vd-bar"><button type="button" id="out"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 9V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v10c0 1.1.9 2 2 2h4" /><rect width="10" height="7" x="12" y="13" rx="2" /></svg>Pop out</button><i></i><button type="button" class="rate" id="rate" aria-label="Speed" title="Speed">1×</button></div>
+      <div class="vd-osd" id="osd" aria-hidden="true"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 14 4-4" /><path d="M3.34 19a10 10 0 1 1 17.32 0" /></svg><span></span></div>
+      <div class="top"><span>Dawn in the mountains</span><button type="button" id="back" aria-label="Back to the page" title="Back to the page"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6 6 18" /><path d="m6 6 12 12" /></svg></button></div>
+      <div class="bottom"><button type="button" id="play" aria-label="Pause"><span class="fill on"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="14" y="3" width="5" height="18" rx="1" /><rect x="5" y="3" width="5" height="18" rx="1" /></svg></span><span class="fill off"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" /></svg></span></button><button type="button" class="jump" data-jump="-10" aria-label="Back 10 seconds"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8" /><path d="M3 3v5h5" /></svg></button><button type="button" class="jump" data-jump="10" aria-label="Forward 10 seconds"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12a9 9 0 1 1-9-9c2.52 0 4.93 1 6.74 2.74L21 8" /><path d="M21 3v5h-5" /></svg></button><small id="now">0:00</small><input type="range" id="seek" min="0" max="180" step=".1" value="24" aria-label="Dawn in the mountains"><small>3:00</small></div>
     </div>
+    <p class="away"><span>The video is playing in its own window</span><button type="button" class="plain" id="home">Back to the page</button></p>
+  </div>
+  <div class="under">
+    <div><h2>Video on top of everything</h2><p>Press “Pop out” and keep scrolling: the video stays with you.</p><p class="hot"><kbd>S</kbd><kbd>D</kbd> slower and faster <kbd>R</kbd> normal</p></div>
+    <dl><div><dt>Download</dt><dd>A clip from the page is saved as a single file, in the quality you choose.</dd></div><div><dt>Record a stream</dt><dd>A live stream is recorded in the background, even if you close the tab.</dd></div><div><dt>Remember the speed</dt><dd>Each site keeps its own, and it holds for the next episode.</dd></div></dl>
   </div>
 </section>
 
-<section class="part" id="video">
-  <div class="scene still orbit player">
-    <div class="words">
-      <h2>Video on top <br>of everything</h2>
-      <p>A button right on the video opens it in its own window. Change the speed from the keyboard, download a clip or record a live stream.</p>
-      <dl class="keys row">
-        <div><dt><kbd>S</kbd></dt><dd>slower</dd></div>
-        <div><dt><kbd>D</kbd></dt><dd>faster</dd></div>
-      </dl>
+<section class="shots" id="shot">
+  <img class="gem" data-drift="-.12" src="img/shot.webp" width="560" height="558" alt="">
+  <header><h2>Faster than you can blink</h2><p>Aether Shot freezes the screen the moment you press PrtSc. Everything else is right there, with nothing to set up.</p></header>
+  <div class="desk" id="desk" data-text="Text" data-copied="Screenshot copied" data-paste="Paste it anywhere: Ctrl + V" data-ready="Your screenshot is ready" data-saved="Screenshot saved" data-words="Text copied" data-nowords="No text here" data-video="Your video is ready" data-hello="meet me?" data-unpin="Remove">
+    <img class="desk-img" src="img/desk-en.webp" alt="" loading="lazy" draggable="false">
+    <canvas class="desk-ink" aria-hidden="true"></canvas>
+    <button type="button" class="sh-start"><kbd>PrtSc</kbd><span>Take a screenshot</span></button>
+    <span class="sh-tag" hidden></span>
+    <div class="sh-bar" hidden>
+      <div><button type="button" data-tool="pen" aria-pressed="false" aria-label="Brush" title="Brush"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m11 10 3 3" /><path d="M6.5 21A3.5 3.5 0 1 0 3 17.5a2.62 2.62 0 0 1-.708 1.792A1 1 0 0 0 3 21z" /><path d="M9.969 17.031 21.378 5.624a1 1 0 0 0-3.002-3.002L6.967 14.031" /></svg></button><button type="button" data-tool="rect" aria-pressed="false" aria-label="Rectangle" title="Rectangle"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect width="18" height="18" x="3" y="3" rx="2" /></svg></button><button type="button" data-tool="oval" aria-pressed="false" aria-label="Oval" title="Oval"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" /></svg></button><button type="button" data-tool="arrow" aria-pressed="false" aria-label="Arrow" title="Arrow"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 5H19V11" /><path d="M19 5L5 19" /></svg></button><button type="button" data-tool="line" aria-pressed="false" aria-label="Line" title="Line"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 2 2 22" /></svg></button><button type="button" data-tool="marker" aria-pressed="false" aria-label="Marker" title="Marker"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 11-6 6v3h9l3-3" /><path d="m22 12-4.6 4.6a2 2 0 0 1-2.8 0l-5.2-5.2a2 2 0 0 1 0-2.8L14 4" /></svg></button><button type="button" data-tool="text" aria-pressed="false" aria-label="Text" title="Text"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v16" /><path d="M4 7V5a1 1 0 0 1 1-1h14a1 1 0 0 1 1 1v2" /><path d="M9 20h6" /></svg></button><button type="button" data-tool="step" aria-pressed="false" aria-label="Step number" title="Step number"><b>1</b></button><button type="button" data-tool="blur" aria-pressed="false" aria-label="Blur" title="Blur"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22a7 7 0 0 0 7-7c0-2-1-3.9-3-5.5s-3.5-4-4-6.5c-.5 2.5-2 4.9-4 6.5C6 11.1 5 13 5 15a7 7 0 0 0 7 7z" /></svg></button><i></i><button type="button" data-do="undo" aria-label="Undo" title="Undo"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 14 4 9l5-5" /><path d="M4 9h10.5a5.5 5.5 0 0 1 5.5 5.5a5.5 5.5 0 0 1-5.5 5.5H11" /></svg></button><button type="button" data-do="redo" aria-label="Redo" title="Redo"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m15 14 5-5-5-5" /><path d="M20 9H9.5A5.5 5.5 0 0 0 4 14.5A5.5 5.5 0 0 0 9.5 20H13" /></svg></button><i></i><button type="button" data-do="close" aria-label="Close" title="Close"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6 6 18" /><path d="m6 6 12 12" /></svg></button><button type="button" data-do="words" aria-label="Copy text" title="Copy text"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7V5a2 2 0 0 1 2-2h2" /><path d="M17 3h2a2 2 0 0 1 2 2v2" /><path d="M21 17v2a2 2 0 0 1-2 2h-2" /><path d="M7 21H5a2 2 0 0 1-2-2v-2" /><path d="M7 8h8" /><path d="M7 12h10" /><path d="M7 16h6" /></svg></button><button type="button" data-do="pin" aria-label="Pin on top" title="Pin on top"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 17v5" /><path d="M9 10.76a2 2 0 0 1-1.11 1.79l-1.78.9A2 2 0 0 0 5 15.24V16a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-.76a2 2 0 0 0-1.11-1.79l-1.78-.9A2 2 0 0 1 15 10.76V7a1 1 0 0 1 1-1 2 2 0 0 0 0-4H8a2 2 0 0 0 0 4 1 1 0 0 1 1 1z" /></svg></button><button type="button" data-do="rec" aria-label="Record video" title="Record video"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="1" /><circle cx="12" cy="12" r="10" /></svg></button><button type="button" data-do="save" aria-label="Save" title="Save"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V3" /><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" /><path d="m7 10 5 5 5-5" /></svg></button><button type="button" data-do="copy" class="main" aria-label="Copy" title="Copy"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect width="14" height="14" x="8" y="8" rx="2" ry="2" /><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" /></svg></button></div>
+      <div><button type="button" data-color="#ff453a" aria-pressed="false" aria-label="Color" style="--c:#ff453a"></button><button type="button" data-color="#ff9f0a" aria-pressed="false" aria-label="Color" style="--c:#ff9f0a"></button><button type="button" data-color="#ffd60a" aria-pressed="false" aria-label="Color" style="--c:#ffd60a"></button><button type="button" data-color="#30d158" aria-pressed="false" aria-label="Color" style="--c:#30d158"></button><button type="button" data-color="#0a84ff" aria-pressed="false" aria-label="Color" style="--c:#0a84ff"></button><button type="button" data-color="#bf5af2" aria-pressed="false" aria-label="Color" style="--c:#bf5af2"></button><button type="button" data-color="#ffffff" aria-pressed="false" aria-label="Color" style="--c:#ffffff"></button><button type="button" data-color="#1c1c1e" aria-pressed="false" aria-label="Color" style="--c:#1c1c1e"></button><i></i><button type="button" data-size="0" aria-pressed="false" aria-label="Thickness"><i style="--d:4px"></i></button><button type="button" data-size="1" aria-pressed="false" aria-label="Thickness"><i style="--d:7px"></i></button><button type="button" data-size="2" aria-pressed="false" aria-label="Thickness"><i style="--d:11px"></i></button></div>
     </div>
-    <div class="film">
-      <div class="top"><span>Mountains before dawn</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V3" /><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" /><path d="m7 10 5 5 5-5" /></svg><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 9V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v10c0 1.1.9 2 2 2h4" /><rect width="10" height="7" x="12" y="13" rx="2" /></svg><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6 6 18" /><path d="m6 6 12 12" /></svg></div>
-      <div class="speed"><span>Speed</span><output id="rate">1,5×</output><input id="speed" type="range" min="0.5" max="3" step="0.1" value="1.5" aria-label="Speed"></div>
-      <div class="bottom" aria-hidden="true"><span class="fill"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="14" y="3" width="5" height="18" rx="1" /><rect x="5" y="3" width="5" height="18" rx="1" /></svg></span><small>12:48</small><i></i><small>41:20</small><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M11 4.702a.705.705 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.705.705 0 0 0 11 19.298z" /><path d="M16 9a5 5 0 0 1 0 6" /><path d="M19.364 18.364a9 9 0 0 0 0-12.728" /></svg><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3H5a2 2 0 0 0-2 2v3" /><path d="M21 8V5a2 2 0 0 0-2-2h-3" /><path d="M3 16v3a2 2 0 0 0 2 2h3" /><path d="M16 21h3a2 2 0 0 0 2-2v-3" /></svg></div>
-    </div>
+    <div class="sh-rec" hidden><i></i><time>0:00</time><span>Recording, move the mouse</span><button type="button" data-do="stop">Stop</button></div>
+    <div class="sh-card" role="status" hidden><figure></figure><div><b></b><small></small></div></div>
+    <svg class="sh-hand" viewBox="0 0 24 32" width="24" height="32" aria-hidden="true"><path d="M1 1v23l5.5-5 4 9 4-1.700-4-8.800h7.500z" fill="#fff" stroke="#15171d" stroke-width="1.500" stroke-linejoin="round"/></svg>
   </div>
+  <p class="desk-note">This is a desktop. The screenshot is real: paste it into a chat.</p>
+  <dl class="nums"><div><dt>0.05 s</dt><dd>from the key press to the frame on screen</dd></div><div><dt>2.4 MB</dt><dd>the whole app, in a single file</dd></div><div><dt>0%</dt><dd>CPU until you call it</dd></div><div><dt>60 fps</dt><dd>screen recording with sound and cursor</dd></div></dl>
+  <dl class="can"><div><dt>Sees windows and buttons</dt><dd>One click, and the frame snaps to the edge.</dd></div><div><dt>Reads text</dt><dd>Copies words straight from the picture, offline.</dd></div><div><dt>Stitches long pages</dt><dd>Scroll through a chat and get it as one picture.</dd></div><div><dt>Pins on top</dt><dd>The shot stays above your windows while you need it.</dd></div></dl>
+  <p class="foot">Measured on two 2560 × 1440 screens with an RTX 4070 Ti SUPER.</p>
 </section>
 
-<section class="part" id="apps">
-  <header class="intro"><h2>Apps that <br>come along</h2><p>One style, one icon next to the clock. Install only the ones you need.</p></header>
-  <div class="grid">
-    <div class="card app c7 calc">
-      <img src="img/calc.webp" width="136" height="180" alt="">
-      <div>
-        <h3>Calculator</h3><p>Understands plain words: percentages, units, dates.</p>
-        <div class="display"><span id="expr">180 cm in feet</span><output id="sum" aria-live="polite">5.91 feet</output></div>
-        <div class="tries" role="group" aria-label="Examples">
-          <button type="button" data-sum="5.91 feet" aria-pressed="true">180 cm in feet</button>
-          <button type="button" data-sum="1,275" aria-pressed="false">1500 − 15%</button>
-          <button type="button" data-days="45" aria-pressed="false">today + 45 days</button>
-        </div>
-      </div>
+<section class="more" id="apps">
+  <h2>And three more apps</h2>
+  <div class="calc">
+    <img src="img/calc.webp" width="422" height="560" alt="" loading="lazy">
+    <div><h3>Calculator</h3><p>Type the way you think: percentages, units, dates.</p>
+      <div class="sum"><input id="expr" value="180 cm in feet" aria-label="Expression" spellcheck="false" autocomplete="off"><output id="sum" aria-live="polite"></output></div>
+      <div class="chips" role="group" aria-label="Examples"><button type="button" data-sum>180 cm in feet</button><button type="button" data-sum>1500 − 15%</button><button type="button" data-sum>today + 45 days</button></div>
     </div>
-    <div class="card app c5"><img src="img/shot.webp" width="180" height="179" alt=""><h3>Aether Shot</h3><p>A screenshot the moment you press PrtSc. Arrows, blur, screen recording and text straight from the picture.</p></div>
-    <div class="card app half"><img src="img/duet.webp" width="180" height="153" alt=""><h3>Aether Duet</h3><p>Translates whole conversations and remembers what they are about. Works with your own AI provider key.</p></div>
-    <div class="card app half"><img src="img/hub.webp" width="164" height="170" alt=""><h3>Aether Hub</h3><p>Installs and updates the apps and the browser itself. Don’t like an app’s new version? It brings the old one back.</p></div>
+  </div>
+  <div class="duo">
+    <div><img src="img/duet.webp" width="560" height="477" alt="" loading="lazy"><h3>Aether Duet</h3><p>Translates whole conversations and remembers what they are about. Works with your own AI provider key.</p></div>
+    <div><img src="img/hub.webp" width="541" height="560" alt="" loading="lazy"><h3>Aether Hub</h3><p>Installs and updates the apps and the browser itself. Don’t like an app’s new version? It brings the old one back.</p></div>
   </div>
 </section>
 
@@ -287,13 +295,16 @@
 </section>
 </main>
 
-<footer class="scene still aurora">
-  <img src="img/logo.webp" width="150" height="141" alt="">
+<footer>
+  <div class="back" aria-hidden="true"></div>
+<img src="img/logo.webp" width="150" height="141" alt="">
   <h2>One Aether instead of <br>three browsers</h2>
   <div class="cta soon"><a class="act" href="https://github.com/hezeka/aezer-hub">Follow the release</a><p>Coming soon to Windows 10 and 11. Free.</p></div>
   <div class="cta ready"><a class="act" href="https://github.com/hezeka/aezer-hub/releases/latest/download/AetherSetup.exe"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V3" /><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" /><path d="m7 10 5 5 5-5" /></svg>Download for Windows</a><p>Free · Windows 10 and 11 · about 200 MB · <a href="https://github.com/hezeka/aezer-hub/blob/main/INSTALL.md">Before you install</a></p></div>
   <p class="links"><a href="https://github.com/hezeka/aezer-hub">GitHub</a><a href="https://github.com/hezeka/aezer-hub/blob/main/PRIVACY.md">Privacy</a><a href="https://github.com/hezeka/aezer-hub/blob/main/LICENSE">License</a><a href="https://github.com/hezeka/aezer-hub/blob/main/THIRD-PARTY.md">Open-source parts</a><a href="https://github.com/hezeka/aezer-hub/issues/new/choose">Report a problem</a></p>
 </footer>
 <script src="site.js"></script>
+<script src="desk.js" defer></script>
+<script src="shot.js" defer></script>
 </body>
 </html>

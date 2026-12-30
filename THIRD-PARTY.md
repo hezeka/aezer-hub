@@ -28,6 +28,7 @@ Countries by IP address come from the [api.country.is](https://country.is/) serv
 | Part · Часть | License · Лицензия |
 |---|---|
 | [Inter](https://rsms.me/inter/), the font in Aether Shot · шрифт в Aether Shot | [OFL 1.1](licenses/OFL-1.1-inter.txt) |
+| [Onest](https://github.com/simpals/onest), the font on the website · шрифт сайта | [OFL 1.1](licenses/OFL-1.1-onest.txt) |
 | [Svelte](https://svelte.dev/), [Tauri API](https://tauri.app/) in Aether Duet · в Aether Duet | [MIT](licenses/MIT-aether-duet-interface.txt) |
 
 ## Rust libraries · Библиотеки Rust

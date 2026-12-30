@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Aether</title>
+  <link rel="stylesheet" href="demo.css">
+</head>
+<body>
+  <svg class="svg-defs" width="0" height="0" aria-hidden="true">
+    <defs><linearGradient id="brand-ring" x1="0" y1="0" x2="1" y2=".3">
+      <stop offset="0" stop-color="#52d4ff"></stop><stop offset=".5" stop-color="#4c6bff"></stop><stop offset="1" stop-color="#a27cff"></stop>
+    </linearGradient></defs>
+  </svg>
+  <div class="stand" id="stand" hidden></div>
+  <div class="desktop rw-desktop">
+    <div class="window rw-window" id="win">
+      <div class="rw-back" id="back" aria-hidden="true"></div>
+      <div class="caption" id="caption"></div>
+      <div class="tabstrip" id="tabstrip"></div>
+      <div class="toolbar" id="toolbar"></div>
+      <div class="body">
+        <nav class="rail" id="rail"></nav>
+        <main class="viewport flush" id="viewport"></main>
+        <aside class="rw-panel" id="panel" hidden></aside>
+      </div>
+      <div class="layer">
+        <div class="popover" id="pop" hidden></div>
+        <div class="popover sub" id="pop2" hidden></div>
+        <div id="dialog" hidden></div>
+        <div class="toast rw-toast" id="toast" role="status" hidden></div>
+      </div>
+    </div>
+  </div>
+  <script src="demo.js"></script>
+</body>
+</html>

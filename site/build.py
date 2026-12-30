@@ -15,9 +15,7 @@ from pathlib import Path
 HERE = Path(__file__).parent
 ROOT = HERE.parent
 DOCS = ROOT / 'docs'
-WALLS = 'dunes ridges silk aurora fluted orbit paper'.split()
-WALL_NAMES = {'dunes': ('Дюны', 'Dunes'), 'ridges': ('Хребты', 'Ridges'), 'silk': ('Шёлк', 'Silk'), 'aurora': ('Сияние', 'Aurora'),
-              'fluted': ('Стекло', 'Glass'), 'orbit': ('Орбита', 'Orbit'), 'paper': ('Бумага', 'Paper')}
+WALLS = ('dunes', 'ridges', 'lake')
 
 
 def load(name):
@@ -26,7 +24,7 @@ def load(name):
 
 page = (HERE / 'page.html').read_text('utf-8')
 texts, icons, compare = load('texts.json'), load('icons.json'), load('compare.json')
-used = {'m-y', 'm-p', 'm-n', 'k-what', 'k-foot', 'k-yandex'}
+used = {'m-y', 'm-p', 'm-n', 'k-what', 'k-foot', 'k-yandex', 'wall-dunes', 'wall-ridges', 'wall-lake'}
 
 
 def icon(name):
@@ -55,7 +53,7 @@ def fill(lang, root):
             return root
         used.add(name)
         return texts[name][lang]
-    walls = ''.join(f'<button type="button" data-wall="{w}" aria-label="{WALL_NAMES[w][lang]}" title="{WALL_NAMES[w][lang]}"></button>' for w in WALLS)
+    walls = ''.join(f'<button type="button" data-wall="{w}" aria-label="{texts["wall-" + w][lang]}" title="{texts["wall-" + w][lang]}"></button>' for w in WALLS)
     html = page.replace('{{walls}}', walls).replace('{{rows}}', rows(lang))
     return re.sub(r'\{\{(i|t):([\w-]+)\}\}', one, html)
 

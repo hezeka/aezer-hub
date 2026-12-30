@@ -25,6 +25,7 @@
   } catch (e) {}
 })(document.documentElement);
 </script>
+<link rel="preload" href="{{t:root}}fonts/onest-{{t:font}}.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="{{t:root}}site.css">
 </head>
 <body>
@@ -33,7 +34,7 @@
 <header class="bar">
   <a class="brand" href="#top"><img src="{{t:root}}img/logo-s.webp" width="28" height="26" alt="">Aether</a>
   <nav aria-label="{{t:nav}}">
-    <a href="#profiles">{{t:nav-profiles}}</a><a href="#shield">{{t:nav-shield}}</a><a href="#vault">{{t:nav-vault}}</a><a href="#apps">{{t:nav-apps}}</a><a href="#compare">{{t:nav-compare}}</a>
+    <a href="#profiles">{{t:nav-profiles}}</a><a href="#shield">{{t:nav-shield}}</a><a href="#vault">{{t:nav-vault}}</a><a href="#video">{{t:nav-video}}</a><a href="#shot">{{t:nav-shot}}</a><a href="#compare">{{t:nav-compare}}</a>
   </nav>
   <a class="tool" id="other" href="{{t:other-href}}" hreflang="{{t:other-lang}}" lang="{{t:other-lang}}" aria-label="{{t:other-name}}">{{t:other-short}}</a>
   <button class="tool" id="theme" type="button" aria-label="{{t:theme}}" title="{{t:theme}}"><span class="when-light">{{i:moon}}</span><span class="when-dark">{{i:sun}}</span></button>
@@ -42,14 +43,14 @@
 </header>
 
 <main id="main">
-<section class="scene hero" id="top">
+<section class="hero" id="top">
   <div class="wall" aria-hidden="true"><i></i><i></i></div>
   <h1>{{t:h1}}</h1>
   <p class="lead">{{t:lead}}</p>
   <div class="cta soon"><a class="act" href="https://github.com/hezeka/aezer-hub">{{t:cta-soon}}</a><p>{{t:cta-soon-note}}</p></div>
   <div class="cta ready"><a class="act" href="https://github.com/hezeka/aezer-hub/releases/latest/download/AetherSetup.exe">{{i:download}}{{t:cta}}</a><p>{{t:cta-note}} · <a href="{{t:install}}">{{t:before}}</a></p></div>
-
-  <div class="window" role="group" aria-label="{{t:window}}">
+  <div class="live" id="live" data-src="{{t:root}}demo/index.html" data-title="{{t:window}}">
+  <div class="window" role="group" aria-label="{{t:window}}" id="flat">
     <div class="tabs" aria-hidden="true">
       <div class="tabset for-personal"><span class="tab on"><img src="{{t:root}}img/logo-s.webp" alt="">{{t:new-tab}}</span><span class="tab"><b style="--c:#d9563f"></b>{{t:tab-recipes}}</span><span class="tab"><b style="--c:#2b8ae0"></b>{{t:tab-trip}}</span><span class="add">{{i:plus}}</span></div>
       <div class="tabset for-work"><span class="tab on"><b style="--c:#4c6bff"></b>{{t:tab-mail}}</span><span class="tab"><b style="--c:#1f9d6b"></b>{{t:tab-plan}}</span><span class="tab"><b style="--c:#b0642a"></b>{{t:tab-report}}</span><span class="add">{{i:plus}}</span></div>
@@ -73,7 +74,7 @@
         <div class="picture"><i></i><i></i></div>
         <time id="clock">14:32</time><span id="date"></span>
         <div class="ask">{{i:search}}{{t:search}}</div>
-        <span class="custom">{{i:sliders}}{{t:customize}}</span>
+        <div class="flat-tiles"><i><img src="{{t:root}}demo/assets/favicons/youtube.webp" alt="" loading="lazy"></i><i><img src="{{t:root}}demo/assets/favicons/gmail.webp" alt="" loading="lazy"></i><i><img src="{{t:root}}demo/assets/favicons/telegram.webp" alt="" loading="lazy"></i><i><img src="{{t:root}}demo/assets/favicons/habr.webp" alt="" loading="lazy"></i><i><img src="{{t:root}}demo/assets/favicons/kinopoisk.webp" alt="" loading="lazy"></i><i><img src="{{t:root}}demo/assets/favicons/vk.webp" alt="" loading="lazy"></i><i><img src="{{t:root}}demo/assets/favicons/maps.webp" alt="" loading="lazy"></i><i><img src="{{t:root}}demo/assets/favicons/music.webp" alt="" loading="lazy"></i></div><span class="custom">{{i:sliders}}{{t:customize}}</span>
       </div>
       <div class="view for-work mail">
         <aside><b>{{t:inbox}}<small>3</small></b><span>{{t:sent}}</span><span>{{t:drafts}}</span></aside>
@@ -93,89 +94,82 @@
     </div>
   </div>
 
-  <div class="dock">
-    <div class="seg" role="group" aria-label="{{t:switch}}">
-      <button type="button" data-set="personal">{{t:personal}}</button><button type="button" data-set="work">{{t:work}}</button><button type="button" data-set="test">{{t:test}}</button>
+  </div>
+</section>
+<div class="try">
+  <p>{{t:live}}</p>
+  <div class="chips">
+    <button type="button" data-try="tune">{{i:tune}}{{t:do-tune}}</button><button type="button" data-try="profile">{{i:people}}{{t:do-profile}}</button><button type="button" data-try="shield">{{i:shield}}{{t:do-shield}}</button><button type="button" data-try="menu">{{i:menu}}{{t:do-menu}}</button><button type="button" data-try="set">{{i:gear}}{{t:do-set}}</button>
+  </div>
+  <div class="picks" role="group" aria-label="{{t:walls}}">{{walls}}</div>
+</div>
+
+<section class="net" id="profiles">
+  <header class="side"><h2>{{t:p-h}}</h2><p>{{t:p-1}}</p></header>
+  <div class="wire" id="route">
+    <i class="thread" aria-hidden="true"></i>
+    <div class="stop"><span class="face test big">{{i:flask}}</span><b>{{t:test}}</b><small>{{t:p-me}}</small></div>
+    <div class="stop"><span class="flag de" id="flag" aria-hidden="true"></span><b id="land"></b><small id="ping"></small></div>
+    <div class="stop"><span class="netface" aria-hidden="true">{{i:globe}}</span><b>{{t:p-sites}}</b></div>
+  </div>
+  <div class="lands" role="group" aria-label="{{t:p-try}}" id="lands"></div>
+  <dl class="sees" aria-live="polite" id="sees"><div><dt>{{t:p-city}}</dt><dd id="city"></dd></div><div><dt>{{t:p-time}}</dt><dd id="there"></dd></div><div><dt>{{t:p-lang}}</dt><dd id="tongue"></dd></div><p>{{t:p-safe}}</p></dl>
+</section>
+
+<section class="links" id="links">
+  <img class="gem" data-drift="-.14" src="{{t:root}}img/prism.webp" width="560" height="520" alt="">
+  <div class="words"><h2>{{t:pr-h}}</h2><p>{{t:pr-1}}</p></div>
+  <div class="chat" id="chat">
+    <p class="in"><b>{{t:pr-who}}</b>{{t:pr-m1}}<br><a href="#links" id="link">code.example/notes/42</a></p>
+    <p class="out">{{t:pr-m2}}</p>
+    <div class="menu" id="prism" hidden>
+      <p class="from"><b>code.example</b>{{t:pr-from}}</p>
+      <button type="button" data-open="{{t:personal}}"><img src="{{t:root}}img/logo-s.webp" alt="">{{t:personal}}<kbd>1</kbd></button>
+      <button type="button" data-open="{{t:work}}"><span class="face work">{{i:case}}</span>{{t:work}}<kbd>2</kbd></button>
+      <button type="button" data-open="{{t:test}}"><span class="face test">{{i:flask}}</span>{{t:test}}<kbd>3</kbd></button>
+      <button type="button" data-open="{{t:pr-other}}"><span class="face none">{{i:globe}}</span>{{t:pr-other}}<kbd>4</kbd></button>
+      <label class="tick"><input type="checkbox" checked>{{t:pr-remember}}</label>
     </div>
-    <p aria-live="polite"><span class="for-personal">{{t:say-personal}}</span><span class="for-work">{{t:say-work}}</span><span class="for-test">{{t:say-test}}</span></p>
-    <div class="picks" role="group" aria-label="{{t:walls}}">{{walls}}</div>
+    <p class="done" id="opened" role="status" hidden>{{i:check}}<span>{{t:pr-done}} <b></b></span></p>
   </div>
 </section>
 
-<section class="part" id="profiles">
-  <header class="intro"><h2>{{t:p-h}}</h2><p>{{t:p-1}}</p></header>
-  <div class="grid">
-    <div class="card wide route" id="route">
-      <div class="say"><h3>{{t:r-h}}</h3><p>{{t:r-1}}</p>
-        <label class="switch"><input type="checkbox" role="switch" id="proxy" checked><i></i><span>{{t:p-switch}}</span></label>
-      </div>
-      <div class="path" aria-live="polite">
-        <div class="stop"><span class="face test big">{{i:flask}}</span><b>{{t:test}}</b><small>{{t:p-me}}</small></div>
-        <i class="line"></i>
-        <div class="stop"><span class="flag" aria-hidden="true"></span><b>{{t:p-de}}</b><small><span class="up">{{t:p-ms}}</span><span class="fail bad">{{t:p-none}}</span></small></div>
-        <i class="line"></i>
-        <div class="stop"><span class="net" aria-hidden="true">{{i:globe}}</span><b>{{t:p-sites}}</b><small><span class="up">{{t:p-see}}</span><span class="fail">{{t:p-dont}}</span></small></div>
-      </div>
-    </div>
-    <div class="card half">
-      <h3>{{t:t-h}}</h3><p>{{t:t-1}}</p>
-      <ul class="cities">
-        <li><img src="{{t:root}}img/logo-s.webp" width="40" height="38" alt=""><span><b>{{t:personal}}</b>{{t:t-win}}</span><time data-zone=""></time></li>
-        <li><span class="face work mid">{{i:case}}</span><span><b>{{t:work}}</b>{{t:t-lon}}</span><time data-zone="Europe/London"></time></li>
-        <li><span class="face test mid">{{i:flask}}</span><span><b>{{t:test}}</b>{{t:t-ber}}</span><time data-zone="Europe/Berlin"></time></li>
-      </ul>
-    </div>
-    <div class="card half">
-      <h3>{{t:pr-h}}</h3><p>{{t:pr-1}}</p>
-      <div class="prism">
-        <img class="gem" src="{{t:root}}img/prism.webp" width="150" height="139" alt="">
-        <div class="menu">
-          <p class="from"><b>code.example</b>{{t:pr-from}}</p>
-          <button type="button" data-open aria-pressed="false"><img src="{{t:root}}img/logo-s.webp" alt="">{{t:personal}}{{i:check}}</button>
-          <button type="button" data-open aria-pressed="true"><span class="face work">{{i:case}}</span>{{t:work}}{{i:check}}</button>
-          <button type="button" data-open aria-pressed="false"><span class="face test">{{i:flask}}</span>{{t:test}}{{i:check}}</button>
-          <button type="button" data-open aria-pressed="false"><span class="face none">{{i:globe}}</span>{{t:pr-other}}{{i:check}}</button>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="part" id="shield">
-  <header class="intro"><h2>{{t:s-h}}</h2><p>{{t:s-1}}</p></header>
-  <div class="card shield">
-    <div class="news" aria-hidden="true">
-      <div class="url">{{i:lock}}<span>herald.example/north<em>?utm_source=mail&amp;click_id=81f2</em></span></div>
-      <div class="paper">
-        <div class="banner"><small>{{t:n-ad}}</small><b>{{t:n-ad-t}}</b><span>{{t:n-ad-s}}</span></div>
-        <div class="mast"><strong>{{t:n-name}}</strong><span class="me"><i>A</i>{{t:n-signed}}</span><span class="guest">{{t:n-signin}}</span></div>
-        <h4>{{t:n-title}}</h4>
-        <div class="sky"></div>
-        <div class="cols"><div class="lines"><i></i><i></i><i></i><i></i></div><div class="side"><small>{{t:n-ad}}</small><b>−50%</b></div></div>
-        <div class="cookie"><span>{{t:n-cookie}}</span><b>{{t:n-accept}}</b></div>
-      </div>
-    </div>
+<section class="shield" id="shield">
+  <div class="words">
+    <h2>{{t:s-h}}</h2>
+    <p>{{t:s-1}}</p>
     <fieldset class="levels">
-      <legend>{{t:s-q}}</legend>
+      <legend class="sr">{{t:s-q}}</legend>
       <label><input type="radio" name="level" value="off"><span><b>{{t:s-off}}</b>{{t:s-off-d}}</span></label>
       <label><input type="radio" name="level" value="soft"><span><b>{{t:s-soft}}</b>{{t:s-soft-d}}</span></label>
       <label><input type="radio" name="level" value="mid" checked><span><b>{{t:s-mid}}</b>{{t:s-mid-d}}</span></label>
       <label><input type="radio" name="level" value="hard"><span><b>{{t:s-hard}}</b>{{t:s-hard-d}}</span></label>
     </fieldset>
   </div>
+  <div class="news" aria-hidden="true">
+    <div class="url">{{i:lock}}<span>herald.example/north<em>?utm_source=mail&amp;click_id=81f2</em></span></div>
+    <div class="paper">
+      <div class="ad banner"><div><small>{{t:n-ad}}</small><b>{{t:n-ad-t}}</b><span>{{t:n-ad-s}}</span></div></div>
+      <div class="mast"><strong>{{t:n-name}}</strong><span class="me"><i>A</i>{{t:n-signed}}</span><span class="guest">{{t:n-signin}}</span></div>
+      <h4>{{t:n-title}}</h4>
+      <div class="cols"><div class="sky"></div><div class="ad tower"><div><small>{{t:n-ad}}</small><b>−50%</b></div></div></div>
+      <div class="lines"><i></i><i></i><i></i><i></i></div>
+      <div class="cookie"><span>{{t:n-cookie}}</span><b>{{t:n-accept}}</b></div>
+    </div>
+  </div>
 </section>
 
-<section class="part" id="vault">
-  <div class="scene still silk vaults">
-    <div class="words">
-      <img src="{{t:root}}img/vault.webp" width="118" height="140" alt="">
-      <h2>{{t:v-h}}</h2>
-      <p>{{t:v-1}}</p>
-      <dl class="keys">
-        <div><dt><kbd>Ctrl</kbd><kbd>Shift</kbd><kbd>Space</kbd></dt><dd>{{t:v-k1}}</dd></div>
-        <div><dt><kbd>Win</kbd><kbd>V</kbd></dt><dd>{{t:v-k2}}</dd></div>
-      </dl>
+<section class="vaults" id="vault">
+  <div class="back" aria-hidden="true"></div>
+  <img class="gem" data-drift="-.1" src="{{t:root}}img/vault.webp" width="471" height="560" alt="">
+  <div class="words">
+    <h2>{{t:v-h}}</h2>
+    <p>{{t:v-1}}</p>
+    <div class="keys">
+      <button type="button" data-vault="pass" aria-pressed="true"><span><kbd>Ctrl</kbd><kbd>Shift</kbd><kbd>Space</kbd></span>{{t:v-k1}}</button>
+      <button type="button" data-vault="clip" aria-pressed="false"><span><kbd>Win</kbd><kbd>V</kbd></span>{{t:v-k2}}</button>
     </div>
+  </div>
     <div class="glass vault" data-tab="pass">
       <header>{{i:search}}<span class="find">{{t:v-find}}</span><div class="seg"><button type="button" data-vault="pass" aria-pressed="true">{{t:v-pass}}</button><button type="button" data-vault="clip" aria-pressed="false">{{t:v-clip}}</button></div></header>
       <ul class="list pass">
@@ -193,63 +187,77 @@
         <li><b class="ico flat">{{i:text}}</b><span>{{t:v-c4}}<small>{{t:v-c4s}}</small></span></li>
       </ul>
     </div>
+</section>
+<div class="twins">
+  <div>
+    <h3>{{t:d-h}}</h3><p>{{t:d-1}}</p>
+    <div class="form">
+      <div class="seg" role="group" aria-label="{{t:d-who}}"><button type="button" data-who="{{t:d-v1}}" aria-pressed="true">{{t:d-p1}}</button><button type="button" data-who="{{t:d-v2}}" aria-pressed="false">{{t:d-p2}}</button><button type="button" data-who="{{t:d-v3}}" aria-pressed="false">{{t:d-p3}}</button></div>
+      <dl id="who"><div><dt>{{t:d-f1}}</dt><dd></dd></div><div><dt>{{t:d-f2}}</dt><dd></dd></div><div><dt>{{t:d-f3}}</dt><dd></dd></div><div><dt>{{t:d-f4}}</dt><dd></dd></div></dl>
+    </div>
   </div>
-  <div class="grid">
-    <div class="card half">
-      <h3>{{t:d-h}}</h3><p>{{t:d-1}}</p>
-      <div class="form">
-        <div class="seg" role="group" aria-label="{{t:d-who}}"><button type="button" data-who="{{t:d-v1}}" aria-pressed="true">{{t:d-p1}}</button><button type="button" data-who="{{t:d-v2}}" aria-pressed="false">{{t:d-p2}}</button><button type="button" data-who="{{t:d-v3}}" aria-pressed="false">{{t:d-p3}}</button></div>
-        <dl id="who"><div><dt>{{t:d-f1}}</dt><dd></dd></div><div><dt>{{t:d-f2}}</dt><dd></dd></div><div><dt>{{t:d-f3}}</dt><dd></dd></div><div><dt>{{t:d-f4}}</dt><dd></dd></div></dl>
-      </div>
+  <div>
+    <h3>{{t:w-h}}</h3><p>{{t:w-1}}</p>
+    <div class="letter" id="letter">
+      <textarea class="typed" aria-label="{{t:w-h}}" spellcheck="false">{{t:w-text}}</textarea>
+      <p class="lost">{{t:w-lost}}</p>
+      <button type="button" class="plain typed" id="lose">{{i:x}}{{t:w-close}}</button>
+      <button type="button" class="plain lost" id="restore">{{i:undo}}{{t:w-back}}</button>
     </div>
-    <div class="card half">
-      <h3>{{t:w-h}}</h3><p>{{t:w-1}}</p>
-      <div class="letter" id="letter">
-        <p class="typed">{{t:w-text}}<i></i></p>
-        <p class="lost">{{t:w-lost}}</p>
-        <button type="button" class="plain typed" id="lose">{{i:x}}{{t:w-close}}</button>
-        <button type="button" class="plain lost" id="restore">{{i:undo}}{{t:w-back}}</button>
-      </div>
+  </div>
+</div>
+
+<section class="cinema" id="video">
+  <div class="seat" id="seat">
+    <div class="film" id="film">
+      <canvas width="1920" height="1080"></canvas>
+      <div class="vd-bar"><button type="button" id="out">{{i:pip}}{{t:m-out}}</button><i></i><button type="button" class="rate" id="rate" aria-label="{{t:m-speed}}" title="{{t:m-speed}}">1×</button></div>
+      <div class="vd-osd" id="osd" aria-hidden="true">{{i:gauge}}<span></span></div>
+      <div class="top"><span>{{t:m-title}}</span><button type="button" id="back" aria-label="{{t:m-back}}" title="{{t:m-back}}">{{i:x}}</button></div>
+      <div class="bottom"><button type="button" id="play" aria-label="{{t:m-play}}"><span class="fill on">{{i:pause}}</span><span class="fill off">{{i:play}}</span></button><button type="button" class="jump" data-jump="-10" aria-label="{{t:m-seek-b}}">{{i:back10}}</button><button type="button" class="jump" data-jump="10" aria-label="{{t:m-seek-f}}">{{i:fwd10}}</button><small id="now">0:00</small><input type="range" id="seek" min="0" max="180" step=".1" value="24" aria-label="{{t:m-title}}"><small>3:00</small></div>
     </div>
+    <p class="away"><span>{{t:m-away}}</span><button type="button" class="plain" id="home">{{t:m-back}}</button></p>
+  </div>
+  <div class="under">
+    <div><h2>{{t:m-h}}</h2><p>{{t:m-1}}</p><p class="hot"><kbd>S</kbd><kbd>D</kbd> {{t:m-keys}} <kbd>R</kbd> {{t:m-key-r}}</p></div>
+    <dl><div><dt>{{t:m-f1}}</dt><dd>{{t:m-f1d}}</dd></div><div><dt>{{t:m-f2}}</dt><dd>{{t:m-f2d}}</dd></div><div><dt>{{t:m-f3}}</dt><dd>{{t:m-f3d}}</dd></div></dl>
   </div>
 </section>
 
-<section class="part" id="video">
-  <div class="scene still orbit player">
-    <div class="words">
-      <h2>{{t:m-h}}</h2>
-      <p>{{t:m-1}}</p>
-      <dl class="keys row">
-        <div><dt><kbd>S</kbd></dt><dd>{{t:m-slow}}</dd></div>
-        <div><dt><kbd>D</kbd></dt><dd>{{t:m-fast}}</dd></div>
-      </dl>
+<section class="shots" id="shot">
+  <img class="gem" data-drift="-.12" src="{{t:root}}img/shot.webp" width="560" height="558" alt="">
+  <header><h2>{{t:h-h}}</h2><p>{{t:h-1}}</p></header>
+  <div class="desk" id="desk" data-text="{{t:x-text}}" data-copied="{{t:x-copied}}" data-paste="{{t:x-paste}}" data-ready="{{t:x-ready}}" data-saved="{{t:x-saved}}" data-words="{{t:x-wordsdone}}" data-nowords="{{t:x-nowords}}" data-video="{{t:x-video}}" data-hello="{{t:x-hello}}" data-unpin="{{t:x-unpin}}">
+    <img class="desk-img" src="{{t:root}}img/desk-{{t:lang}}.webp" alt="" loading="lazy" draggable="false">
+    <canvas class="desk-ink" aria-hidden="true"></canvas>
+    <button type="button" class="sh-start"><kbd>PrtSc</kbd><span>{{t:h-start}}</span></button>
+    <span class="sh-tag" hidden></span>
+    <div class="sh-bar" hidden>
+      <div><button type="button" data-tool="pen" aria-pressed="false" aria-label="{{t:x-pen}}" title="{{t:x-pen}}">{{i:s-pen}}</button><button type="button" data-tool="rect" aria-pressed="false" aria-label="{{t:x-rect}}" title="{{t:x-rect}}">{{i:s-rect}}</button><button type="button" data-tool="oval" aria-pressed="false" aria-label="{{t:x-oval}}" title="{{t:x-oval}}">{{i:s-oval}}</button><button type="button" data-tool="arrow" aria-pressed="false" aria-label="{{t:x-arrow}}" title="{{t:x-arrow}}">{{i:s-arrow}}</button><button type="button" data-tool="line" aria-pressed="false" aria-label="{{t:x-line}}" title="{{t:x-line}}">{{i:s-line}}</button><button type="button" data-tool="marker" aria-pressed="false" aria-label="{{t:x-marker}}" title="{{t:x-marker}}">{{i:s-marker}}</button><button type="button" data-tool="text" aria-pressed="false" aria-label="{{t:x-text}}" title="{{t:x-text}}">{{i:s-text}}</button><button type="button" data-tool="step" aria-pressed="false" aria-label="{{t:x-step}}" title="{{t:x-step}}"><b>1</b></button><button type="button" data-tool="blur" aria-pressed="false" aria-label="{{t:x-blur}}" title="{{t:x-blur}}">{{i:s-blur}}</button><i></i><button type="button" data-do="undo" aria-label="{{t:x-undo}}" title="{{t:x-undo}}">{{i:s-undo}}</button><button type="button" data-do="redo" aria-label="{{t:x-redo}}" title="{{t:x-redo}}">{{i:s-redo}}</button><i></i><button type="button" data-do="close" aria-label="{{t:x-close}}" title="{{t:x-close}}">{{i:x}}</button><button type="button" data-do="words" aria-label="{{t:x-words}}" title="{{t:x-words}}">{{i:s-words}}</button><button type="button" data-do="pin" aria-label="{{t:x-pin}}" title="{{t:x-pin}}">{{i:s-pin}}</button><button type="button" data-do="rec" aria-label="{{t:x-rec}}" title="{{t:x-rec}}">{{i:s-rec}}</button><button type="button" data-do="save" aria-label="{{t:x-save}}" title="{{t:x-save}}">{{i:s-save}}</button><button type="button" data-do="copy" class="main" aria-label="{{t:x-copy}}" title="{{t:x-copy}}">{{i:copy}}</button></div>
+      <div><button type="button" data-color="#ff453a" aria-pressed="false" aria-label="{{t:x-color}}" style="--c:#ff453a"></button><button type="button" data-color="#ff9f0a" aria-pressed="false" aria-label="{{t:x-color}}" style="--c:#ff9f0a"></button><button type="button" data-color="#ffd60a" aria-pressed="false" aria-label="{{t:x-color}}" style="--c:#ffd60a"></button><button type="button" data-color="#30d158" aria-pressed="false" aria-label="{{t:x-color}}" style="--c:#30d158"></button><button type="button" data-color="#0a84ff" aria-pressed="false" aria-label="{{t:x-color}}" style="--c:#0a84ff"></button><button type="button" data-color="#bf5af2" aria-pressed="false" aria-label="{{t:x-color}}" style="--c:#bf5af2"></button><button type="button" data-color="#ffffff" aria-pressed="false" aria-label="{{t:x-color}}" style="--c:#ffffff"></button><button type="button" data-color="#1c1c1e" aria-pressed="false" aria-label="{{t:x-color}}" style="--c:#1c1c1e"></button><i></i><button type="button" data-size="0" aria-pressed="false" aria-label="{{t:x-size}}"><i style="--d:4px"></i></button><button type="button" data-size="1" aria-pressed="false" aria-label="{{t:x-size}}"><i style="--d:7px"></i></button><button type="button" data-size="2" aria-pressed="false" aria-label="{{t:x-size}}"><i style="--d:11px"></i></button></div>
     </div>
-    <div class="film">
-      <div class="top"><span>{{t:m-title}}</span>{{i:download}}{{i:pip}}{{i:x}}</div>
-      <div class="speed"><span>{{t:m-speed}}</span><output id="rate">1,5×</output><input id="speed" type="range" min="0.5" max="3" step="0.1" value="1.5" aria-label="{{t:m-speed}}"></div>
-      <div class="bottom" aria-hidden="true"><span class="fill">{{i:pause}}</span><small>12:48</small><i></i><small>41:20</small>{{i:volume}}{{i:full}}</div>
-    </div>
+    <div class="sh-rec" hidden><i></i><time>0:00</time><span>{{t:x-recording}}</span><button type="button" data-do="stop">{{t:x-stop}}</button></div>
+    <div class="sh-card" role="status" hidden><figure></figure><div><b></b><small></small></div></div>
+    <svg class="sh-hand" viewBox="0 0 24 32" width="24" height="32" aria-hidden="true"><path d="M1 1v23l5.5-5 4 9 4-1.700-4-8.800h7.500z" fill="#fff" stroke="#15171d" stroke-width="1.500" stroke-linejoin="round"/></svg>
   </div>
+  <p class="desk-note">{{t:h-or}}</p>
+  <dl class="nums"><div><dt>{{t:h-n1}}</dt><dd>{{t:h-n1d}}</dd></div><div><dt>{{t:h-n2}}</dt><dd>{{t:h-n2d}}</dd></div><div><dt>{{t:h-n3}}</dt><dd>{{t:h-n3d}}</dd></div><div><dt>{{t:h-n4}}</dt><dd>{{t:h-n4d}}</dd></div></dl>
+  <dl class="can"><div><dt>{{t:h-f1}}</dt><dd>{{t:h-f1d}}</dd></div><div><dt>{{t:h-f2}}</dt><dd>{{t:h-f2d}}</dd></div><div><dt>{{t:h-f3}}</dt><dd>{{t:h-f3d}}</dd></div><div><dt>{{t:h-f4}}</dt><dd>{{t:h-f4d}}</dd></div></dl>
+  <p class="foot">{{t:h-foot}}</p>
 </section>
 
-<section class="part" id="apps">
-  <header class="intro"><h2>{{t:a-h}}</h2><p>{{t:a-1}}</p></header>
-  <div class="grid">
-    <div class="card app c7 calc">
-      <img src="{{t:root}}img/calc.webp" width="136" height="180" alt="">
-      <div>
-        <h3>{{t:calc}}</h3><p>{{t:c-1}}</p>
-        <div class="display"><span id="expr">{{t:c-e1}}</span><output id="sum" aria-live="polite">{{t:c-r1}}</output></div>
-        <div class="tries" role="group" aria-label="{{t:c-try}}">
-          <button type="button" data-sum="{{t:c-r1}}" aria-pressed="true">{{t:c-e1}}</button>
-          <button type="button" data-sum="{{t:c-r2}}" aria-pressed="false">{{t:c-e2}}</button>
-          <button type="button" data-days="45" aria-pressed="false">{{t:c-e3}}</button>
-        </div>
-      </div>
+<section class="more" id="apps">
+  <h2>{{t:a-h}}</h2>
+  <div class="calc">
+    <img src="{{t:root}}img/calc.webp" width="422" height="560" alt="" loading="lazy">
+    <div><h3>{{t:calc}}</h3><p>{{t:c-1}}</p>
+      <div class="sum"><input id="expr" value="{{t:c-e1}}" aria-label="{{t:c-field}}" spellcheck="false" autocomplete="off"><output id="sum" aria-live="polite"></output></div>
+      <div class="chips" role="group" aria-label="{{t:c-try}}"><button type="button" data-sum>{{t:c-e1}}</button><button type="button" data-sum>{{t:c-e2}}</button><button type="button" data-sum>{{t:c-e3}}</button></div>
     </div>
-    <div class="card app c5"><img src="{{t:root}}img/shot.webp" width="180" height="179" alt=""><h3>Aether Shot</h3><p>{{t:shot-1}}</p></div>
-    <div class="card app half"><img src="{{t:root}}img/duet.webp" width="180" height="153" alt=""><h3>Aether Duet</h3><p>{{t:duet-1}}</p></div>
-    <div class="card app half"><img src="{{t:root}}img/hub.webp" width="164" height="170" alt=""><h3>Aether Hub</h3><p>{{t:hub-1}}</p></div>
+  </div>
+  <div class="duo">
+    <div><img src="{{t:root}}img/duet.webp" width="560" height="477" alt="" loading="lazy"><h3>Aether Duet</h3><p>{{t:duet-1}}</p></div>
+    <div><img src="{{t:root}}img/hub.webp" width="541" height="560" alt="" loading="lazy"><h3>Aether Hub</h3><p>{{t:hub-1}}</p></div>
   </div>
 </section>
 
@@ -263,13 +271,16 @@
 </section>
 </main>
 
-<footer class="scene still aurora">
-  <img src="{{t:root}}img/logo.webp" width="150" height="141" alt="">
+<footer>
+  <div class="back" aria-hidden="true"></div>
+<img src="{{t:root}}img/logo.webp" width="150" height="141" alt="">
   <h2>{{t:e-h}}</h2>
   <div class="cta soon"><a class="act" href="https://github.com/hezeka/aezer-hub">{{t:cta-soon}}</a><p>{{t:cta-soon-note}}</p></div>
   <div class="cta ready"><a class="act" href="https://github.com/hezeka/aezer-hub/releases/latest/download/AetherSetup.exe">{{i:download}}{{t:cta}}</a><p>{{t:cta-note}} · <a href="{{t:install}}">{{t:before}}</a></p></div>
   <p class="links"><a href="{{t:readme}}">GitHub</a><a href="{{t:privacy}}">{{t:f-privacy}}</a><a href="https://github.com/hezeka/aezer-hub/blob/main/LICENSE">{{t:f-license}}</a><a href="https://github.com/hezeka/aezer-hub/blob/main/THIRD-PARTY.md">{{t:f-parts}}</a><a href="https://github.com/hezeka/aezer-hub/issues/new/choose">{{t:f-issue}}</a></p>
 </footer>
 <script src="{{t:root}}site.js"></script>
+<script src="{{t:root}}desk.js" defer></script>
+<script src="{{t:root}}shot.js" defer></script>
 </body>
 </html>
