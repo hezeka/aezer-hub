@@ -1,6 +1,9 @@
-"""Собирает сайт: page.html + texts.json + icons.json -> docs/index.html (English) и docs/ru/index.html.
+"""Собирает сайт и таблицы сравнения.
 
     python site/build.py
+
+page.html + texts.json + icons.json + compare.json -> docs/index.html (English), docs/ru/index.html,
+таблица между метками compare в README.md и README.ru.md, источники в COMPARISON.md и COMPARISON.ru.md.
 
 Стили и сценарий правятся сразу в docs/site.css и docs/site.js. docs/catalog.json сайт только читает:
 пока его нет, кнопка ведёт на GitHub, появился — на установщик.
@@ -10,28 +13,80 @@ import re
 from pathlib import Path
 
 HERE = Path(__file__).parent
-DOCS = HERE.parent / 'docs'
+ROOT = HERE.parent
+DOCS = ROOT / 'docs'
+WALLS = 'dunes ridges silk aurora fluted orbit paper'.split()
+WALL_NAMES = {'dunes': ('Дюны', 'Dunes'), 'ridges': ('Хребты', 'Ridges'), 'silk': ('Шёлк', 'Silk'), 'aurora': ('Сияние', 'Aurora'),
+              'fluted': ('Стекло', 'Glass'), 'orbit': ('Орбита', 'Orbit'), 'paper': ('Бумага', 'Paper')}
+
+
+def load(name):
+    return json.loads((HERE / name).read_text('utf-8'))
+
+
 page = (HERE / 'page.html').read_text('utf-8')
-texts = json.loads((HERE / 'texts.json').read_text('utf-8'))
-icons = json.loads((HERE / 'icons.json').read_text('utf-8'))
-used = set()
+texts, icons, compare = load('texts.json'), load('icons.json'), load('compare.json')
+used = {'m-y', 'm-p', 'm-n', 'k-what', 'k-foot', 'k-yandex'}
+
+
+def icon(name):
+    return f'<svg class="i" viewBox="0 0 24 24" aria-hidden="true">{icons[name]}</svg>'
+
+
+def rows(lang):
+    out = []
+    for group in compare['groups']:
+        out.append(f'<tbody><tr class="group"><th scope="rowgroup">{group["name"][lang]}</th><td class="our"></td><td></td><td></td><td></td><td></td></tr>')
+        for row in group['rows']:
+            note = f'<small>{row["note"][lang]}</small>' if 'note' in row else ''
+            cells = ''.join(f'<td{" class=our" if k == 0 else ""}><span class="mark {m}">{icon("check") if m == "y" else ""}</span><span class="sr">{texts["m-" + m][lang]}</span></td>'
+                            for k, m in enumerate(row['marks'].split()))
+            out.append(f'<tr><th scope="row">{row["name"][lang]}{note}</th>{cells}</tr>')
+        out.append('</tbody>')
+    return '\n'.join(out)
 
 
 def fill(lang, root):
     def one(match):
         kind, name = match[1], match[2]
         if kind == 'i':
-            return f'<svg class="i" viewBox="0 0 24 24" aria-hidden="true">{icons[name]}</svg>'
+            return icon(name)
         if name == 'root':
             return root
         used.add(name)
         return texts[name][lang]
-    return re.sub(r'\{\{(i|t):([\w-]+)\}\}', one, page)
+    walls = ''.join(f'<button type="button" data-wall="{w}" aria-label="{WALL_NAMES[w][lang]}" title="{WALL_NAMES[w][lang]}"></button>' for w in WALLS)
+    html = page.replace('{{walls}}', walls).replace('{{rows}}', rows(lang))
+    return re.sub(r'\{\{(i|t):([\w-]+)\}\}', one, html)
+
+
+def table(lang):
+    sign = {'y': '✓', 'p': '◐', 'n': '—'}
+    head = [texts['k-what'][lang], 'Aether', 'Chrome', texts['k-yandex'][lang], 'Brave', 'Edge']
+    lines = ['| ' + ' | '.join(head) + ' |', '| :-- |' + ' :-: |' * 5]
+    for group in compare['groups']:
+        for row in group['rows']:
+            name = row['name'][lang] + (f'<br><sub>{row["note"][lang]}</sub>' if 'note' in row else '')
+            lines.append(f'| {name} | ' + ' | '.join(sign[m] for m in row['marks'].split()) + ' |')
+    legend = ', '.join(f'{sign[m]} {texts["m-" + m][lang]}' for m in 'ypn')
+    return '\n'.join(lines) + f'\n\n<sub>{legend[0].upper() + legend[1:]}. {texts["k-foot"][lang]}</sub>'
+
+
+def write(path, text):
+    path.write_text(text, 'utf-8', newline='\n')
 
 
 (DOCS / 'ru').mkdir(exist_ok=True)
-(DOCS / 'ru' / 'index.html').write_text(fill(0, '../'), 'utf-8', newline='\n')
-(DOCS / 'index.html').write_text(fill(1, ''), 'utf-8', newline='\n')
+write(DOCS / 'ru' / 'index.html', fill(0, '../'))
+write(DOCS / 'index.html', fill(1, ''))
+for lang, end in ((0, '.ru.md'), (1, '.md')):
+    readme = ROOT / ('README' + end)
+    write(readme, re.sub(r'(<!-- compare -->\n).*?(<!-- /compare -->)', lambda m: m[1] + '\n' + table(lang) + '\n\n' + m[2], readme.read_text('utf-8'), flags=re.S))
+    about = compare['about']
+    parts = [f'# {about["title"][lang]}', about['intro'][lang], table(lang)]
+    for name, links in compare['sources'].items():
+        parts.append(f'## {name if name != "yandex" else about["yandex"][lang]}\n\n' + '\n'.join(f'- [{t[lang]}]({u})' for t, u in links))
+    write(ROOT / ('COMPARISON' + end), '\n\n'.join(parts) + '\n')
 for name in texts.keys() - used:
     print('Не используется:', name)
-print('Готово: docs/index.html, docs/ru/index.html')
+print('Готово')

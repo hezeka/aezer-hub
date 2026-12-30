@@ -86,12 +86,37 @@ Prism asks which profile or browser to open a link in, and remembers your answer
 
 The installer offers both: Aether Shot is already ticked, Aether Duet isn’t. You can add them later in Aether Hub, which also keeps everything up to date.
 
-## Good to know first
+## Next to other browsers
 
-- **Windows will warn you about the installer.** It isn’t signed yet, and with Smart App Control on, Aether won’t install at all. [What you’ll see and how to check the file](INSTALL.md)
-- **Aether doesn’t warn about dangerous sites and downloads the way Chrome does.** That service from Google doesn’t work here. [What goes online and what doesn’t](PRIVACY.md)
-- **Netflix, Spotify, Kinopoisk and Okko don’t play in Aether.** You’ll need another browser for them. Regular video plays.
-- **Aether is free, but its code is closed.** [License](LICENSE) · [Open-source parts](THIRD-PARTY.md)
+<!-- compare -->
+
+| Feature | Aether | Chrome | Yandex | Brave | Edge |
+| :-- | :-: | :-: | :-: | :-: | :-: |
+| Chrome Web Store extensions | ✓ | ✓ | ✓ | ✓ | ✓ |
+| Page translation on your own computer<br><sub>Others send the text to a server</sub> | ✓ | — | — | — | — |
+| Sync between devices | — | ✓ | ✓ | ✓ | ✓ |
+| Phone version | — | ✓ | ✓ | ✓ | ✓ |
+| Fills in passport details for you<br><sub>Aether remembers documents for the whole family</sub> | ✓ | ✓ | ◐ | — | ✓ |
+| Separate tabs and sign-ins | ✓ | ✓ | ✓ | ✓ | ✓ |
+| A proxy for each profile | ✓ | — | — | — | — |
+| Links from your mail open in the right profile | ✓ | — | — | — | ✓ |
+| No ads right after installation<br><sub>Chrome, Yandex and Edge remove only intrusive ads</sub> | ✓ | ◐ | ◐ | ✓ | ◐ |
+| No cookie pop-ups | ✓ | — | — | ✓ | — |
+| Netflix and other streaming services | — | ✓ | ✓ | ✓ | ✓ |
+| A pop-out button right on the video | ✓ | — | ✓ | — | ✓ |
+| Download a video from the page | ✓ | — | — | — | — |
+| A master password for saved passwords<br><sub>Chrome and Edge use Windows Hello</sub> | ✓ | — | ✓ | — | — |
+| Passwords at hand in any Windows app | ✓ | — | — | — | — |
+| Warnings about dangerous sites<br><sub>Aether steps in when you type your password on a fake page</sub> | ◐ | ✓ | ✓ | ✓ | ✓ |
+| Sends no usage statistics<br><sub>Brave collects anonymized data; the others let you limit it in settings</sub> | ✓ | — | — | ◐ | — |
+
+<sub>✓ yes, ◐ partly, — no. Windows versions. Checked on December 30, 2026 against the browsers’ own help pages. A dash means we found no such built-in feature.</sub>
+
+<!-- /compare -->
+
+Before you install, take a look at the [short guide](INSTALL.md). The table’s sources are [listed here](COMPARISON.md).
+
+Aether is free. [License](LICENSE) · [Privacy](PRIVACY.md) · [Open-source parts](THIRD-PARTY.md)
 
 **What’s new:** [Aether](changes/aether.md) · [Vault](changes/vault.md) · [Prism](changes/prism.md) · [Calculator](changes/calc.md) · [Shot](changes/shot.md) · [Duet](changes/duet.md) · [Hub](changes/hub.md)
 

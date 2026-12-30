@@ -29,12 +29,11 @@
 </head>
 <body>
 <a class="skip" href="#main">К содержанию</a>
-<div class="wall" aria-hidden="true"><i></i><i></i></div>
 
 <header class="bar">
-  <a class="brand" href="#top"><img src="../img/logo.webp" width="26" height="26" alt="">Aether</a>
+  <a class="brand" href="#top"><img src="../img/logo-s.webp" width="28" height="26" alt="">Aether</a>
   <nav aria-label="Разделы">
-    <a href="#profiles">Профили</a><a href="#shield">Защита</a><a href="#vault">Пароли</a><a href="#apps">Программы</a>
+    <a href="#profiles">Профили</a><a href="#shield">Защита</a><a href="#vault">Пароли</a><a href="#apps">Программы</a><a href="#compare">Сравнение</a>
   </nav>
   <a class="tool" id="other" href="../" hreflang="en" lang="en" aria-label="English">EN</a>
   <button class="tool" id="theme" type="button" aria-label="Сменить тему" title="Сменить тему"><span class="when-light"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401" /></svg></span><span class="when-dark"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4" /><path d="M12 2v2" /><path d="M12 20v2" /><path d="m4.93 4.93 1.41 1.41" /><path d="m17.66 17.66 1.41 1.41" /><path d="M2 12h2" /><path d="M20 12h2" /><path d="m6.34 17.66-1.41 1.41" /><path d="m19.07 4.93-1.41 1.41" /></svg></span></button>
@@ -43,22 +42,16 @@
 </header>
 
 <main id="main">
-<section class="hero" id="top">
+<section class="scene hero" id="top">
+  <div class="wall" aria-hidden="true"><i></i><i></i></div>
   <h1>Каждый профиль — <br>отдельный браузер</h1>
-  <p class="lead">Работа, дом и пробный аккаунт стоят рядом и не путаются. Aether сделан на Chromium, для Windows 10 и 11.</p>
-  <div class="cta soon">
-    <a class="act" href="https://github.com/hezeka/aezer-hub">Следить за выпуском</a>
-    <p>Готовим первый выпуск. Aether будет бесплатным.</p>
-  </div>
-  <div class="cta ready">
-    <a class="act" href="https://github.com/hezeka/aezer-hub/releases/latest/download/AetherSetup.exe"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V3" /><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" /><path d="m7 10 5 5 5-5" /></svg>Скачать для Windows</a>
-    <p>Бесплатно · Windows 10 и 11, 64-разрядная · около 200 МБ · <a href="https://github.com/hezeka/aezer-hub/blob/main/INSTALL.ru.md">Перед установкой</a></p>
-  </div>
+  <p class="lead">Работа, дом и пробный аккаунт стоят рядом и не путаются.</p>
+  <div class="cta soon"><a class="act" href="https://github.com/hezeka/aezer-hub">Следить за выпуском</a><p>Скоро для Windows 10 и 11. Бесплатно.</p></div>
+  <div class="cta ready"><a class="act" href="https://github.com/hezeka/aezer-hub/releases/latest/download/AetherSetup.exe"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V3" /><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" /><path d="m7 10 5 5 5-5" /></svg>Скачать для Windows</a><p>Бесплатно · Windows 10 и 11 · около 200 МБ · <a href="https://github.com/hezeka/aezer-hub/blob/main/INSTALL.ru.md">Перед установкой</a></p></div>
 
   <div class="window" role="group" aria-label="Окно Aether: профили переключаются">
-    <div class="pane-back" aria-hidden="true"><i></i><i></i></div>
     <div class="tabs" aria-hidden="true">
-      <div class="tabset for-personal"><span class="tab on"><img src="../img/logo.webp" alt="">Новая вкладка</span><span class="tab"><b style="--c:#d9563f"></b>Рецепты на вечер</span><span class="tab"><b style="--c:#2b8ae0"></b>Билеты в Казань</span><span class="add"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14" /><path d="M12 5v14" /></svg></span></div>
+      <div class="tabset for-personal"><span class="tab on"><img src="../img/logo-s.webp" alt="">Новая вкладка</span><span class="tab"><b style="--c:#d9563f"></b>Рецепты на вечер</span><span class="tab"><b style="--c:#2b8ae0"></b>Билеты в Казань</span><span class="add"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14" /><path d="M12 5v14" /></svg></span></div>
       <div class="tabset for-work"><span class="tab on"><b style="--c:#4c6bff"></b>Почта</span><span class="tab"><b style="--c:#1f9d6b"></b>План на январь</span><span class="tab"><b style="--c:#b0642a"></b>Отчёт</span><span class="add"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14" /><path d="M12 5v14" /></svg></span></div>
       <div class="tabset for-test"><span class="tab on"><b style="--c:#4c6bff"></b>Почта</span><span class="add"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14" /><path d="M12 5v14" /></svg></span></div>
       <span class="caption"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="1" /><circle cx="19" cy="12" r="1" /><circle cx="5" cy="12" r="1" /></svg><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14" /></svg><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect width="18" height="18" x="3" y="3" rx="2" /></svg><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6 6 18" /><path d="m6 6 12 12" /></svg></span>
@@ -71,7 +64,7 @@
     <div class="rail">
       <span class="rail-top" aria-hidden="true"><span class="on"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect width="7" height="7" x="3" y="3" rx="1" /><rect width="7" height="7" x="14" y="3" rx="1" /><rect width="7" height="7" x="14" y="14" rx="1" /><rect width="7" height="7" x="3" y="14" rx="1" /></svg></span><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M17 3a2 2 0 0 1 2 2v15a1 1 0 0 1-1.496.868l-4.512-2.578a2 2 0 0 0-1.984 0l-4.512 2.578A1 1 0 0 1 5 20V5a2 2 0 0 1 2-2z" /></svg></span><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8" /><path d="M3 3v5h5" /><path d="M12 7v5l4 2" /></svg></span></span>
       <span class="ghost" aria-hidden="true"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 18a2 2 0 0 0-4 0" /><path d="m19 11-2.11-6.657a2 2 0 0 0-2.752-1.148l-1.276.61A2 2 0 0 1 12 4H8.5a2 2 0 0 0-1.925 1.456L5 11" /><path d="M2 11h20" /><circle cx="17" cy="18" r="3" /><circle cx="7" cy="18" r="3" /></svg></span>
-      <button type="button" data-set="personal" aria-label="Профиль: Личное" title="Личное"><img src="../img/logo.webp" alt=""></button>
+      <button type="button" data-set="personal" aria-label="Профиль: Личное" title="Личное"><img src="../img/logo-s.webp" alt=""></button>
       <button type="button" data-set="work" aria-label="Профиль: Работа" title="Работа"><span class="face work"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 12h.01" /><path d="M16 6V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2" /><path d="M22 13a18.15 18.15 0 0 1-20 0" /><rect width="20" height="14" x="2" y="6" rx="2" /></svg></span></button>
       <button type="button" data-set="test" aria-label="Профиль: Пробный" title="Пробный"><span class="face test"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2v6a2 2 0 0 0 .245.96l5.51 10.08A2 2 0 0 1 18 22H6a2 2 0 0 1-1.755-2.96l5.51-10.08A2 2 0 0 0 10 8V2" /><path d="M6.453 15h11.094" /><path d="M8.5 2h7" /></svg></span></button>
     </div>
@@ -91,6 +84,7 @@
           <p class="new"><b>Мастерская «Север»</b><span>Макет вывески, вторая версия</span><time>12:48</time></p>
           <p><b>Анна Смирнова</b><span>Правки к договору, посмотрите третий пункт</span><time>11:02</time></p>
           <p><b>Типография</b><span>Тираж готов, забрать можно с десяти утра</span><time>09:31</time></p>
+          <p><b>Отдел кадров</b><span>График отпусков на первое полугодие</span><time>09:10</time></p>
         </div>
       </div>
       <div class="view for-test signin">
@@ -99,123 +93,153 @@
     </div>
   </div>
 
-  <div class="who">
+  <div class="dock">
     <div class="seg" role="group" aria-label="Профиль">
       <button type="button" data-set="personal">Личное</button><button type="button" data-set="work">Работа</button><button type="button" data-set="test">Пробный</button>
     </div>
-    <p aria-live="polite"><span class="for-personal">Здесь свои вкладки, закладки и фон.</span><span class="for-work">Почта открыта с рабочего адреса, рамка другого цвета.</span><span class="for-test">Адрес тот же, но в этом профиле вы ещё не входили.</span></p>
+    <p aria-live="polite"><span class="for-personal">Свои вкладки, закладки и фон</span><span class="for-work">Почта открыта с рабочего адреса</span><span class="for-test">Та же почта, но входа ещё не было</span></p>
+    <div class="picks" role="group" aria-label="Фон окна"><button type="button" data-wall="dunes" aria-label="Дюны" title="Дюны"></button><button type="button" data-wall="ridges" aria-label="Хребты" title="Хребты"></button><button type="button" data-wall="silk" aria-label="Шёлк" title="Шёлк"></button><button type="button" data-wall="aurora" aria-label="Сияние" title="Сияние"></button><button type="button" data-wall="fluted" aria-label="Стекло" title="Стекло"></button><button type="button" data-wall="orbit" aria-label="Орбита" title="Орбита"></button><button type="button" data-wall="paper" aria-label="Бумага" title="Бумага"></button></div>
   </div>
 </section>
 
-<section class="split" id="profiles">
-  <div class="words">
-    <h2>Профили, которые не путаются</h2>
-    <p>У каждого свои вкладки, входы на сайты, расширения и прокси. И рамка своего цвета: сразу видно, где вы.</p>
-    <p>Если прокси перестал отвечать, страницы не откроются, а сайты не узнают ваш настоящий адрес.</p>
-  </div>
-  <div class="card route" id="route">
-    <header aria-live="polite">
-      <h3><span class="up">Подключение через прокси: Германия</span><span class="fail">Прокси не отвечает</span></h3>
-      <p><span class="up">Сайты видят адрес прокси, а не ваш</span><span class="fail">Страницы не открываются, ваш адрес никто не узнал</span></p>
-    </header>
-    <div class="path">
-      <div class="stop"><img src="../img/logo.webp" width="56" height="56" alt=""><b>Личное</b><small>Это окно</small></div>
-      <i class="line a"></i>
-      <div class="stop"><span class="flag" aria-hidden="true"></span><b>Германия</b><small><span class="up">38 мс</span><span class="fail">нет ответа</span></small></div>
-      <i class="line b"></i>
-      <div class="stop"><span class="net" aria-hidden="true"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" /><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20" /><path d="M2 12h20" /></svg></span><b>Сайты</b><small><span class="up">видят прокси</span><span class="fail">ничего не видят</span></small></div>
+<section class="part" id="profiles">
+  <header class="intro"><h2>Профили, которые <br>не путаются</h2><p>У каждого свои вкладки, входы на сайты, расширения и прокси. И рамка своего цвета: сразу видно, где вы.</p></header>
+  <div class="grid">
+    <div class="card wide route" id="route">
+      <div class="say"><h3>У каждого свой путь в интернет</h3><p>Прокси включается для одного профиля, остальные его не замечают. Если он замолчал, страницы не откроются, а сайты не узнают ваш настоящий адрес.</p>
+        <label class="switch"><input type="checkbox" role="switch" id="proxy" checked><i></i><span>Прокси отвечает</span></label>
+      </div>
+      <div class="path" aria-live="polite">
+        <div class="stop"><span class="face test big"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2v6a2 2 0 0 0 .245.96l5.51 10.08A2 2 0 0 1 18 22H6a2 2 0 0 1-1.755-2.96l5.51-10.08A2 2 0 0 0 10 8V2" /><path d="M6.453 15h11.094" /><path d="M8.5 2h7" /></svg></span><b>Пробный</b><small>Это окно</small></div>
+        <i class="line"></i>
+        <div class="stop"><span class="flag" aria-hidden="true"></span><b>Германия</b><small><span class="up">38 мс</span><span class="fail bad">нет ответа</span></small></div>
+        <i class="line"></i>
+        <div class="stop"><span class="net" aria-hidden="true"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" /><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20" /><path d="M2 12h20" /></svg></span><b>Сайты</b><small><span class="up">видят Германию</span><span class="fail">не видят ничего</span></small></div>
+      </div>
     </div>
-    <label class="switch"><span>Прокси отвечает</span><input type="checkbox" role="switch" id="proxy" checked><i></i></label>
+    <div class="card half">
+      <h3>Сайты видят нужный город</h3><p>Часовой пояс и язык профиль берёт по адресу прокси. Или задайте их сами.</p>
+      <ul class="cities">
+        <li><img src="../img/logo-s.webp" width="40" height="38" alt=""><span><b>Личное</b>Как в Windows</span><time data-zone=""></time></li>
+        <li><span class="face work mid"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 12h.01" /><path d="M16 6V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2" /><path d="M22 13a18.15 18.15 0 0 1-20 0" /><rect width="20" height="14" x="2" y="6" rx="2" /></svg></span><span><b>Работа</b>Лондон, английский</span><time data-zone="Europe/London"></time></li>
+        <li><span class="face test mid"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2v6a2 2 0 0 0 .245.96l5.51 10.08A2 2 0 0 1 18 22H6a2 2 0 0 1-1.755-2.96l5.51-10.08A2 2 0 0 0 10 8V2" /><path d="M6.453 15h11.094" /><path d="M8.5 2h7" /></svg></span><span><b>Пробный</b>Берлин, немецкий</span><time data-zone="Europe/Berlin"></time></li>
+      </ul>
+    </div>
+    <div class="card half">
+      <h3>Ссылка сразу в нужный профиль</h3><p>Щёлкнули ссылку в почте или мессенджере — Призма спросит, где её открыть, и запомнит ответ.</p>
+      <div class="prism">
+        <img class="gem" src="../img/prism.webp" width="150" height="139" alt="">
+        <div class="menu">
+          <p class="from"><b>code.example</b>ссылка из почты</p>
+          <button type="button" data-open aria-pressed="false"><img src="../img/logo-s.webp" alt="">Личное<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg></button>
+          <button type="button" data-open aria-pressed="true"><span class="face work"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 12h.01" /><path d="M16 6V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2" /><path d="M22 13a18.15 18.15 0 0 1-20 0" /><rect width="20" height="14" x="2" y="6" rx="2" /></svg></span>Работа<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg></button>
+          <button type="button" data-open aria-pressed="false"><span class="face test"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2v6a2 2 0 0 0 .245.96l5.51 10.08A2 2 0 0 1 18 22H6a2 2 0 0 1-1.755-2.96l5.51-10.08A2 2 0 0 0 10 8V2" /><path d="M6.453 15h11.094" /><path d="M8.5 2h7" /></svg></span>Пробный<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg></button>
+          <button type="button" data-open aria-pressed="false"><span class="face none"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" /><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20" /><path d="M2 12h20" /></svg></span>Другой браузер<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg></button>
+        </div>
+      </div>
+    </div>
   </div>
 </section>
 
-<section class="split" id="shield">
-  <div class="words">
-    <h2>Страницы без лишнего</h2>
-    <p>Реклама, счётчики и окна про cookie исчезают, пока страница загружается. Насколько строго защищать, выбираете вы.</p>
-    <p>Сайт сломался — щит на нём выключается одним щелчком.</p>
+<section class="part" id="shield">
+  <header class="intro"><h2>Страницы без лишнего</h2><p>Реклама, счётчики и окна про cookie исчезают, пока страница загружается. Насколько строго защищать, выбираете вы.</p></header>
+  <div class="card shield">
+    <div class="news" aria-hidden="true">
+      <div class="url"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="16" r="1" /><rect x="3" y="10" width="18" height="12" rx="2" /><path d="M7 10V7a5 5 0 0 1 10 0v3" /></svg><span>herald.example/north<em>?utm_source=mail&amp;click_id=81f2</em></span></div>
+      <div class="paper">
+        <div class="banner"><small>Реклама</small><b>Диваны от фабрики</b><span>Скидка только сегодня</span></div>
+        <div class="mast"><strong>Утренний вестник</strong><span class="me"><i>A</i>Вы вошли как Анна</span><span class="guest">Войти</span></div>
+        <h4>Над Мурманском третью ночь видно сияние</h4>
+        <div class="sky"></div>
+        <div class="cols"><div class="lines"><i></i><i></i><i></i><i></i></div><div class="side"><small>Реклама</small><b>−50%</b></div></div>
+        <div class="cookie"><span>Мы используем cookie</span><b>Принять все</b></div>
+      </div>
+    </div>
     <fieldset class="levels">
       <legend>Насколько строго защищать</legend>
       <label><input type="radio" name="level" value="off"><span><b>Выключена</b>Сайты показывают всё, что хотят</span></label>
-      <label><input type="radio" name="level" value="soft"><span><b>Мягкая</b>Убирает рекламу и счётчики. Сайты не ломаются</span></label>
+      <label><input type="radio" name="level" value="soft"><span><b>Мягкая</b>Убирает рекламу и счётчики</span></label>
       <label><input type="radio" name="level" value="mid" checked><span><b>Обычная</b>Ещё убирает окна про cookie и метки слежки в ссылках</span></label>
-      <label><input type="radio" name="level" value="hard"><span><b>Строгая</b>Ещё отключает чужие cookie. Кое-где придётся войти заново</span></label>
+      <label><input type="radio" name="level" value="hard"><span><b>Строгая</b>Ещё отключает чужие cookie, кое-где придётся войти заново</span></label>
     </fieldset>
   </div>
-  <div class="card news" aria-hidden="true">
-    <div class="url"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="16" r="1" /><rect x="3" y="10" width="18" height="12" rx="2" /><path d="M7 10V7a5 5 0 0 1 10 0v3" /></svg><span>herald.example/north<em>?utm_source=mail&amp;click_id=81f2</em></span></div>
-    <div class="paper">
-      <div class="banner"><small>Реклама</small><b>Диваны от фабрики</b><span>Скидка только сегодня</span></div>
-      <div class="mast"><strong>Утренний вестник</strong><span class="me"><i>A</i>Вы вошли как Анна</span><span class="guest">Войти</span></div>
-      <h3>Над Мурманском третью ночь видно сияние</h3>
-      <div class="sky"></div>
-      <div class="cols"><div class="lines"><i></i><i></i><i></i><i></i><i></i></div><div class="side"><small>Реклама</small><b>−50%</b></div></div>
-      <div class="cookie"><span>Мы используем cookie</span><b>Принять все</b></div>
+</section>
+
+<section class="part" id="vault">
+  <div class="scene still silk vaults">
+    <div class="words">
+      <img src="../img/vault.webp" width="118" height="140" alt="">
+      <h2>Пароли остаются <br>у вас</h2>
+      <p>Aether Vault хранит пароли и документы зашифрованными на вашем компьютере. Открывается через Windows Hello в любой программе, не только в браузере.</p>
+      <dl class="keys">
+        <div><dt><kbd>Ctrl</kbd><kbd>Shift</kbd><kbd>Space</kbd></dt><dd>найти пароль</dd></div>
+        <div><dt><kbd>Win</kbd><kbd>V</kbd></dt><dd>вернуть скопированное</dd></div>
+      </dl>
+    </div>
+    <div class="glass vault" data-tab="pass">
+      <header><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m21 21-4.34-4.34" /><circle cx="11" cy="11" r="8" /></svg><span class="find">Найти</span><div class="seg"><button type="button" data-vault="pass" aria-pressed="true">Пароли</button><button type="button" data-vault="clip" aria-pressed="false">Скопированное</button></div></header>
+      <ul class="list pass">
+        <li><b class="ico" style="--c:#1a8f76">G</b><span>garden.example<small>anna@example.com</small></span></li>
+        <li class="on"><b class="ico" style="--c:#4c6bff">C</b><span>code.example<small>anna-dev</small></span><span class="otp"><em>324 550</em><i></i></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="5" /><path d="M20 21a8 8 0 0 0-16 0" /></svg><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M2.586 17.414A2 2 0 0 0 2 18.828V21a1 1 0 0 0 1 1h3a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h1a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h.172a2 2 0 0 0 1.414-.586l.814-.814a6.5 6.5 0 1 0-4-4z" /><circle cx="16.5" cy="7.5" r=".5" fill="currentColor" /></svg></li>
+        <li><b class="ico" style="--c:#c8488f">D</b><span>design.example<small>anna@studio.example</small></span></li>
+        <li><b class="ico" style="--c:#7a55d8">F</b><span>films.example<small>anna@example.com</small></span></li>
+        <li><b class="ico" style="--c:#c4522f">M</b><span>mail.example<small>anna@studio.example</small></span></li>
+      </ul>
+      <ul class="list clip">
+        <li class="on"><b class="ico flat"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 17H7A5 5 0 0 1 7 7h2" /><path d="M15 7h2a5 5 0 1 1 0 10h-2" /><line x1="8" x2="16" y1="12" y2="12" /></svg></b><span>https://code.example/notes/42<small>Aether · 14:30</small></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect width="14" height="14" x="8" y="8" rx="2" ry="2" /><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" /></svg></li>
+        <li><b class="ico flat"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z" /><path d="M14 2v5a1 1 0 0 0 1 1h5" /><path d="M10 9H8" /><path d="M16 13H8" /><path d="M16 17H8" /></svg></b><span>Встречу перенесли на четверг, 15:00<small>Почта · 12 минут назад</small></span></li>
+        <li><b class="ico flat"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M2.586 17.414A2 2 0 0 0 2 18.828V21a1 1 0 0 0 1 1h3a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h1a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h.172a2 2 0 0 0 1.414-.586l.814-.814a6.5 6.5 0 1 0-4-4z" /><circle cx="16.5" cy="7.5" r=".5" fill="currentColor" /></svg></b><span>••••••••••<small>Похоже на пароль · 25 минут назад</small></span></li>
+        <li><b class="ico" style="--c:#4f6bff"></b><span>#4F6BFF<small>Цвет · 40 минут назад</small></span></li>
+        <li><b class="ico flat"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z" /><path d="M14 2v5a1 1 0 0 0 1 1h5" /><path d="M10 9H8" /><path d="M16 13H8" /><path d="M16 17H8" /></svg></b><span>Садовая, 12, кв. 45<small>Блокнот · час назад</small></span></li>
+      </ul>
     </div>
   </div>
-</section>
-
-<section class="split" id="vault">
-  <div class="words">
-    <h2>Пароли остаются у вас</h2>
-    <p>Aether Vault хранит пароли и документы зашифрованными на вашем компьютере и помнит, что вы копировали. Открывается через Windows Hello.</p>
-    <dl class="keys">
-      <div><dt><kbd>Ctrl</kbd><kbd>Shift</kbd><kbd>Space</kbd></dt><dd>найти пароль в любой программе</dd></div>
-      <div><dt><kbd>Win</kbd><kbd>V</kbd></dt><dd>вернуть скопированное час назад</dd></div>
-    </dl>
-  </div>
-  <div class="card vault" data-tab="pass">
-    <header><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m21 21-4.34-4.34" /><circle cx="11" cy="11" r="8" /></svg><span class="find">Найти</span><div class="seg"><button type="button" data-vault="pass" aria-pressed="true">Пароли</button><button type="button" data-vault="clip" aria-pressed="false">Скопированное</button></div></header>
-    <ul class="list pass">
-      <li><b class="ico" style="--c:#1a8f76">G</b><span>garden.example<small>anna@example.com</small></span></li>
-      <li class="on"><b class="ico" style="--c:#4c6bff">C</b><span>code.example<small>anna-dev</small></span><span class="otp"><em>324 550</em><i></i></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="5" /><path d="M20 21a8 8 0 0 0-16 0" /></svg><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M2.586 17.414A2 2 0 0 0 2 18.828V21a1 1 0 0 0 1 1h3a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h1a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h.172a2 2 0 0 0 1.414-.586l.814-.814a6.5 6.5 0 1 0-4-4z" /><circle cx="16.5" cy="7.5" r=".5" fill="currentColor" /></svg></li>
-      <li><b class="ico" style="--c:#c8488f">D</b><span>design.example<small>anna@studio.example</small></span></li>
-      <li><b class="ico" style="--c:#7a55d8">F</b><span>films.example<small>anna@example.com</small></span></li>
-      <li><b class="ico" style="--c:#c4522f">M</b><span>mail.example<small>anna@studio.example</small></span></li>
-    </ul>
-    <ul class="list clip">
-      <li class="on"><b class="ico flat"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 17H7A5 5 0 0 1 7 7h2" /><path d="M15 7h2a5 5 0 1 1 0 10h-2" /><line x1="8" x2="16" y1="12" y2="12" /></svg></b><span>https://code.example/notes/42<small>Aether · 14:30</small></span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect width="14" height="14" x="8" y="8" rx="2" ry="2" /><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2" /></svg></li>
-      <li><b class="ico flat"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z" /><path d="M14 2v5a1 1 0 0 0 1 1h5" /><path d="M10 9H8" /><path d="M16 13H8" /><path d="M16 17H8" /></svg></b><span>Встречу перенесли на четверг, 15:00<small>Почта · 12 минут назад</small></span></li>
-      <li><b class="ico flat"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M2.586 17.414A2 2 0 0 0 2 18.828V21a1 1 0 0 0 1 1h3a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h1a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h.172a2 2 0 0 0 1.414-.586l.814-.814a6.5 6.5 0 1 0-4-4z" /><circle cx="16.5" cy="7.5" r=".5" fill="currentColor" /></svg></b><span>••••••••••<small>Похоже на пароль · 25 минут назад</small></span></li>
-      <li><b class="ico" style="--c:#4f6bff"></b><span>#4F6BFF<small>Цвет · 40 минут назад</small></span></li>
-      <li><b class="ico flat"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z" /><path d="M14 2v5a1 1 0 0 0 1 1h5" /><path d="M10 9H8" /><path d="M16 13H8" /><path d="M16 17H8" /></svg></b><span>Садовая, 12, кв. 45<small>Блокнот · час назад</small></span></li>
-    </ul>
-  </div>
-</section>
-
-<section class="walls" id="background">
-  <h2>Один фон на всё окно</h2>
-  <p class="lead">Одна картинка лежит под вкладками, строкой адреса и новой вкладкой. Выберите любую: сайт сменит вид вместе с окном.</p>
-  <div class="picks" role="group" aria-label="Один фон на всё окно">
-    <button type="button" data-wall="dunes"><i></i>Дюны</button>
-    <button type="button" data-wall="ridges"><i></i>Хребты</button>
-    <button type="button" data-wall="silk"><i></i>Шёлк</button>
-    <button type="button" data-wall="aurora"><i></i>Сияние</button>
-    <button type="button" data-wall="fluted"><i></i>Стекло</button>
-    <button type="button" data-wall="orbit"><i></i>Орбита</button>
-    <button type="button" data-wall="paper"><i></i>Бумага</button>
-  </div>
-</section>
-
-<section id="apps">
-  <h2>Программы, которые идут рядом</h2>
-  <p class="lead">Призма и Калькулятор ставятся вместе с браузером. Shot и Duet — по желанию.</p>
-  <div class="pair">
-    <div class="card demo">
-      <header><img src="../img/prism.webp" width="44" height="44" alt=""><div><h3>Призма</h3><p>Спрашивает, где открыть ссылку, и запоминает ответ.</p></div></header>
-      <div class="inner prism">
-        <p class="from"><b>code.example</b>ссылка из почты</p>
-        <button type="button" data-open aria-pressed="false"><img src="../img/logo.webp" alt="">Личное<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg></button>
-        <button type="button" data-open aria-pressed="true"><span class="face work"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 12h.01" /><path d="M16 6V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2" /><path d="M22 13a18.15 18.15 0 0 1-20 0" /><rect width="20" height="14" x="2" y="6" rx="2" /></svg></span>Работа<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg></button>
-        <button type="button" data-open aria-pressed="false"><span class="face test"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2v6a2 2 0 0 0 .245.96l5.51 10.08A2 2 0 0 1 18 22H6a2 2 0 0 1-1.755-2.96l5.51-10.08A2 2 0 0 0 10 8V2" /><path d="M6.453 15h11.094" /><path d="M8.5 2h7" /></svg></span>Пробный<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg></button>
-        <button type="button" data-open aria-pressed="false"><span class="face none"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" /><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20" /><path d="M2 12h20" /></svg></span>Другой браузер<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg></button>
-        <label class="tick"><input type="checkbox" checked>Запомнить для code.example</label>
+  <div class="grid">
+    <div class="card half">
+      <h3>Анкета на рейс за один выбор</h3><p>Выберите, кто летит. Имя, дата рождения и паспорт впишутся из хранилища.</p>
+      <div class="form">
+        <div class="seg" role="group" aria-label="Кого вписать"><button type="button" data-who="Смирнова|Анна Игоревна|14.03.1990|Загранпаспорт •• 482" aria-pressed="true">Анна</button><button type="button" data-who="Смирнов|Павел Андреевич|02.11.1987|Загранпаспорт •• 157" aria-pressed="false">Павел</button><button type="button" data-who="Смирнов|Михаил Павлович|21.07.2018|Свидетельство •• 930" aria-pressed="false">Миша</button></div>
+        <dl id="who"><div><dt>Фамилия</dt><dd></dd></div><div><dt>Имя и отчество</dt><dd></dd></div><div><dt>Дата рождения</dt><dd></dd></div><div><dt>Документ</dt><dd></dd></div></dl>
       </div>
     </div>
-    <div class="card demo">
-      <header><img src="../img/calc.webp" width="44" height="44" alt=""><div><h3>Калькулятор</h3><p>Понимает обычные слова: проценты, меры, даты.</p></div></header>
-      <div class="inner calc">
-        <div class="display"><span class="tape">48 × 3 = 144</span><span id="expr">180 см в футах</span><output id="sum" aria-live="polite">5,91 фута</output></div>
+    <div class="card half">
+      <h3>Письмо переживёт закрытую вкладку</h3><p>Вкладка закрылась или сайт ответил ошибкой — набранное вернётся одной кнопкой.</p>
+      <div class="letter" id="letter">
+        <p class="typed">Добрый день! Посмотрели смету, всё устраивает, кроме сроков. Давайте сдвинем монтаж на вторую неделю января, тогда успеем<i></i></p>
+        <p class="lost">Вкладка закрылась. Набранный текст сохранён</p>
+        <button type="button" class="plain typed" id="lose"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6 6 18" /><path d="m6 6 12 12" /></svg>Закрыть вкладку</button>
+        <button type="button" class="plain lost" id="restore"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 14 4 9l5-5" /><path d="M4 9h10.5a5.5 5.5 0 0 1 5.5 5.5a5.5 5.5 0 0 1-5.5 5.5H11" /></svg>Вернуть текст</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="part" id="video">
+  <div class="scene still orbit player">
+    <div class="words">
+      <h2>Видео поверх <br>всего</h2>
+      <p>Отдельное окно открывается кнопкой прямо на видео. Скорость меняется с клавиатуры, ролик можно скачать, а эфир записать.</p>
+      <dl class="keys row">
+        <div><dt><kbd>S</kbd></dt><dd>медленнее</dd></div>
+        <div><dt><kbd>D</kbd></dt><dd>быстрее</dd></div>
+      </dl>
+    </div>
+    <div class="film">
+      <div class="top"><span>Горы перед рассветом</span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V3" /><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" /><path d="m7 10 5 5 5-5" /></svg><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 9V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v10c0 1.1.9 2 2 2h4" /><rect width="10" height="7" x="12" y="13" rx="2" /></svg><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6 6 18" /><path d="m6 6 12 12" /></svg></div>
+      <div class="speed"><span>Скорость</span><output id="rate">1,5×</output><input id="speed" type="range" min="0.5" max="3" step="0.1" value="1.5" aria-label="Скорость"></div>
+      <div class="bottom" aria-hidden="true"><span class="fill"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="14" y="3" width="5" height="18" rx="1" /><rect x="5" y="3" width="5" height="18" rx="1" /></svg></span><small>12:48</small><i></i><small>41:20</small><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M11 4.702a.705.705 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.705.705 0 0 0 11 19.298z" /><path d="M16 9a5 5 0 0 1 0 6" /><path d="M19.364 18.364a9 9 0 0 0 0-12.728" /></svg><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3H5a2 2 0 0 0-2 2v3" /><path d="M21 8V5a2 2 0 0 0-2-2h-3" /><path d="M3 16v3a2 2 0 0 0 2 2h3" /><path d="M16 21h3a2 2 0 0 0 2-2v-3" /></svg></div>
+    </div>
+  </div>
+</section>
+
+<section class="part" id="apps">
+  <header class="intro"><h2>Программы, которые <br>идут рядом</h2><p>Все в одном стиле и под одним значком у часов. Ставьте только те, что нужны.</p></header>
+  <div class="grid">
+    <div class="card app c7 calc">
+      <img src="../img/calc.webp" width="136" height="180" alt="">
+      <div>
+        <h3>Калькулятор</h3><p>Понимает обычные слова: проценты, меры, даты.</p>
+        <div class="display"><span id="expr">180 см в футах</span><output id="sum" aria-live="polite">5,91 фута</output></div>
         <div class="tries" role="group" aria-label="Примеры">
           <button type="button" data-sum="5,91 фута" aria-pressed="true">180 см в футах</button>
           <button type="button" data-sum="1 275" aria-pressed="false">1500 − 15%</button>
@@ -223,30 +247,52 @@
         </div>
       </div>
     </div>
+    <div class="card app c5"><img src="../img/shot.webp" width="180" height="179" alt=""><h3>Aether Shot</h3><p>Снимок экрана сразу по PrtSc. Стрелка, размытие, запись экрана и текст прямо с картинки.</p></div>
+    <div class="card app half"><img src="../img/duet.webp" width="180" height="153" alt=""><h3>Aether Duet</h3><p>Переводит переписку целиком и помнит, о чём речь. Работает с вашим ключом нейросети.</p></div>
+    <div class="card app half"><img src="../img/hub.webp" width="164" height="170" alt=""><h3>Aether Hub</h3><p>Ставит и обновляет программы и сам браузер. Не понравилась новая версия программы — вернёт прежнюю.</p></div>
   </div>
-  <ul class="more">
-    <li><img src="../img/shot.webp" width="56" height="56" alt=""><h3>Aether Shot</h3><p>Снимок экрана сразу по PrtSc. Нарисуйте стрелку, размойте номер паспорта, запишите экран или скопируйте текст с картинки.</p></li>
-    <li><img src="../img/duet.webp" width="56" height="56" alt=""><h3>Aether Duet</h3><p>Переводит переписку целиком и помнит, о чём речь. Нужен свой ключ нейросети, он платный.</p></li>
-    <li><img src="../img/hub.webp" width="56" height="56" alt=""><h3>Aether Hub</h3><p>Ставит и обновляет все эти программы и сам браузер. Не понравилась новая версия программы — вернёт прежнюю.</p></li>
-  </ul>
 </section>
 
-<section class="split know" id="know">
-  <h2>Что стоит знать заранее</h2>
-  <ul>
-    <li><h3>Windows предупредит об установщике</h3><p>Он пока не подписан, а с включённым Smart App Control Aether не установится совсем. <a href="https://github.com/hezeka/aezer-hub/blob/main/INSTALL.ru.md">Что вы увидите и как проверить файл</a></p></li>
-    <li><h3>Об опасных сайтах Aether не предупреждает</h3><p>Служба Google, которая делает это в Chrome, здесь не работает. <a href="https://github.com/hezeka/aezer-hub/blob/main/PRIVACY.ru.md">Что уходит в сеть, а что нет</a></p></li>
-    <li><h3>Кинопоиск, Okko, Netflix и Spotify не играют</h3><p>Для них нужен другой браузер. Обычное видео играет.</p></li>
-    <li><h3>Aether бесплатный, но код его закрыт</h3><p><a href="https://github.com/hezeka/aezer-hub/blob/main/LICENSE">Лицензия</a> · <a href="https://github.com/hezeka/aezer-hub/blob/main/THIRD-PARTY.md">Открытые компоненты</a></p></li>
-  </ul>
+<section class="part" id="compare">
+  <header class="intro"><h2>Рядом с другими <br>браузерами</h2><p>Что умеет каждый браузер сразу после установки, без расширений.</p></header>
+  <table class="cmp">
+    <thead><tr><td></td><th scope="col" class="our"><img src="../img/logo-s.webp" width="26" height="24" alt="">Aether</th><th scope="col">Chrome</th><th scope="col">Яндекс</th><th scope="col">Brave</th><th scope="col">Edge</th></tr></thead>
+<tbody><tr class="group"><th scope="rowgroup">Каждый день</th><td class="our"></td><td></td><td></td><td></td><td></td></tr>
+<tr><th scope="row">Расширения из магазина Chrome</th><td class=our><span class="mark y"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg></span><span class="sr">есть</span></td><td><span class="mark y"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg></span><span class="sr">есть</span></td><td><span class="mark y"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg></span><span class="sr">есть</span></td><td><span class="mark y"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg></span><span class="sr">есть</span></td><td><span class="mark y"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg></span><span class="sr">есть</span></td></tr>
+<tr><th scope="row">Перевод страниц прямо на компьютере<small>Остальные отправляют текст на сервер</small></th><td class=our><span class="mark y"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg></span><span class="sr">есть</span></td><td><span class="mark n"></span><span class="sr">нет</span></td><td><span class="mark n"></span><span class="sr">нет</span></td><td><span class="mark n"></span><span class="sr">нет</span></td><td><span class="mark n"></span><span class="sr">нет</span></td></tr>
+<tr><th scope="row">Синхронизация между устройствами</th><td class=our><span class="mark n"></span><span class="sr">нет</span></td><td><span class="mark y"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg></span><span class="sr">есть</span></td><td><span class="mark y"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg></span><span class="sr">есть</span></td><td><span class="mark y"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg></span><span class="sr">есть</span></td><td><span class="mark y"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg></span><span class="sr">есть</span></td></tr>
+<tr><th scope="row">Версия для телефона</th><td class=our><span class="mark n"></span><span class="sr">нет</span></td><td><span class="mark y"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg></span><span class="sr">есть</span></td><td><span class="mark y"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg></span><span class="sr">есть</span></td><td><span class="mark y"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg></span><span class="sr">есть</span></td><td><span class="mark y"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg></span><span class="sr">есть</span></td></tr>
+<tr><th scope="row">Паспорт сам вписывается в анкету<small>Aether помнит документы всей семьи</small></th><td class=our><span class="mark y"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg></span><span class="sr">есть</span></td><td><span class="mark y"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg></span><span class="sr">есть</span></td><td><span class="mark p"></span><span class="sr">частично</span></td><td><span class="mark n"></span><span class="sr">нет</span></td><td><span class="mark y"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg></span><span class="sr">есть</span></td></tr>
+</tbody>
+<tbody><tr class="group"><th scope="rowgroup">Профили</th><td class="our"></td><td></td><td></td><td></td><td></td></tr>
+<tr><th scope="row">Отдельные вкладки и входы на сайты</th><td class=our><span class="mark y"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg></span><span class="sr">есть</span></td><td><span class="mark y"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg></span><span class="sr">есть</span></td><td><span class="mark y"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg></span><span class="sr">есть</span></td><td><span class="mark y"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg></span><span class="sr">есть</span></td><td><span class="mark y"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg></span><span class="sr">есть</span></td></tr>
+<tr><th scope="row">Свой прокси у каждого профиля</th><td class=our><span class="mark y"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg></span><span class="sr">есть</span></td><td><span class="mark n"></span><span class="sr">нет</span></td><td><span class="mark n"></span><span class="sr">нет</span></td><td><span class="mark n"></span><span class="sr">нет</span></td><td><span class="mark n"></span><span class="sr">нет</span></td></tr>
+<tr><th scope="row">Ссылка из почты открывается в нужном профиле</th><td class=our><span class="mark y"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg></span><span class="sr">есть</span></td><td><span class="mark n"></span><span class="sr">нет</span></td><td><span class="mark n"></span><span class="sr">нет</span></td><td><span class="mark n"></span><span class="sr">нет</span></td><td><span class="mark y"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg></span><span class="sr">есть</span></td></tr>
+</tbody>
+<tbody><tr class="group"><th scope="rowgroup">Страницы и видео</th><td class="our"></td><td></td><td></td><td></td><td></td></tr>
+<tr><th scope="row">Без рекламы сразу после установки<small>Chrome, Яндекс и Edge убирают только навязчивую</small></th><td class=our><span class="mark y"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg></span><span class="sr">есть</span></td><td><span class="mark p"></span><span class="sr">частично</span></td><td><span class="mark p"></span><span class="sr">частично</span></td><td><span class="mark y"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg></span><span class="sr">есть</span></td><td><span class="mark p"></span><span class="sr">частично</span></td></tr>
+<tr><th scope="row">Окна про cookie не появляются</th><td class=our><span class="mark y"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg></span><span class="sr">есть</span></td><td><span class="mark n"></span><span class="sr">нет</span></td><td><span class="mark n"></span><span class="sr">нет</span></td><td><span class="mark y"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg></span><span class="sr">есть</span></td><td><span class="mark n"></span><span class="sr">нет</span></td></tr>
+<tr><th scope="row">Кинопоиск, Netflix и другие онлайн-кинотеатры</th><td class=our><span class="mark n"></span><span class="sr">нет</span></td><td><span class="mark y"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg></span><span class="sr">есть</span></td><td><span class="mark y"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg></span><span class="sr">есть</span></td><td><span class="mark y"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg></span><span class="sr">есть</span></td><td><span class="mark y"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg></span><span class="sr">есть</span></td></tr>
+<tr><th scope="row">Кнопка «в отдельное окно» прямо на видео</th><td class=our><span class="mark y"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg></span><span class="sr">есть</span></td><td><span class="mark n"></span><span class="sr">нет</span></td><td><span class="mark y"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg></span><span class="sr">есть</span></td><td><span class="mark n"></span><span class="sr">нет</span></td><td><span class="mark y"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg></span><span class="sr">есть</span></td></tr>
+<tr><th scope="row">Скачать видео со страницы</th><td class=our><span class="mark y"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg></span><span class="sr">есть</span></td><td><span class="mark n"></span><span class="sr">нет</span></td><td><span class="mark n"></span><span class="sr">нет</span></td><td><span class="mark n"></span><span class="sr">нет</span></td><td><span class="mark n"></span><span class="sr">нет</span></td></tr>
+</tbody>
+<tbody><tr class="group"><th scope="rowgroup">Пароли и безопасность</th><td class="our"></td><td></td><td></td><td></td><td></td></tr>
+<tr><th scope="row">Мастер-пароль для сохранённых паролей<small>У Chrome и Edge — Windows Hello</small></th><td class=our><span class="mark y"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg></span><span class="sr">есть</span></td><td><span class="mark n"></span><span class="sr">нет</span></td><td><span class="mark y"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg></span><span class="sr">есть</span></td><td><span class="mark n"></span><span class="sr">нет</span></td><td><span class="mark n"></span><span class="sr">нет</span></td></tr>
+<tr><th scope="row">Пароли под рукой в любой программе Windows</th><td class=our><span class="mark y"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg></span><span class="sr">есть</span></td><td><span class="mark n"></span><span class="sr">нет</span></td><td><span class="mark n"></span><span class="sr">нет</span></td><td><span class="mark n"></span><span class="sr">нет</span></td><td><span class="mark n"></span><span class="sr">нет</span></td></tr>
+<tr><th scope="row">Предупреждение об опасных сайтах<small>Aether останавливает, когда вы вводите свой пароль на поддельной странице</small></th><td class=our><span class="mark p"></span><span class="sr">частично</span></td><td><span class="mark y"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg></span><span class="sr">есть</span></td><td><span class="mark y"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg></span><span class="sr">есть</span></td><td><span class="mark y"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg></span><span class="sr">есть</span></td><td><span class="mark y"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg></span><span class="sr">есть</span></td></tr>
+<tr><th scope="row">Не отправляет статистику о вашей работе<small>Brave собирает обезличенную; в других её можно ограничить в настройках</small></th><td class=our><span class="mark y"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 6 9 17l-5-5" /></svg></span><span class="sr">есть</span></td><td><span class="mark n"></span><span class="sr">нет</span></td><td><span class="mark n"></span><span class="sr">нет</span></td><td><span class="mark p"></span><span class="sr">частично</span></td><td><span class="mark n"></span><span class="sr">нет</span></td></tr>
+</tbody>
+  </table>
+  <p class="foot">Версии для Windows. Проверено 30 декабря 2026 года по справке самих браузеров. Прочерк значит, что встроенной функции мы не нашли. <a href="https://github.com/hezeka/aezer-hub/blob/main/COMPARISON.ru.md">Источники</a></p>
 </section>
 </main>
 
-<footer>
-  <img src="../img/logo.webp" width="64" height="64" alt="">
-  <div class="cta soon"><a class="act" href="https://github.com/hezeka/aezer-hub">Следить за выпуском</a><p>Готовим первый выпуск. Aether будет бесплатным.</p></div>
-  <div class="cta ready"><a class="act" href="https://github.com/hezeka/aezer-hub/releases/latest/download/AetherSetup.exe"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V3" /><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" /><path d="m7 10 5 5 5-5" /></svg>Скачать для Windows</a><p>Бесплатно · Windows 10 и 11, 64-разрядная · около 200 МБ</p></div>
-  <p class="links"><a href="https://github.com/hezeka/aezer-hub/blob/main/README.ru.md">GitHub</a><a href="https://github.com/hezeka/aezer-hub/blob/main/PRIVACY.ru.md">Приватность</a><a href="https://github.com/hezeka/aezer-hub/issues/new/choose">Сообщить о проблеме</a></p>
+<footer class="scene still aurora">
+  <img src="../img/logo.webp" width="150" height="141" alt="">
+  <h2>Один Aether вместо <br>трёх браузеров</h2>
+  <div class="cta soon"><a class="act" href="https://github.com/hezeka/aezer-hub">Следить за выпуском</a><p>Скоро для Windows 10 и 11. Бесплатно.</p></div>
+  <div class="cta ready"><a class="act" href="https://github.com/hezeka/aezer-hub/releases/latest/download/AetherSetup.exe"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V3" /><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" /><path d="m7 10 5 5 5-5" /></svg>Скачать для Windows</a><p>Бесплатно · Windows 10 и 11 · около 200 МБ · <a href="https://github.com/hezeka/aezer-hub/blob/main/INSTALL.ru.md">Перед установкой</a></p></div>
+  <p class="links"><a href="https://github.com/hezeka/aezer-hub/blob/main/README.ru.md">GitHub</a><a href="https://github.com/hezeka/aezer-hub/blob/main/PRIVACY.ru.md">Приватность</a><a href="https://github.com/hezeka/aezer-hub/blob/main/LICENSE">Лицензия</a><a href="https://github.com/hezeka/aezer-hub/blob/main/THIRD-PARTY.md">Открытые компоненты</a><a href="https://github.com/hezeka/aezer-hub/issues/new/choose">Сообщить о проблеме</a></p>
 </footer>
 <script src="../site.js"></script>
 </body>

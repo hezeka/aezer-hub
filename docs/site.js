@@ -1,9 +1,10 @@
 (() => {
-  const root = document.documentElement, all = (s, from = document) => [...from.querySelectorAll(s)];
+  const root = document.documentElement, all = s => [...document.querySelectorAll(s)], one = s => document.querySelector(s);
   const img = new URL('img/', document.currentScript.src).href;
   const save = (k, v) => { try { localStorage.setItem(k, v); } catch {} };
   const walls = { personal: 'dunes', work: 'ridges', test: 'silk' };
   const url = (name, thumb) => `url("${img}${name}-${root.dataset.theme}${thumb ? '-thumb' : ''}.webp")`;
+  const press = (list, on) => list.forEach(b => b.setAttribute('aria-pressed', b === on));
 
   // Две подложки по очереди: новая проявляется поверх прежней.
   function change(box, picture) {
@@ -14,21 +15,27 @@
     prev.classList.remove('on');
   }
   function paint() {
-    const wall = walls[root.dataset.profile];
-    change(document.querySelector('.wall'), url(wall, true));
-    change(document.querySelector('.pane-back'), url(wall, true));
-    change(document.querySelector('.picture'), url(walls.personal));
+    const picture = url(walls[root.dataset.profile]);
+    change(one('.wall'), picture);
+    change(one('.picture'), url(walls.personal));
     all('[data-set]').forEach(b => b.setAttribute('aria-pressed', b.dataset.set === root.dataset.profile));
     all('[data-wall]').forEach(b => {
-      b.firstElementChild.style.backgroundImage = url(b.dataset.wall, true);
-      b.setAttribute('aria-pressed', b.dataset.wall === wall);
+      b.style.backgroundImage = url(b.dataset.wall, true);
+      b.setAttribute('aria-pressed', b.dataset.wall === walls[root.dataset.profile]);
     });
   }
-  const press = (list, on) => list.forEach(b => b.setAttribute('aria-pressed', b === on));
+
+  // Картинка внутри страницы лежит ровно поверх картинки за окном: рамка размывает, страница — нет.
+  const scene = one('.hero'), page = one('.page'), picture = one('.picture');
+  const place = () => {
+    const s = scene.getBoundingClientRect(), p = page.getBoundingClientRect();
+    for (const [k, v] of [['--px', s.left - p.left], ['--py', s.top - p.top], ['--pw', s.width], ['--ph', s.height]]) picture.style.setProperty(k, v + 'px');
+  };
+  new ResizeObserver(place).observe(scene);
 
   all('[data-set]').forEach(b => b.onclick = () => { root.dataset.profile = b.dataset.set; paint(); });
   all('[data-wall]').forEach(b => b.onclick = () => { walls[root.dataset.profile] = b.dataset.wall; paint(); });
-  document.getElementById('theme').onclick = () => {
+  one('#theme').onclick = () => {
     root.dataset.theme = root.dataset.theme === 'dark' ? 'light' : 'dark';
     save('theme', root.dataset.theme);
     paint();
@@ -37,39 +44,49 @@
     let own; try { own = localStorage.getItem('theme'); } catch {}
     if (!own) { root.dataset.theme = e.matches ? 'dark' : 'light'; paint(); }
   });
-  document.getElementById('other').onclick = e => save('lang', e.currentTarget.hreflang);
+  one('#other').onclick = e => save('lang', e.currentTarget.hreflang);
 
-  const proxy = document.getElementById('proxy');
-  const route = () => document.getElementById('route').classList.toggle('down', !proxy.checked);
+  const proxy = one('#proxy'), route = () => one('#route').classList.toggle('down', !proxy.checked);
   proxy.onchange = route;
-  const level = () => { root.dataset.shield = document.querySelector('[name=level]:checked').value; };
+  const level = () => { root.dataset.shield = one('[name=level]:checked').value; };
   all('[name=level]').forEach(r => r.onchange = level);
 
-  const vaultTabs = all('[data-vault]');
-  vaultTabs.forEach(b => b.onclick = () => { b.closest('.vault').dataset.tab = b.dataset.vault; press(vaultTabs, b); });
+  const tabs = all('[data-vault]');
+  tabs.forEach(b => b.onclick = () => { one('.vault').dataset.tab = b.dataset.vault; press(tabs, b); });
   const opens = all('[data-open]');
   opens.forEach(b => b.onclick = () => press(opens, b));
 
-  const day = new Intl.DateTimeFormat(root.lang, { day: 'numeric', month: 'long', year: 'numeric' });
-  const sums = all('.tries button');
+  const people = all('[data-who]'), fields = all('#who dd');
+  const fill = b => { b.dataset.who.split('|').forEach((v, k) => { fields[k].textContent = v; }); press(people, b); };
+  people.forEach(b => b.onclick = () => fill(b));
+  one('#lose').onclick = () => { one('#letter').classList.add('closed'); one('#restore').focus({ preventScroll: true }); };
+  one('#restore').onclick = () => { one('#letter').classList.remove('closed'); one('#lose').focus({ preventScroll: true }); };
+
+  const number = new Intl.NumberFormat(root.lang, { minimumFractionDigits: 1 });
+  const speed = one('#speed'), rate = () => { one('#rate').textContent = number.format(speed.value) + '×'; };
+  speed.oninput = rate;
+
+  const day = new Intl.DateTimeFormat(root.lang, { day: 'numeric', month: 'long', year: 'numeric' }), sums = all('.tries button');
   sums.forEach(b => b.onclick = () => {
     const d = new Date();
     d.setDate(d.getDate() + Number(b.dataset.days || 0));
-    document.getElementById('expr').textContent = b.textContent;
-    document.getElementById('sum').textContent = b.dataset.sum || day.format(d).replace(/\s*г\.$/, '');
+    one('#expr').textContent = b.textContent;
+    one('#sum').textContent = b.dataset.sum || day.format(d).replace(/\s*г\.$/, '');
     press(sums, b);
   });
 
+  const hours = (now, zone) => new Intl.DateTimeFormat(root.lang, { hour: '2-digit', minute: '2-digit', hourCycle: 'h23', timeZone: zone || undefined }).format(now);
   const clock = () => {
     const now = new Date(), date = new Intl.DateTimeFormat(root.lang, { weekday: 'long', day: 'numeric', month: 'long' }).format(now);
-    document.getElementById('clock').textContent = new Intl.DateTimeFormat(root.lang, { hour: '2-digit', minute: '2-digit', hourCycle: 'h23' }).format(now);
-    document.getElementById('date').textContent = date[0].toUpperCase() + date.slice(1);
+    one('#clock').textContent = hours(now);
+    one('#date').textContent = date[0].toUpperCase() + date.slice(1);
+    all('[data-zone]').forEach(t => { t.textContent = hours(now, t.dataset.zone); });
     setTimeout(clock, 60000 - now % 60000 + 50);
   };
 
   // Каталог появляется вместе с первым выпуском: до него скачивать нечего.
   fetch(new URL('../catalog.json', img)).then(r => { if (r.ok) root.classList.add('released'); }).catch(() => {});
 
-  route(); level(); paint(); clock();
+  route(); level(); rate(); fill(people[0]); paint(); place(); clock();
   requestAnimationFrame(() => requestAnimationFrame(() => root.classList.add('live')));
 })();
