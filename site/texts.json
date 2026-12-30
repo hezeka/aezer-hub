@@ -612,8 +612,8 @@
   "Video on top of everything"
  ],
  "m-1": [
-  "Нажмите «В отдельное окно» и листайте дальше: видео останется с вами.",
-  "Press “Pop out” and keep scrolling: the video stays with you."
+  "Нажмите «В отдельное окно» и листайте дальше: видео останется с вами. Окно можно двигать, растягивать за угол и открыть во весь экран.",
+  "Press “Pop out” and keep scrolling: the video stays with you. Move the window, resize it by the corner or go full screen."
  ],
  "m-title": [
   "Рассвет в горах",
@@ -631,10 +631,6 @@
   "Видео играет в отдельном окне",
   "The video is playing in its own window"
  ],
- "m-speed": [
-  "Скорость",
-  "Speed"
- ],
  "m-keys": [
   "медленнее и быстрее",
   "slower and faster"
@@ -642,18 +638,6 @@
  "m-key-r": [
   "обычная",
   "normal"
- ],
- "m-play": [
-  "Пауза",
-  "Pause"
- ],
- "m-seek-b": [
-  "Назад на 10 секунд",
-  "Back 10 seconds"
- ],
- "m-seek-f": [
-  "Вперёд на 10 секунд",
-  "Forward 10 seconds"
  ],
  "m-f1": [
   "Скачать",
@@ -938,5 +922,121 @@
  "s-hard-d": [
   "Ещё отключает чужие cookie, кое-где придётся войти заново",
   "Also blocks third-party cookies, so some sites may ask you to sign in again"
+ ],
+ "y-speed": [
+  "Скорость",
+  "Speed"
+ ],
+ "y-slower": [
+  "Медленнее",
+  "Slower"
+ ],
+ "y-faster": [
+  "Быстрее",
+  "Faster"
+ ],
+ "y-often": [
+  "Вы часто её выбираете",
+  "You often pick this one"
+ ],
+ "y-pause": [
+  "Пауза и пуск",
+  "Pause and play"
+ ],
+ "y-wheel": [
+  "Скорость, колесо мыши меняет",
+  "Speed, use the mouse wheel"
+ ],
+ "y-more": [
+  "Ещё",
+  "More"
+ ],
+ "y-dl": [
+  "Скачать это видео",
+  "Download this video"
+ ],
+ "y-dl-s": [
+  "Со звуком, одним файлом",
+  "With sound, as a single file"
+ ],
+ "y-s1": [
+  "184 МБ",
+  "184 MB"
+ ],
+ "y-s2": [
+  "61 МБ",
+  "61 MB"
+ ],
+ "y-s3": [
+  "3 МБ",
+  "3 MB"
+ ],
+ "y-sound": [
+  "Только звук",
+  "Sound only"
+ ],
+ "y-rec": [
+  "Записать это видео",
+  "Record this video"
+ ],
+ "y-rec-s": [
+  "Подходит и для прямого эфира",
+  "Works for live streams too"
+ ],
+ "y-rec-go": [
+  "С этого места",
+  "From here"
+ ],
+ "y-stop": [
+  "Остановить",
+  "Stop"
+ ],
+ "y-fav": [
+  "любимая",
+  "favorite"
+ ],
+ "y-back": [
+  "Вернуть во вкладку",
+  "Back to tab"
+ ],
+ "y-close": [
+  "Закрыть",
+  "Close"
+ ],
+ "y-time": [
+  "Время",
+  "Time"
+ ],
+ "y-b10": [
+  "Назад на 10 секунд",
+  "Back 10 seconds"
+ ],
+ "y-f10": [
+  "Вперёд на 10 секунд",
+  "Forward 10 seconds"
+ ],
+ "y-sound-on": [
+  "Звук",
+  "Sound"
+ ],
+ "y-volume": [
+  "Громкость",
+  "Volume"
+ ],
+ "y-cc": [
+  "Субтитры",
+  "Captions"
+ ],
+ "y-vot": [
+  "Перевести видео",
+  "Translate video"
+ ],
+ "y-get": [
+  "Скачать",
+  "Download"
+ ],
+ "y-full": [
+  "Во весь экран",
+  "Full screen"
  ]
 }

@@ -37,8 +37,8 @@ img, canvas { display: block; }
 .i { width: 20px; height: 20px; flex: none; fill: none; stroke: currentColor; stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; }
 :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 8px; }
 .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
-.skip { position: fixed; left: 16px; top: -60px; z-index: 9; padding: 10px 16px; border-radius: 10px; background: var(--page); }
-.skip:focus { top: 16px; }
+.leap { position: fixed; left: 16px; top: -60px; z-index: 9; padding: 10px 16px; border-radius: 10px; background: var(--page); }
+.leap:focus { top: 16px; }
 .ready, .released .soon { display: none !important; }
 .released .ready { display: inline-flex !important; }
 kbd { font: 600 14px var(--font); min-width: 34px; height: 34px; padding: 0 11px; display: inline-grid; place-items: center; border-radius: 9px; background: var(--card); color: var(--text); box-shadow: 0 0 0 1px var(--edge), 0 2px 0 var(--line); }
@@ -301,31 +301,8 @@ main > section.vaults { margin-top: var(--gap); padding: clamp(110px, 11vw, 190p
 .letter.closed .plain.lost { display: inline-flex; left: 50%; bottom: 60px; transform: translateX(-50%); background: var(--act); color: #fff; }
 .plain .i { width: 18px; height: 18px; }
 
-/* Видео */
+/* Видео: само окно и плашка — в video.css */
 .seat { position: relative; height: min(100vh, 62vw); min-height: 460px; background: #0b0d12; color: #fff; }
-.film { position: absolute; z-index: 1; inset: 0; overflow: hidden; background: #0b0d12; font-family: var(--ui); }
-.film canvas { width: 100%; height: 100%; object-fit: cover; cursor: pointer; }
-.film button { display: inline-flex; align-items: center; justify-content: center; gap: 9px; height: 40px; min-width: 40px; border-radius: 10px; }
-.film button:hover { background: rgba(255, 255, 255, .13); }
-.vd-bar, .film .top, .film .bottom, .vd-osd { color: #fff; background: rgba(16, 18, 26, .58); backdrop-filter: blur(24px) saturate(1.5); -webkit-backdrop-filter: blur(24px) saturate(1.5); box-shadow: inset 0 1px 0 rgba(255, 255, 255, .13), inset 0 0 0 1px rgba(255, 255, 255, .09), 0 10px 30px -10px rgba(0, 0, 0, .6); }
-.vd-bar { position: absolute; top: 96px; right: var(--pad); display: flex; align-items: center; padding: 4px; border-radius: 14px; font-size: 16px; font-weight: 600; }
-.vd-bar #out { padding: 0 16px 0 12px; } .vd-bar i { width: 1px; height: 20px; margin: 0 4px; background: rgba(255, 255, 255, .2); } .vd-bar .rate { min-width: 56px; font-variant-numeric: tabular-nums; }
-.film .bottom { position: absolute; left: var(--pad); right: var(--pad); bottom: 40px; display: flex; align-items: center; gap: 8px; height: 60px; padding: 0 20px 0 10px; border-radius: 18px; }
-.film .bottom input { flex: 1; min-width: 0; height: 22px; margin: 0 8px; accent-color: #fff; }
-.film small { font-size: 14px; font-variant-numeric: tabular-nums; min-width: 34px; }
-.fill .i { display: block; fill: currentColor; stroke: none; width: 22px; height: 22px; }
-.film.paused .fill.on, .film:not(.paused) .fill.off { display: none; }
-.film .top { display: none; }
-.vd-osd { position: absolute; left: 50%; top: 50%; display: flex; align-items: center; gap: 12px; height: 60px; padding: 0 24px 0 18px; border-radius: 18px; font-size: 24px; font-weight: 600; font-variant-numeric: tabular-nums; opacity: 0; transform: translate(-50%, -50%) scale(.92); transition: opacity .3s, transform .3s var(--ease); pointer-events: none; }
-.vd-osd.on { opacity: 1; transform: translate(-50%, -50%); transition-duration: .1s; }
-.film.pip { position: fixed; z-index: 30; inset: auto; right: 28px; bottom: 28px; width: min(460px, calc(100vw - 32px)); height: auto; aspect-ratio: 16 / 9; border-radius: 12px; box-shadow: 0 0 0 1px rgba(255, 255, 255, .14), 0 34px 80px -18px rgba(0, 0, 0, .75); cursor: grab; touch-action: none; animation: float .5s var(--ease); }
-@keyframes float { from { transform: scale(1.5) translate(-30%, -30%); opacity: 0; } }
-.film.pip:active { cursor: grabbing; }
-.film.pip .vd-bar { display: none; }
-.film.pip .top { position: absolute; left: 8px; right: 8px; top: 8px; display: flex; align-items: center; height: 42px; padding: 0 2px 0 14px; border-radius: 11px; font-size: 14px; font-weight: 600; } .film.pip .top span { flex: 1; }
-.film.pip .bottom { left: 8px; right: 8px; bottom: 8px; height: 46px; padding: 0 12px 0 3px; border-radius: 11px; gap: 0; }
-.film.pip :is(.top, .bottom) { opacity: 0; transition: opacity .2s; } .film.pip:is(:hover, :focus-within, .touch) :is(.top, .bottom) { opacity: 1; }
-.film.pip .vd-osd { height: 46px; font-size: 18px; border-radius: 13px; }
 .away { position: absolute; inset: 0; display: grid; place-content: center; justify-items: center; gap: 22px; font-size: clamp(22px, 2.6vw, 38px); font-weight: 600; letter-spacing: -.03em; }
 .away .plain { background: #fff; color: #15171d; letter-spacing: 0; padding: 0 20px; }
 .under { padding: clamp(56px, 7vw, 110px) var(--pad) 0; display: grid; grid-template-columns: 7fr 5fr; gap: clamp(40px, 7vw, 120px); }
@@ -451,7 +428,6 @@ footer .links a { text-decoration: none; } footer .links a:hover { text-decorati
   .news { margin-left: 20px; height: 600px; } .paper { padding: 22px 76px 0 22px; } .url { padding: 0 20px; font-size: 14px; } .mast { flex-wrap: wrap; gap: 8px; } .tower small, .tower b { width: 110px; padding: 12px 12px 0; } .tower b { font-size: 34px; } .banner b { font-size: 18px; } .banner span { display: none; } .cookie { left: 12px; right: 72px; flex-wrap: wrap; }
   .vault header { flex-wrap: wrap; padding-left: 10px; } .vault .seg { width: 100%; } .vault .seg button { flex: 1; } .list li.on > .i { display: none; }
   .vaults .gem { width: 130px; top: -70px; }
-  .vd-bar { top: 80px; } .film .bottom .jump { display: none; } .film .bottom { bottom: 20px; } .film.pip { right: 16px; bottom: 16px; width: 280px; }
   .shots .gem { display: none; } .desk { min-height: 440px; }
   .sh-bar > div { flex-wrap: wrap; justify-content: center; border-radius: 24px; max-width: calc(100vw - 20px); } .sh-bar button { width: 36px; height: 36px; } .sh-bar > div > i { display: none; } .sh-rec span { display: none; }
   .sh-card { right: 12px; bottom: 12px; width: 230px; } .sh-card figure { height: 120px; } .sh-card figure > * { max-height: 120px; }

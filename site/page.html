@@ -27,9 +27,10 @@
 </script>
 <link rel="preload" href="{{t:root}}fonts/onest-{{t:font}}.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="{{t:root}}site.css">
+<link rel="stylesheet" href="{{t:root}}video.css">
 </head>
 <body>
-<a class="skip" href="#main">{{t:skip}}</a>
+<a class="leap" href="#main">{{t:skip}}</a>
 
 <header class="bar">
   <a class="brand" href="#top"><img src="{{t:root}}img/logo-s.webp" width="28" height="26" alt="">Aether</a>
@@ -211,10 +212,54 @@
   <div class="seat" id="seat">
     <div class="film" id="film">
       <canvas width="1920" height="1080"></canvas>
-      <div class="vd-bar"><button type="button" id="out">{{i:pip}}{{t:m-out}}</button><i></i><button type="button" class="rate" id="rate" aria-label="{{t:m-speed}}" title="{{t:m-speed}}">1×</button></div>
-      <div class="vd-osd" id="osd" aria-hidden="true">{{i:gauge}}<span></span></div>
-      <div class="top"><span>{{t:m-title}}</span><button type="button" id="back" aria-label="{{t:m-back}}" title="{{t:m-back}}">{{i:x}}</button></div>
-      <div class="bottom"><button type="button" id="play" aria-label="{{t:m-play}}"><span class="fill on">{{i:pause}}</span><span class="fill off">{{i:play}}</span></button><button type="button" class="jump" data-jump="-10" aria-label="{{t:m-seek-b}}">{{i:back10}}</button><button type="button" class="jump" data-jump="10" aria-label="{{t:m-seek-f}}">{{i:fwd10}}</button><small id="now">0:00</small><input type="range" id="seek" min="0" max="180" step=".1" value="24" aria-label="{{t:m-title}}"><small>3:00</small></div>
+      <div class="vd-native"><div class="bar" data-seek><i></i></div><div class="row"><button type="button" data-v="play" aria-label="{{t:y-pause}}"><span class="on">{{i:pause}}</span><span class="off">{{i:play}}</span></button><span data-time></span></div></div>
+      <div class="vd-track" id="track"></div>
+      <div class="vd-bar glass-dark" id="plate">
+        <button type="button" class="vd-main" id="out" title="{{t:m-out}}">{{i:pip}}<span>{{t:m-out}}</span></button><i class="vd-div"></i>
+        <button type="button" class="vd-rate" data-v="speedmenu" title="{{t:y-wheel}}" data-rate hidden></button>
+        <button type="button" class="vd-more" data-v="menu" aria-label="{{t:y-more}}" title="{{t:y-more}}">{{i:dots}}<svg class="vd-ring" viewBox="0 0 20 20" aria-hidden="true"><circle class="bg" cx="10" cy="10" r="8"/><circle class="fg" cx="10" cy="10" r="8" stroke-dasharray="50.3" stroke-dashoffset="50.3"/></svg></button>
+      </div>
+      <div class="vd-menu" id="vmenu" hidden>
+        <div class="vd-head">{{i:download}}<div><b>{{t:y-dl}}</b><span>{{t:y-dl-s}}</span></div></div>
+        <button type="button" class="vd-q" data-v="get" data-q="2160p">2160p<span class="sz">{{t:y-s1}}</span></button><button type="button" class="vd-q" data-v="get" data-q="1080p">1080p<span class="sz">{{t:y-s2}}</span></button><button type="button" class="vd-q" data-v="get" data-q="{{t:y-sound}}">{{t:y-sound}}<span class="sz">{{t:y-s3}}</span></button>
+        <div class="vd-sep"></div>
+        <div class="vd-head">{{i:s-rec}}<div><b>{{t:y-rec}}</b><span>{{t:y-rec-s}}</span></div></div>
+        <button type="button" class="vd-q" data-v="rec">{{t:y-rec-go}}</button>
+        <div class="vd-sep"></div>
+        <button type="button" class="vd-item" data-v="speedmenu">{{i:gauge}}<span>{{t:y-speed}}</span><span class="sz" data-rate></span></button>
+      </div>
+      <div class="vd-menu" id="vrec" hidden><div class="vd-status"><i class="vd-rec"></i><b data-rec></b><button type="button" class="vd-mini" data-v="rec">{{t:y-stop}}</button></div></div>
+      <div class="vd-menu speed" id="vspeed" hidden>
+          <div class="vd-speed-head"><span class="vd-cap">{{t:y-speed}}</span><b data-rate></b></div>
+          <div class="vd-slide"><button type="button" data-v="slower" class="vd-pm" aria-label="{{t:y-slower}}" title="{{t:y-slower}}">{{i:min}}</button><span class="vd-rail" data-rail role="slider" tabindex="0" aria-label="{{t:y-speed}}" aria-valuemin="0.5" aria-valuemax="3"><i></i><b></b></span><button type="button" data-v="faster" class="vd-pm" aria-label="{{t:y-faster}}" title="{{t:y-faster}}">{{i:plus}}</button></div>
+          <div class="vd-chips"><button type="button" data-chip="1"></button><button type="button" data-chip="1.25"></button><button type="button" data-chip="1.5"></button><button type="button" data-chip="2"></button><i class="vd-chips-sep"></i><button type="button" data-chip="1.8" title="{{t:y-often}}"></button></div>
+          <div class="vd-sep"></div><div class="vd-keys"><span><kbd>S</kbd> <kbd>D</kbd> {{t:m-keys}}<br><kbd>R</kbd> {{t:m-key-r}}, <kbd>G</kbd> {{t:y-fav}}</span></div>
+      </div>
+      <div class="vd-osd glass-dark" id="osd" aria-hidden="true">{{i:gauge}}<span></span></div>
+      <div class="pw-ui">
+        <div class="pw-subs"><span></span></div>
+        <div class="pw-top"><div class="pw-title pw-glass"><b>{{t:m-title}}</b><span>videos.example</span></div>
+          <div class="pw-win pw-glass"><button type="button" data-v="back" aria-label="{{t:y-back}}" title="{{t:y-back}}">{{i:pip-exit}}</button><button type="button" data-v="close" aria-label="{{t:y-close}}" title="{{t:y-close}}">{{i:x}}</button></div></div>
+        <div class="pw-bar pw-glass">
+          <div class="pw-scrub" data-seek role="slider" tabindex="0" aria-label="{{t:y-time}}" aria-valuemin="0" aria-valuemax="180"><div class="pw-line"><i class="buf"></i><i class="done"></i></div><i class="pw-knob"></i></div>
+          <div class="pw-row">
+            <button type="button" data-v="play" aria-label="{{t:y-pause}}" title="{{t:y-pause}}"><span class="on">{{i:pause}}</span><span class="off">{{i:play}}</span></button>
+            <button type="button" data-v="back10" class="skip" aria-label="{{t:y-b10}}" title="{{t:y-b10}}">{{i:back10}}<svg class="digits" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"><path d="M8.9 10.1 10.1 9.3V14.9"/><ellipse cx="13.95" cy="12.1" rx="1.6" ry="2.8"/></svg></button><button type="button" data-v="fwd10" class="skip" aria-label="{{t:y-f10}}" title="{{t:y-f10}}">{{i:fwd10}}<svg class="digits" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"><path d="M8.9 10.1 10.1 9.3V14.9"/><ellipse cx="13.95" cy="12.1" rx="1.6" ry="2.8"/></svg></button>
+            <span class="pw-time"><b data-now></b><span class="total"> / 3:00</span></span><span class="sp"></span>
+            <span class="pw-vol"><button type="button" data-v="mute" aria-label="{{t:y-sound-on}}" title="{{t:y-sound-on}}"><span class="on">{{i:vol}}</span><span class="off">{{i:vol-off}}</span></button><span class="pw-line" data-volume role="slider" tabindex="0" aria-label="{{t:y-volume}}" aria-valuemin="0" aria-valuemax="100"><i class="done"></i></span></span>
+            <button type="button" class="rate" data-v="pwspeed" data-rate title="{{t:y-speed}}"></button>
+            <button type="button" data-v="cc" class="cc" aria-label="{{t:y-cc}}" title="{{t:y-cc}}">{{i:captions}}</button><button type="button" data-v="vot" class="vot" aria-label="{{t:y-vot}}" title="{{t:y-vot}}">{{i:languages}}{{i:loader}}<i class="pw-vdot"></i></button><button type="button" data-v="get" class="dl" aria-label="{{t:y-get}}" title="{{t:y-get}}">{{i:download}}<svg class="vd-ring" viewBox="0 0 20 20" aria-hidden="true"><circle class="bg" cx="10" cy="10" r="8"/><circle class="fg" cx="10" cy="10" r="8" stroke-dasharray="50.3" stroke-dashoffset="50.3"/></svg></button><button type="button" data-v="full" aria-label="{{t:y-full}}" title="{{t:y-full}}"><span class="big">{{i:maximize}}</span><span class="less">{{i:minimize}}</span></button>
+          </div>
+        </div>
+        <span class="pw-at pw-glass" hidden></span>
+        <div class="pw-speed pw-glass" hidden>
+          <div class="pw-speed-head"><span>{{t:y-speed}}</span><b data-rate></b></div>
+          <div class="pw-slide"><button type="button" data-v="slower" class="pw-pm" aria-label="{{t:y-slower}}" title="{{t:y-slower}}">{{i:min}}</button><span class="pw-rail" data-rail role="slider" tabindex="0" aria-label="{{t:y-speed}}" aria-valuemin="0.5" aria-valuemax="3"><i></i><b></b></span><button type="button" data-v="faster" class="pw-pm" aria-label="{{t:y-faster}}" title="{{t:y-faster}}">{{i:plus}}</button></div>
+          <div class="pw-chips"><button type="button" data-chip="1"></button><button type="button" data-chip="1.25"></button><button type="button" data-chip="1.5"></button><button type="button" data-chip="2"></button><i class="pw-chips-sep"></i><button type="button" data-chip="1.8" title="{{t:y-often}}"></button></div>
+        </div>
+        <div class="pw-tip pw-glass" role="status" hidden></div>
+        <i class="pw-grip" aria-hidden="true"></i>
+      </div>
     </div>
     <p class="away"><span>{{t:m-away}}</span><button type="button" class="plain" id="home">{{t:m-back}}</button></p>
   </div>
@@ -280,6 +325,7 @@
   <p class="links"><a href="{{t:readme}}">GitHub</a><a href="{{t:privacy}}">{{t:f-privacy}}</a><a href="https://github.com/hezeka/aezer-hub/blob/main/LICENSE">{{t:f-license}}</a><a href="https://github.com/hezeka/aezer-hub/blob/main/THIRD-PARTY.md">{{t:f-parts}}</a><a href="https://github.com/hezeka/aezer-hub/issues/new/choose">{{t:f-issue}}</a></p>
 </footer>
 <script src="{{t:root}}site.js"></script>
+<script src="{{t:root}}video.js"></script>
 <script src="{{t:root}}desk.js" defer></script>
 <script src="{{t:root}}shot.js" defer></script>
 </body>

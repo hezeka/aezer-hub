@@ -27,9 +27,10 @@
 </script>
 <link rel="preload" href="fonts/onest-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="site.css">
+<link rel="stylesheet" href="video.css">
 </head>
 <body>
-<a class="skip" href="#main">Skip to content</a>
+<a class="leap" href="#main">Skip to content</a>
 
 <header class="bar">
   <a class="brand" href="#top"><img src="img/logo-s.webp" width="28" height="26" alt="">Aether</a>
@@ -211,15 +212,59 @@
   <div class="seat" id="seat">
     <div class="film" id="film">
       <canvas width="1920" height="1080"></canvas>
-      <div class="vd-bar"><button type="button" id="out"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 9V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v10c0 1.1.9 2 2 2h4" /><rect width="10" height="7" x="12" y="13" rx="2" /></svg>Pop out</button><i></i><button type="button" class="rate" id="rate" aria-label="Speed" title="Speed">1×</button></div>
-      <div class="vd-osd" id="osd" aria-hidden="true"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 14 4-4" /><path d="M3.34 19a10 10 0 1 1 17.32 0" /></svg><span></span></div>
-      <div class="top"><span>Dawn in the mountains</span><button type="button" id="back" aria-label="Back to the page" title="Back to the page"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6 6 18" /><path d="m6 6 12 12" /></svg></button></div>
-      <div class="bottom"><button type="button" id="play" aria-label="Pause"><span class="fill on"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="14" y="3" width="5" height="18" rx="1" /><rect x="5" y="3" width="5" height="18" rx="1" /></svg></span><span class="fill off"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" /></svg></span></button><button type="button" class="jump" data-jump="-10" aria-label="Back 10 seconds"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8" /><path d="M3 3v5h5" /></svg></button><button type="button" class="jump" data-jump="10" aria-label="Forward 10 seconds"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12a9 9 0 1 1-9-9c2.52 0 4.93 1 6.74 2.74L21 8" /><path d="M21 3v5h-5" /></svg></button><small id="now">0:00</small><input type="range" id="seek" min="0" max="180" step=".1" value="24" aria-label="Dawn in the mountains"><small>3:00</small></div>
+      <div class="vd-native"><div class="bar" data-seek><i></i></div><div class="row"><button type="button" data-v="play" aria-label="Pause and play"><span class="on"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="14" y="3" width="5" height="18" rx="1" /><rect x="5" y="3" width="5" height="18" rx="1" /></svg></span><span class="off"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" /></svg></span></button><span data-time></span></div></div>
+      <div class="vd-track" id="track"></div>
+      <div class="vd-bar glass-dark" id="plate">
+        <button type="button" class="vd-main" id="out" title="Pop out"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 9V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v10c0 1.1.9 2 2 2h4" /><rect width="10" height="7" x="12" y="13" rx="2" /></svg><span>Pop out</span></button><i class="vd-div"></i>
+        <button type="button" class="vd-rate" data-v="speedmenu" title="Speed, use the mouse wheel" data-rate hidden></button>
+        <button type="button" class="vd-more" data-v="menu" aria-label="More" title="More"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="1" /><circle cx="19" cy="12" r="1" /><circle cx="5" cy="12" r="1" /></svg><svg class="vd-ring" viewBox="0 0 20 20" aria-hidden="true"><circle class="bg" cx="10" cy="10" r="8"/><circle class="fg" cx="10" cy="10" r="8" stroke-dasharray="50.3" stroke-dashoffset="50.3"/></svg></button>
+      </div>
+      <div class="vd-menu" id="vmenu" hidden>
+        <div class="vd-head"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V3" /><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" /><path d="m7 10 5 5 5-5" /></svg><div><b>Download this video</b><span>With sound, as a single file</span></div></div>
+        <button type="button" class="vd-q" data-v="get" data-q="2160p">2160p<span class="sz">184 MB</span></button><button type="button" class="vd-q" data-v="get" data-q="1080p">1080p<span class="sz">61 MB</span></button><button type="button" class="vd-q" data-v="get" data-q="Sound only">Sound only<span class="sz">3 MB</span></button>
+        <div class="vd-sep"></div>
+        <div class="vd-head"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="1" /><circle cx="12" cy="12" r="10" /></svg><div><b>Record this video</b><span>Works for live streams too</span></div></div>
+        <button type="button" class="vd-q" data-v="rec">From here</button>
+        <div class="vd-sep"></div>
+        <button type="button" class="vd-item" data-v="speedmenu"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 14 4-4" /><path d="M3.34 19a10 10 0 1 1 17.32 0" /></svg><span>Speed</span><span class="sz" data-rate></span></button>
+      </div>
+      <div class="vd-menu" id="vrec" hidden><div class="vd-status"><i class="vd-rec"></i><b data-rec></b><button type="button" class="vd-mini" data-v="rec">Stop</button></div></div>
+      <div class="vd-menu speed" id="vspeed" hidden>
+          <div class="vd-speed-head"><span class="vd-cap">Speed</span><b data-rate></b></div>
+          <div class="vd-slide"><button type="button" data-v="slower" class="vd-pm" aria-label="Slower" title="Slower"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14" /></svg></button><span class="vd-rail" data-rail role="slider" tabindex="0" aria-label="Speed" aria-valuemin="0.5" aria-valuemax="3"><i></i><b></b></span><button type="button" data-v="faster" class="vd-pm" aria-label="Faster" title="Faster"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14" /><path d="M12 5v14" /></svg></button></div>
+          <div class="vd-chips"><button type="button" data-chip="1"></button><button type="button" data-chip="1.25"></button><button type="button" data-chip="1.5"></button><button type="button" data-chip="2"></button><i class="vd-chips-sep"></i><button type="button" data-chip="1.8" title="You often pick this one"></button></div>
+          <div class="vd-sep"></div><div class="vd-keys"><span><kbd>S</kbd> <kbd>D</kbd> slower and faster<br><kbd>R</kbd> normal, <kbd>G</kbd> favorite</span></div>
+      </div>
+      <div class="vd-osd glass-dark" id="osd" aria-hidden="true"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 14 4-4" /><path d="M3.34 19a10 10 0 1 1 17.32 0" /></svg><span></span></div>
+      <div class="pw-ui">
+        <div class="pw-subs"><span></span></div>
+        <div class="pw-top"><div class="pw-title pw-glass"><b>Dawn in the mountains</b><span>videos.example</span></div>
+          <div class="pw-win pw-glass"><button type="button" data-v="back" aria-label="Back to tab" title="Back to tab"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 10h6V4" /><path d="m2 4 6 6" /><path d="M21 10V7a2 2 0 0 0-2-2h-7" /><path d="M3 14v2a2 2 0 0 0 2 2h3" /><rect x="12" y="14" width="10" height="7" rx="1" /></svg></button><button type="button" data-v="close" aria-label="Close" title="Close"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 6 6 18" /><path d="m6 6 12 12" /></svg></button></div></div>
+        <div class="pw-bar pw-glass">
+          <div class="pw-scrub" data-seek role="slider" tabindex="0" aria-label="Time" aria-valuemin="0" aria-valuemax="180"><div class="pw-line"><i class="buf"></i><i class="done"></i></div><i class="pw-knob"></i></div>
+          <div class="pw-row">
+            <button type="button" data-v="play" aria-label="Pause and play" title="Pause and play"><span class="on"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="14" y="3" width="5" height="18" rx="1" /><rect x="5" y="3" width="5" height="18" rx="1" /></svg></span><span class="off"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" /></svg></span></button>
+            <button type="button" data-v="back10" class="skip" aria-label="Back 10 seconds" title="Back 10 seconds"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8" /><path d="M3 3v5h5" /></svg><svg class="digits" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"><path d="M8.9 10.1 10.1 9.3V14.9"/><ellipse cx="13.95" cy="12.1" rx="1.6" ry="2.8"/></svg></button><button type="button" data-v="fwd10" class="skip" aria-label="Forward 10 seconds" title="Forward 10 seconds"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12a9 9 0 1 1-9-9c2.52 0 4.93 1 6.74 2.74L21 8" /><path d="M21 3v5h-5" /></svg><svg class="digits" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"><path d="M8.9 10.1 10.1 9.3V14.9"/><ellipse cx="13.95" cy="12.1" rx="1.6" ry="2.8"/></svg></button>
+            <span class="pw-time"><b data-now></b><span class="total"> / 3:00</span></span><span class="sp"></span>
+            <span class="pw-vol"><button type="button" data-v="mute" aria-label="Sound" title="Sound"><span class="on"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M11 4.702a.705.705 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.705.705 0 0 0 11 19.298z" /><path d="M16 9a5 5 0 0 1 0 6" /><path d="M19.364 18.364a9 9 0 0 0 0-12.728" /></svg></span><span class="off"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M11 4.702a.7.7 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.7.7 0 0 0 11 19.298z" /><path d="m16.5 14.5 5-5" /><path d="m16.5 9.5 5 5" /></svg></span></button><span class="pw-line" data-volume role="slider" tabindex="0" aria-label="Volume" aria-valuemin="0" aria-valuemax="100"><i class="done"></i></span></span>
+            <button type="button" class="rate" data-v="pwspeed" data-rate title="Speed"></button>
+            <button type="button" data-v="cc" class="cc" aria-label="Captions" title="Captions"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect width="18" height="14" x="3" y="5" rx="2" ry="2" /><path d="M7 15h4M15 15h2M7 11h2M13 11h4" /></svg></button><button type="button" data-v="vot" class="vot" aria-label="Translate video" title="Translate video"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m5 8 6 6" /><path d="m4 14 6-6 2-3" /><path d="M2 5h12" /><path d="M7 2h1" /><path d="m22 22-5-10-5 10" /><path d="M14 18h6" /></svg><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12a9 9 0 1 1-6.219-8.56" /></svg><i class="pw-vdot"></i></button><button type="button" data-v="get" class="dl" aria-label="Download" title="Download"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V3" /><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" /><path d="m7 10 5 5 5-5" /></svg><svg class="vd-ring" viewBox="0 0 20 20" aria-hidden="true"><circle class="bg" cx="10" cy="10" r="8"/><circle class="fg" cx="10" cy="10" r="8" stroke-dasharray="50.3" stroke-dashoffset="50.3"/></svg></button><button type="button" data-v="full" aria-label="Full screen" title="Full screen"><span class="big"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3H5a2 2 0 0 0-2 2v3" /><path d="M21 8V5a2 2 0 0 0-2-2h-3" /><path d="M3 16v3a2 2 0 0 0 2 2h3" /><path d="M16 21h3a2 2 0 0 0 2-2v-3" /></svg></span><span class="less"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3v3a2 2 0 0 1-2 2H3" /><path d="M21 8h-3a2 2 0 0 1-2-2V3" /><path d="M3 16h3a2 2 0 0 1 2 2v3" /><path d="M16 21v-3a2 2 0 0 1 2-2h3" /></svg></span></button>
+          </div>
+        </div>
+        <span class="pw-at pw-glass" hidden></span>
+        <div class="pw-speed pw-glass" hidden>
+          <div class="pw-speed-head"><span>Speed</span><b data-rate></b></div>
+          <div class="pw-slide"><button type="button" data-v="slower" class="pw-pm" aria-label="Slower" title="Slower"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14" /></svg></button><span class="pw-rail" data-rail role="slider" tabindex="0" aria-label="Speed" aria-valuemin="0.5" aria-valuemax="3"><i></i><b></b></span><button type="button" data-v="faster" class="pw-pm" aria-label="Faster" title="Faster"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14" /><path d="M12 5v14" /></svg></button></div>
+          <div class="pw-chips"><button type="button" data-chip="1"></button><button type="button" data-chip="1.25"></button><button type="button" data-chip="1.5"></button><button type="button" data-chip="2"></button><i class="pw-chips-sep"></i><button type="button" data-chip="1.8" title="You often pick this one"></button></div>
+        </div>
+        <div class="pw-tip pw-glass" role="status" hidden></div>
+        <i class="pw-grip" aria-hidden="true"></i>
+      </div>
     </div>
     <p class="away"><span>The video is playing in its own window</span><button type="button" class="plain" id="home">Back to the page</button></p>
   </div>
   <div class="under">
-    <div><h2>Video on top of everything</h2><p>Press “Pop out” and keep scrolling: the video stays with you.</p><p class="hot"><kbd>S</kbd><kbd>D</kbd> slower and faster <kbd>R</kbd> normal</p></div>
+    <div><h2>Video on top of everything</h2><p>Press “Pop out” and keep scrolling: the video stays with you. Move the window, resize it by the corner or go full screen.</p><p class="hot"><kbd>S</kbd><kbd>D</kbd> slower and faster <kbd>R</kbd> normal</p></div>
     <dl><div><dt>Download</dt><dd>A clip from the page is saved as a single file, in the quality you choose.</dd></div><div><dt>Record a stream</dt><dd>A live stream is recorded in the background, even if you close the tab.</dd></div><div><dt>Remember the speed</dt><dd>Each site keeps its own, and it holds for the next episode.</dd></div></dl>
   </div>
 </section>
@@ -304,6 +349,7 @@
   <p class="links"><a href="https://github.com/hezeka/aezer-hub">GitHub</a><a href="https://github.com/hezeka/aezer-hub/blob/main/PRIVACY.md">Privacy</a><a href="https://github.com/hezeka/aezer-hub/blob/main/LICENSE">License</a><a href="https://github.com/hezeka/aezer-hub/blob/main/THIRD-PARTY.md">Open-source parts</a><a href="https://github.com/hezeka/aezer-hub/issues/new/choose">Report a problem</a></p>
 </footer>
 <script src="site.js"></script>
+<script src="video.js"></script>
 <script src="desk.js" defer></script>
 <script src="shot.js" defer></script>
 </body>

@@ -98,47 +98,6 @@
   one('#lose').onclick = () => { one('#letter').classList.add('closed'); one('#restore').focus({ preventScroll: true }); };
   one('#restore').onclick = () => { one('#letter').classList.remove('closed'); one('#letter textarea').focus({ preventScroll: true }); };
 
-  // ---------- Видео: рассвет в горах, 3 минуты ----------
-  const film = one('#film'), seat = one('#seat'), cv = one('canvas', film), g = cv.getContext('2d'), LONG = 180, V = { t: 24, rate: 1, last: 1.5, play: !still.matches, seen: false };
-  const night = new Image(), fog = document.createElement('canvas'); fog.width = 512; fog.height = 128;
-  { const f = fog.getContext('2d'); let s = 7; const rnd = () => (s = s * 48271 % 2147483647) / 2147483647; for (let i = 0; i < 90; i++) { const x = rnd() * 512, y = 40 + rnd() * 50, r = 14 + rnd() * 46; for (const k of [-512, 0, 512]) { const q = f.createRadialGradient(x + k, y, 0, x + k, y, r); q.addColorStop(0, 'rgba(214,224,240,.13)'); q.addColorStop(1, 'rgba(214,224,240,0)'); f.fillStyle = q; f.fillRect(x + k - r, y - r, r * 2, r * 2); } } }
-  function shoot() {
-    if (!night.naturalWidth) return; const W = 1920, H = 1080, t = V.t, k = t / LONG, z = 1.16 - .13 * k, iw = W * z, ih = iw / 1.6;
-    g.globalCompositeOperation = 'source-over'; g.globalAlpha = 1; g.drawImage(night, -(iw - W) * (.25 + .5 * k), -(ih - H) * .86, iw, ih);
-    g.globalCompositeOperation = 'screen'; const d = g.createLinearGradient(0, 0, 0, H * .72); d.addColorStop(0, `rgba(44,74,132,${.55 * k})`); d.addColorStop(.7, `rgba(255,150,96,${.12 + .5 * k})`); d.addColorStop(1, `rgba(120,120,140,${.3 * k})`); g.fillStyle = d; g.fillRect(0, 0, W, H);
-    for (const [y, h, v, a] of [[560, 260, 26, .8], [690, 330, -17, .9], [820, 380, 38, .65]]) { const w = 2600, x = -(((t * v) % w) + w) % w; g.globalAlpha = a; g.drawImage(fog, x, y, w, h); g.drawImage(fog, x + w, y, w, h); }
-    g.globalAlpha = 1;
-  }
-  const mark = s => `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, '0')}`, num = new Intl.NumberFormat(root.lang, { maximumFractionDigits: 2 });
-  let prev = 0, shown = -1;
-  function loop(now) {
-    const dt = Math.min(.1, (now - prev) / 1000); prev = now; if (!V.seen) return;
-    if (V.play) V.t = (V.t + dt * V.rate) % LONG; shoot();
-    if (Math.floor(V.t * 5) !== shown) { shown = Math.floor(V.t * 5); one('#now').textContent = mark(V.t); if (document.activeElement !== one('#seek') || V.play) one('#seek').value = V.t; }
-    requestAnimationFrame(loop);
-  }
-  const wake = on => { if (on && !V.seen) { V.seen = true; prev = performance.now(); if (!night.src) { night.onload = shoot; night.src = img + 'ridges-dark.webp'; } requestAnimationFrame(loop); } else if (!on) V.seen = false; };
-  new IntersectionObserver(([e]) => wake(e.isIntersecting || film.classList.contains('pip')), { rootMargin: '300px' }).observe(seat);
-  let osd = 0; const flash = t => { one('#osd span').textContent = t; one('#osd').classList.add('on'); clearTimeout(osd); osd = setTimeout(() => one('#osd').classList.remove('on'), 800); };
-  const setRate = r => { r = Math.round(Math.min(4, Math.max(.3, r)) * 10) / 10; if (r === V.rate) return; if (V.rate !== 1) V.last = V.rate; V.rate = r; one('#rate').textContent = num.format(r) + '×'; flash(num.format(r) + '×'); };
-  const toggle = () => { V.play = !V.play; film.classList.toggle('paused', !V.play); };
-  const jump = n => { V.t = (V.t + n + LONG) % LONG; flash(mark(V.t)); };
-  film.classList.toggle('paused', !V.play); one('#play').onclick = toggle; one('#rate').onclick = () => setRate({ 1: 1.2, 1.2: 1.5, 1.5: 2 }[V.rate] || 1); one('#rate').onwheel = e => { e.preventDefault(); setRate(V.rate + (e.deltaY < 0 ? .1 : -.1)); };
-  all('[data-jump]').forEach(b => b.onclick = () => jump(+b.dataset.jump)); one('#seek').oninput = e => { V.t = +e.target.value; shoot(); };
-  const away = on => { film.classList.toggle('pip', on); film.style.cssText = ''; (on ? document.body : seat).append(film); if (on) wake(true); else seat.prepend(film); };
-  one('#out').onclick = () => away(true); one('#back').onclick = one('#home').onclick = () => away(false);
-  // Щелчок — пауза, как в окне браузера; потянули — окно едет за мышью
-  film.addEventListener('pointerdown', e => {
-    if (e.target.closest('button, input')) return; const pip = film.classList.contains('pip'), r = film.getBoundingClientRect(), sx = e.clientX, sy = e.clientY; let moved = false; film.classList.toggle('touch', e.pointerType !== 'mouse');
-    const move = v => { if (!pip) return; if (!moved && Math.hypot(v.clientX - sx, v.clientY - sy) < 5) return; moved = true; film.style.cssText = `left:${Math.max(8, Math.min(innerWidth - r.width - 8, r.left + v.clientX - sx))}px;top:${Math.max(8, Math.min(innerHeight - r.height - 8, r.top + v.clientY - sy))}px;right:auto;bottom:auto`; };
-    const end = () => { removeEventListener('pointermove', move); if (!moved && e.target === cv) toggle(); }; addEventListener('pointermove', move); addEventListener('pointerup', end, { once: true });
-  });
-  const near = () => { if (film.classList.contains('pip')) return true; const r = seat.getBoundingClientRect(); return r.top < innerHeight * .6 && r.bottom > innerHeight * .4; };
-  addEventListener('keydown', e => {
-    if (e.ctrlKey || e.metaKey || e.altKey || e.target.closest?.('input, textarea, #desk') || !near() || (window.AetherShot && AetherShot.S.mode !== 'idle')) return;
-    const k = e.key.toLowerCase(); if (k === 's' || k === 'ы') setRate(V.rate - .1); else if (k === 'd' || k === 'в') setRate(V.rate + .1); else if (k === 'r' || k === 'к') setRate(V.rate === 1 ? V.last : 1); else if (k === 'z' || k === 'я') jump(-10); else if (k === 'x' || k === 'ч') jump(10);
-  });
-
   // ---------- Калькулятор ----------
   const day = new Intl.DateTimeFormat(root.lang, { day: 'numeric', month: 'long', year: 'numeric' }), out = n => Number.isFinite(n) ? new Intl.NumberFormat(root.lang, { maximumFractionDigits: 8 }).format(+n.toPrecision(12)) : '';
   const many = (n, a, b, c) => { const p = new Intl.PluralRules('ru').select(n); return p === 'one' ? a : p === 'many' ? c : b; };
