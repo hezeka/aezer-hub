@@ -328,7 +328,8 @@ kbd { font: 600 15px var(--font); min-width: 40px; height: 40px; padding: 0 13px
 .cmp thead td { width: 40%; position: sticky; top: 90px; z-index: 2; background: var(--bg); }
 .cmp thead :is(th, td)::before { content: ""; position: absolute; inset: -90px 0 100%; background: var(--bg); }
 .cmp thead th { position: sticky; top: 90px; z-index: 2; height: 72px; font: 600 18px var(--show); background: var(--bg); }
-.cmp thead .our { border-radius: 24px 24px 0 0; background: var(--card); font-size: 20px; }
+.cmp thead .our { font-size: 20px; }
+.cmp thead .our::after { content: ""; position: absolute; inset: 0; z-index: -1; border-radius: 24px 24px 0 0; background: var(--card); }
 
 .cmp .our img { display: inline-block; vertical-align: -4px; margin-right: 9px; }
 .cmp tbody th { padding: 17px 24px 17px 0; text-align: left; font-weight: 400; font-size: 18px; line-height: 1.35; border-top: 1px solid var(--line); }
@@ -424,7 +425,8 @@ footer h2 { margin-top: 36px; }
   .cmp thead::before { content: ""; position: absolute; inset: -78px 0 100%; background: var(--bg); }
   .cmp thead th::before { display: none; }
   .cmp thead th { position: static; height: 44px; font-size: 13px; display: grid; place-items: center; }
-  .cmp thead .our { font-size: 14px; border-radius: 12px 12px 0 0; }
+  .cmp thead .our { position: relative; top: 0; z-index: 0; font-size: 14px; }
+  .cmp thead .our::after { border-radius: 12px 12px 0 0; }
   .cmp .our img { display: none; }
   .cmp tbody { display: block; }
   .cmp tbody th { grid-column: 1 / -1; padding: 16px 0 6px; font-size: 16px; }
