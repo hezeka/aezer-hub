@@ -27,7 +27,11 @@ Compare the result with the SHA-256 on the [release page](https://github.com/hez
 
 ## What won’t play
 
-Netflix, Spotify, Kinopoisk and Okko need copy protection that Aether doesn’t have. Use another browser for them. Regular video plays.
+Netflix, Spotify, Kinopoisk and Okko need copy protection that Aether doesn’t have. Use another browser for them. Regular video plays. Windows itself decodes H.264 and AAC, so there are exceptions:
+
+- **Windows N.** Add the Media Feature Pack to Windows first. Aether reminds you and opens the right page in Settings.
+- **Video calls that offer only H.264**, if your graphics card can’t handle it: in a virtual machine, with hardware acceleration off or with an old driver. You get sound, but maybe no picture.
+- **Rare H.264 files** with 10-bit color, 4:2:2 or 4:4:4.
 
 ## What turns on right away
 
