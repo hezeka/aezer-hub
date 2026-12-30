@@ -1,1042 +1,1298 @@
 {
- "lang": [
-  "ru",
-  "en"
- ],
- "title": [
-  "Aether: каждый профиль — отдельный браузер",
-  "Aether: every profile is a browser of its own"
- ],
- "description": [
-  "Браузер на Chromium для Windows, где каждый профиль — отдельный браузер: свои вкладки, входы, расширения и прокси.",
-  "A Chromium browser for Windows where every profile is a browser of its own, with separate tabs, sign-ins, extensions and proxy."
- ],
- "url": [
-  "https://hezeka.github.io/aezer-hub/ru/",
-  "https://hezeka.github.io/aezer-hub/"
- ],
- "skip": [
-  "К содержанию",
-  "Skip to content"
- ],
- "other-href": [
-  "../",
-  "ru/"
- ],
- "other-lang": [
-  "en",
-  "ru"
- ],
- "other-name": [
-  "English",
-  "Русский"
- ],
- "other-short": [
-  "EN",
-  "RU"
- ],
- "readme": [
-  "https://github.com/hezeka/aezer-hub/blob/main/README.ru.md",
-  "https://github.com/hezeka/aezer-hub"
- ],
- "install": [
-  "https://github.com/hezeka/aezer-hub/blob/main/INSTALL.ru.md",
-  "https://github.com/hezeka/aezer-hub/blob/main/INSTALL.md"
- ],
- "privacy": [
-  "https://github.com/hezeka/aezer-hub/blob/main/PRIVACY.ru.md",
-  "https://github.com/hezeka/aezer-hub/blob/main/PRIVACY.md"
- ],
- "nav": [
-  "Разделы",
-  "Sections"
- ],
- "theme": [
-  "Сменить тему",
-  "Switch theme"
- ],
- "cta-short": [
-  "Скачать",
-  "Download"
- ],
- "h1": [
-  "Каждый профиль — <br>отдельный браузер",
-  "Every profile is <br>a browser of its own"
- ],
- "lead": [
-  "Работа, дом и пробный аккаунт стоят рядом и не путаются.",
-  "Work, home and a test account sit side by side and never mix."
- ],
- "cta-soon": [
-  "Следить за выпуском",
-  "Follow the release"
- ],
- "cta": [
-  "Скачать для Windows",
-  "Download for Windows"
- ],
- "cta-note": [
-  "Бесплатно · Windows 10 и 11 · около 200 МБ",
-  "Free · Windows 10 and 11 · about 200 MB"
- ],
- "before": [
-  "Перед установкой",
-  "Before you install"
- ],
- "personal": [
-  "Личное",
-  "Personal"
- ],
- "work": [
-  "Работа",
-  "Work"
- ],
- "test": [
-  "Пробный",
-  "Test"
- ],
- "new-tab": [
-  "Новая вкладка",
-  "New tab"
- ],
- "omni": [
-  "Поиск или адрес",
-  "Search or enter address"
- ],
- "search": [
-  "Найти в интернете",
-  "Search the web"
- ],
- "customize": [
-  "Настроить",
-  "Customize"
- ],
- "tab-recipes": [
-  "Рецепты на вечер",
-  "Dinner recipes"
- ],
- "tab-trip": [
-  "Билеты в Казань",
-  "Train tickets"
- ],
- "tab-mail": [
-  "Почта",
-  "Mail"
- ],
- "tab-plan": [
-  "План на январь",
-  "January plan"
- ],
- "tab-report": [
-  "Отчёт",
-  "Report"
- ],
- "inbox": [
-  "Входящие",
-  "Inbox"
- ],
- "sent": [
-  "Отправленные",
-  "Sent"
- ],
- "drafts": [
-  "Черновики",
-  "Drafts"
- ],
- "from-1": [
-  "Ирина, бухгалтерия",
-  "Irene, accounting"
- ],
- "mail-1": [
-  "Акты за декабрь подписаны, оригиналы у секретаря",
-  "December papers are signed, originals are at the front desk"
- ],
- "from-2": [
-  "Павел Орлов",
-  "Paul Orlov"
- ],
- "mail-2": [
-  "Созвон в четверг в 15:00, ссылка та же",
-  "Call on Thursday at 3 pm, same link"
- ],
- "from-3": [
-  "Мастерская «Север»",
-  "North Workshop"
- ],
- "mail-3": [
-  "Макет вывески, вторая версия",
-  "Sign layout, second version"
- ],
- "from-4": [
-  "Анна Смирнова",
-  "Anna Smith"
- ],
- "mail-4": [
-  "Правки к договору, посмотрите третий пункт",
-  "Contract edits, please check section three"
- ],
- "from-5": [
-  "Типография",
-  "Print shop"
- ],
- "mail-5": [
-  "Тираж готов, забрать можно с десяти утра",
-  "Your order is ready for pickup from 10 am"
- ],
- "from-6": [
-  "Отдел кадров",
-  "HR"
- ],
- "mail-6": [
-  "График отпусков на первое полугодие",
-  "Vacation schedule for the first half of the year"
- ],
- "signin": [
-  "Вход в почту",
-  "Sign in to Mail"
- ],
- "signin-mail": [
-  "Адрес почты",
-  "Email address"
- ],
- "signin-next": [
-  "Далее",
-  "Next"
- ],
- "s-q": [
-  "Насколько строго защищать",
-  "How strict to be"
- ],
- "s-off": [
-  "Выключена",
-  "Off"
- ],
- "s-off-d": [
-  "Сайты показывают всё, что хотят",
-  "Sites show whatever they want"
- ],
- "s-soft": [
-  "Мягкая",
-  "Light"
- ],
- "s-soft-d": [
-  "Убирает рекламу и счётчики",
-  "Removes ads and trackers"
- ],
- "s-mid": [
-  "Обычная",
-  "Standard"
- ],
- "s-mid-d": [
-  "Ещё убирает окна про cookie и метки слежки в ссылках",
-  "Also removes cookie pop‑ups and tracking tags in links"
- ],
- "n-name": [
-  "Утренний вестник",
-  "Morning Herald"
- ],
- "n-title": [
-  "Над Мурманском третью ночь видно сияние",
-  "Northern lights over Murmansk for a third night"
- ],
- "n-ad": [
-  "Реклама",
-  "Advertisement"
- ],
- "n-ad-t": [
-  "Диваны от фабрики",
-  "Sofas straight from the factory"
- ],
- "n-ad-s": [
-  "Скидка только сегодня",
-  "Today only"
- ],
- "n-cookie": [
-  "Мы используем cookie",
-  "We use cookies"
- ],
- "n-accept": [
-  "Принять все",
-  "Accept all"
- ],
- "n-signed": [
-  "Вы вошли как Анна",
-  "Signed in as Anna"
- ],
- "n-signin": [
-  "Войти",
-  "Sign in"
- ],
- "v-k1": [
-  "найти пароль",
-  "find a password"
- ],
- "v-k2": [
-  "вернуть скопированное",
-  "bring back something you copied"
- ],
- "v-find": [
-  "Найти",
-  "Search"
- ],
- "v-pass": [
-  "Пароли",
-  "Passwords"
- ],
- "v-clip": [
-  "Скопированное",
-  "Copied"
- ],
- "v-c1": [
-  "Встречу перенесли на четверг, 15:00",
-  "The meeting moved to Thursday, 3 pm"
- ],
- "v-c1s": [
-  "Почта · 12 минут назад",
-  "Mail · 12 minutes ago"
- ],
- "v-c2s": [
-  "Похоже на пароль · 25 минут назад",
-  "Looks like a password · 25 minutes ago"
- ],
- "v-c3s": [
-  "Цвет · 40 минут назад",
-  "Color · 40 minutes ago"
- ],
- "v-c4": [
-  "Садовая, 12, кв. 45",
-  "12 Garden Street, apt. 45"
- ],
- "v-c4s": [
-  "Блокнот · час назад",
-  "Notepad · an hour ago"
- ],
- "d-who": [
-  "Кого вписать",
-  "Who’s flying"
- ],
- "d-p1": [
-  "Анна",
-  "Anna"
- ],
- "d-p2": [
-  "Павел",
-  "Paul"
- ],
- "d-p3": [
-  "Миша",
-  "Misha"
- ],
- "d-v1": [
-  "Смирнова|Анна Игоревна|14.03.1990|Загранпаспорт •• 482",
-  "Smith|Anna Grace|03/14/1990|Passport •• 482"
- ],
- "d-v2": [
-  "Смирнов|Павел Андреевич|02.11.1987|Загранпаспорт •• 157",
-  "Smith|Paul Andrew|11/02/1987|Passport •• 157"
- ],
- "d-v3": [
-  "Смирнов|Михаил Павлович|21.07.2018|Свидетельство •• 930",
-  "Smith|Misha James|07/21/2018|Passport •• 930"
- ],
- "d-f1": [
-  "Фамилия",
-  "Last name"
- ],
- "d-f2": [
-  "Имя и отчество",
-  "First and middle name"
- ],
- "d-f3": [
-  "Дата рождения",
-  "Date of birth"
- ],
- "d-f4": [
-  "Документ",
-  "Document"
- ],
- "w-text": [
-  "Добрый день! Посмотрели смету, всё устраивает, кроме сроков. Давайте сдвинем монтаж на вторую неделю января, тогда успеем",
-  "Hello! We’ve looked through the estimate and like everything except the dates. Let’s move the installation to the second week of January, so that we have time"
- ],
- "w-lost": [
-  "Вкладка закрылась. Набранный текст сохранён",
-  "The tab was closed. Your text is safe"
- ],
- "w-back": [
-  "Вернуть текст",
-  "Restore text"
- ],
- "w-close": [
-  "Закрыть вкладку",
-  "Close the tab"
- ],
- "k-h": [
-  "Рядом с другими <br>браузерами",
-  "Next to other <br>browsers"
- ],
- "k-1": [
-  "Что умеет каждый браузер сразу после установки, без расширений.",
-  "What each browser can do right after installation, without extensions."
- ],
- "k-what": [
-  "Возможность",
-  "Feature"
- ],
- "k-yandex": [
-  "Яндекс",
-  "Yandex"
- ],
- "m-y": [
-  "есть",
-  "yes"
- ],
- "m-p": [
-  "частично",
-  "partly"
- ],
- "m-n": [
-  "нет",
-  "no"
- ],
- "k-foot": [
-  "Версии для Windows. Проверено 30 декабря 2026 года по справке самих браузеров. Прочерк значит, что встроенной функции мы не нашли.",
-  "Windows versions. Checked on December 30, 2026 against the browsers’ own help pages. A dash means we found no such built-in feature."
- ],
- "k-src": [
-  "Источники",
-  "Sources"
- ],
- "k-src-href": [
-  "https://github.com/hezeka/aezer-hub/blob/main/COMPARISON.ru.md",
-  "https://github.com/hezeka/aezer-hub/blob/main/COMPARISON.md"
- ],
- "f-issue": [
-  "Сообщить о проблеме",
-  "Report a problem"
- ],
- "f-privacy": [
-  "Приватность",
-  "Privacy"
- ],
- "f-license": [
-  "Лицензия",
-  "License"
- ],
- "f-parts": [
-  "Открытые компоненты",
-  "Open-source parts"
- ],
- "nav-profiles": [
-  "Профили",
-  "Profiles"
- ],
- "nav-shield": [
-  "Защита",
-  "Protection"
- ],
- "nav-vault": [
-  "Пароли",
-  "Passwords"
- ],
- "nav-video": [
-  "Видео",
-  "Video"
- ],
- "nav-shot": [
-  "Скриншоты",
-  "Screenshots"
- ],
- "nav-compare": [
-  "Сравнение",
-  "Compare"
- ],
- "cta-soon-note": [
-  "Скоро для Windows 10 и 11. Бесплатно.",
-  "Coming soon to Windows 10 and 11. Free."
- ],
- "window": [
-  "Живое окно Aether",
-  "A live Aether window"
- ],
- "switch": [
-  "Профиль",
-  "Profile"
- ],
- "walls": [
-  "Фон",
-  "Background"
- ],
- "live": [
-  "Это окно живое. Понажимайте.",
-  "This window is live. Click around."
- ],
- "do-tune": [
-  "Настроить Табло",
-  "Customize the new tab"
- ],
- "do-profile": [
-  "Сменить профиль",
-  "Switch profile"
- ],
- "do-shield": [
-  "Посмотреть защиту",
-  "Check the shield"
- ],
- "do-set": [
-  "Открыть настройки",
-  "Open settings"
- ],
- "do-menu": [
-  "Открыть меню",
-  "Open the menu"
- ],
- "wall-dunes": [
-  "Дюны",
-  "Dunes"
- ],
- "wall-ridges": [
-  "Хребты",
-  "Ridges"
- ],
- "wall-lake": [
-  "Озеро",
-  "Lake"
- ],
- "p-h": [
-  "У каждого профиля <br>свой интернет",
-  "Every profile gets <br>its own internet"
- ],
- "p-1": [
-  "Свои вкладки, входы, расширения и прокси. Прокси включается для одного профиля, остальные его не замечают.",
-  "Its own tabs, sign-ins, extensions and proxy. Turn on a proxy for one profile and the others won’t notice."
- ],
- "p-try": [
-  "Выберите, откуда выйти в интернет",
-  "Choose where to go online from"
- ],
- "p-me": [
-  "этот профиль",
-  "this profile"
- ],
- "p-sites": [
-  "Сайты",
-  "Websites"
- ],
- "p-city": [
-  "Сайты видят город",
-  "City sites see"
- ],
- "p-time": [
-  "Время",
-  "Time"
- ],
- "p-lang": [
-  "Язык",
-  "Language"
- ],
- "p-safe": [
-  "Страницы не открываются. Ваш настоящий адрес никто не узнал.",
-  "Pages don’t load. Nobody has learned your real address."
- ],
- "pr-h": [
-  "Ссылка сразу <br>в нужный профиль",
-  "Links land in <br>the right profile"
- ],
- "pr-1": [
-  "Щёлкните ссылку в сообщении. Призма спросит, где её открыть, и запомнит ответ.",
-  "Click the link in the message. Prism asks where to open it and remembers your answer."
- ],
- "pr-m1": [
-  "Правки готовы, посмотри",
-  "The edits are ready, have a look"
- ],
- "pr-m2": [
-  "Спасибо, уже открываю",
-  "Thanks, opening it now"
- ],
- "pr-who": [
-  "Павел",
-  "Paul"
- ],
- "pr-from": [
-  "ссылка из чата",
-  "a link from a chat"
- ],
- "pr-other": [
-  "Другой браузер",
-  "Another browser"
- ],
- "pr-done": [
-  "Открылось в профиле",
-  "Opened in"
- ],
- "pr-remember": [
-  "Запомнить выбор",
-  "Remember my choice"
- ],
- "s-h": [
-  "Страницы <br>без лишнего",
-  "Pages without <br>the noise"
- ],
- "s-1": [
-  "Реклама, счётчики и окна про cookie исчезают, пока страница загружается. Переключайте уровни и смотрите, что останется.",
-  "Ads, trackers and cookie pop‑ups are removed while the page loads. Switch between levels and see what stays."
- ],
- "v-h": [
-  "Пароли остаются <br>у вас",
-  "Passwords that <br>stay with you"
- ],
- "v-1": [
-  "Aether Vault хранит пароли и документы зашифрованными на вашем компьютере. Открывается через Windows Hello в любой программе, не только в браузере.",
-  "Aether Vault keeps passwords and documents encrypted on your computer. It opens with Windows Hello in any app, not just the browser."
- ],
- "d-h": [
-  "Анкета на рейс за один выбор",
-  "Fill in a flight form in one go"
- ],
- "d-1": [
-  "Выберите, кто летит. Имя, дата рождения и паспорт впишутся из хранилища.",
-  "Choose who’s flying. The name, date of birth and passport come from the vault."
- ],
- "w-h": [
-  "Письмо переживёт закрытую вкладку",
-  "Your draft survives a closed tab"
- ],
- "w-1": [
-  "Напишите что-нибудь и закройте вкладку. Набранное вернётся одной кнопкой.",
-  "Type something and close the tab. One button brings it back."
- ],
- "m-h": [
-  "Видео поверх всего",
-  "Video on top of everything"
- ],
- "m-1": [
-  "Нажмите «В отдельное окно» и листайте дальше: видео останется с вами. Окно можно двигать, растягивать за угол и открыть во весь экран.",
-  "Press “Pop out” and keep scrolling: the video stays with you. Move the window, resize it by the corner or go full screen."
- ],
- "m-title": [
-  "Рассвет в горах",
-  "Dawn in the mountains"
- ],
- "m-out": [
-  "В отдельное окно",
-  "Pop out"
- ],
- "m-back": [
-  "Вернуть на страницу",
-  "Back to the page"
- ],
- "m-away": [
-  "Видео играет в отдельном окне",
-  "The video is playing in its own window"
- ],
- "m-keys": [
-  "медленнее и быстрее",
-  "slower and faster"
- ],
- "m-key-r": [
-  "обычная",
-  "normal"
- ],
- "m-f1": [
-  "Скачать",
-  "Download"
- ],
- "m-f1d": [
-  "Ролик со страницы сохраняется одним файлом, с выбором качества.",
-  "A clip from the page is saved as a single file, in the quality you choose."
- ],
- "m-f2": [
-  "Записать эфир",
-  "Record a stream"
- ],
- "m-f2d": [
-  "Трансляция пишется в фоне и не мешает закрыть вкладку.",
-  "A live stream is recorded in the background, even if you close the tab."
- ],
- "m-f3": [
-  "Запомнить скорость",
-  "Remember the speed"
- ],
- "m-f3d": [
-  "У каждого сайта своя. Она держится и на следующей серии.",
-  "Each site keeps its own, and it holds for the next episode."
- ],
- "h-h": [
-  "Быстрее, чем вы моргнёте",
-  "Faster than you can blink"
- ],
- "h-1": [
-  "Aether Shot замораживает экран сразу, как нажали PrtSc. Дальше всё под рукой, и настраивать ничего не нужно.",
-  "Aether Shot freezes the screen the moment you press PrtSc. Everything else is right there, with nothing to set up."
- ],
- "h-n1": [
-  "0,05 с",
-  "0.05 s"
- ],
- "h-n1d": [
-  "от нажатия до рамки на экране",
-  "from the key press to the frame on screen"
- ],
- "h-n2": [
-  "2,4 МБ",
-  "2.4 MB"
- ],
- "h-n2d": [
-  "вся программа, одним файлом",
-  "the whole app, in a single file"
- ],
- "h-n3": [
-  "0 %",
-  "0%"
- ],
- "h-n3d": [
-  "процессора, пока вы её не позвали",
-  "CPU until you call it"
- ],
- "h-n4": [
-  "60 к/с",
-  "60 fps"
- ],
- "h-n4d": [
-  "запись экрана со звуком и курсором",
-  "screen recording with sound and cursor"
- ],
- "h-foot": [
-  "Замерено на двух экранах 2560 × 1440 и видеокарте RTX 4070 Ti SUPER.",
-  "Measured on two 2560 × 1440 screens with an RTX 4070 Ti SUPER."
- ],
- "h-start": [
-  "Сделать снимок",
-  "Take a screenshot"
- ],
- "h-or": [
-  "Это рабочий стол. Снимок настоящий: его можно вставить в чат.",
-  "This is a desktop. The screenshot is real: paste it into a chat."
- ],
- "h-f1": [
-  "Видит окна и кнопки",
-  "Sees windows and buttons"
- ],
- "h-f1d": [
-  "Один щелчок, и рамка встаёт ровно по краю.",
-  "One click, and the frame snaps to the edge."
- ],
- "h-f2": [
-  "Читает текст",
-  "Reads text"
- ],
- "h-f2d": [
-  "Слова копируются прямо с картинки, без интернета.",
-  "Copies words straight from the picture, offline."
- ],
- "h-f3": [
-  "Склеивает длинное",
-  "Stitches long pages"
- ],
- "h-f3d": [
-  "Прокрутите переписку, и она станет одним снимком.",
-  "Scroll through a chat and get it as one picture."
- ],
- "h-f4": [
-  "Закрепляет сверху",
-  "Pins on top"
- ],
- "h-f4d": [
-  "Снимок висит над окнами, пока он нужен.",
-  "The shot stays above your windows while you need it."
- ],
- "x-pen": [
-  "Кисть",
-  "Brush"
- ],
- "x-rect": [
-  "Прямоугольник",
-  "Rectangle"
- ],
- "x-oval": [
-  "Овал",
-  "Oval"
- ],
- "x-arrow": [
-  "Стрелка",
-  "Arrow"
- ],
- "x-line": [
-  "Линия",
-  "Line"
- ],
- "x-marker": [
-  "Маркер",
-  "Marker"
- ],
- "x-text": [
-  "Текст",
-  "Text"
- ],
- "x-step": [
-  "Номер шага",
-  "Step number"
- ],
- "x-blur": [
-  "Размытие",
-  "Blur"
- ],
- "x-undo": [
-  "Отменить",
-  "Undo"
- ],
- "x-redo": [
-  "Повторить",
-  "Redo"
- ],
- "x-close": [
-  "Закрыть",
-  "Close"
- ],
- "x-words": [
-  "Скопировать текст",
-  "Copy text"
- ],
- "x-pin": [
-  "Закрепить поверх окон",
-  "Pin on top"
- ],
- "x-rec": [
-  "Записать видео",
-  "Record video"
- ],
- "x-save": [
-  "Сохранить",
-  "Save"
- ],
- "x-copy": [
-  "Скопировать",
-  "Copy"
- ],
- "x-stop": [
-  "Остановить",
-  "Stop"
- ],
- "x-unpin": [
-  "Убрать",
-  "Remove"
- ],
- "x-size": [
-  "Толщина",
-  "Thickness"
- ],
- "x-color": [
-  "Цвет",
-  "Color"
- ],
- "x-copied": [
-  "Снимок скопирован",
-  "Screenshot copied"
- ],
- "x-paste": [
-  "Вставьте его куда угодно: Ctrl + V",
-  "Paste it anywhere: Ctrl + V"
- ],
- "x-ready": [
-  "Снимок готов",
-  "Your screenshot is ready"
- ],
- "x-saved": [
-  "Снимок сохранён",
-  "Screenshot saved"
- ],
- "x-wordsdone": [
-  "Текст скопирован",
-  "Text copied"
- ],
- "x-nowords": [
-  "Здесь нет текста",
-  "No text here"
- ],
- "x-video": [
-  "Видео готово",
-  "Your video is ready"
- ],
- "x-hello": [
-  "встретишь?",
-  "meet me?"
- ],
- "x-recording": [
-  "Идёт запись, двигайте мышью",
-  "Recording, move the mouse"
- ],
- "a-h": [
-  "И ещё три программы",
-  "And three more apps"
- ],
- "calc": [
-  "Калькулятор",
-  "Calculator"
- ],
- "c-1": [
-  "Пишите как думаете: проценты, меры, даты.",
-  "Type the way you think: percentages, units, dates."
- ],
- "c-field": [
-  "Пример",
-  "Expression"
- ],
- "c-e1": [
-  "180 см в футах",
-  "180 cm in feet"
- ],
- "c-e2": [
-  "1500 − 15%",
-  "1500 − 15%"
- ],
- "c-e3": [
-  "сегодня + 45 дней",
-  "today + 45 days"
- ],
- "c-try": [
-  "Примеры",
-  "Examples"
- ],
- "duet-1": [
-  "Переводит переписку целиком и помнит, о чём речь. Работает с вашим ключом нейросети.",
-  "Translates whole conversations and remembers what they are about. Works with your own AI provider key."
- ],
- "hub-1": [
-  "Ставит и обновляет программы и сам браузер. Не понравилась новая версия программы — вернёт прежнюю.",
-  "Installs and updates the apps and the browser itself. Don’t like an app’s new version? It brings the old one back."
- ],
- "e-h": [
-  "Один Aether вместо <br>трёх браузеров",
-  "One Aether instead of <br>three browsers"
- ],
- "font": [
-  "cyrillic",
-  "latin"
- ],
- "s-hard": [
-  "Строгая",
-  "Strict"
- ],
- "s-hard-d": [
-  "Ещё отключает чужие cookie, кое-где придётся войти заново",
-  "Also blocks third-party cookies, so some sites may ask you to sign in again"
- ],
- "y-speed": [
-  "Скорость",
-  "Speed"
- ],
- "y-slower": [
-  "Медленнее",
-  "Slower"
- ],
- "y-faster": [
-  "Быстрее",
-  "Faster"
- ],
- "y-often": [
-  "Вы часто её выбираете",
-  "You often pick this one"
- ],
- "y-pause": [
-  "Пауза и пуск",
-  "Pause and play"
- ],
- "y-wheel": [
-  "Скорость, колесо мыши меняет",
-  "Speed, use the mouse wheel"
- ],
- "y-more": [
-  "Ещё",
-  "More"
- ],
- "y-dl": [
-  "Скачать это видео",
-  "Download this video"
- ],
- "y-dl-s": [
-  "Со звуком, одним файлом",
-  "With sound, as a single file"
- ],
- "y-s1": [
-  "184 МБ",
-  "184 MB"
- ],
- "y-s2": [
-  "61 МБ",
-  "61 MB"
- ],
- "y-s3": [
-  "3 МБ",
-  "3 MB"
- ],
- "y-sound": [
-  "Только звук",
-  "Sound only"
- ],
- "y-rec": [
-  "Записать это видео",
-  "Record this video"
- ],
- "y-rec-s": [
-  "Подходит и для прямого эфира",
-  "Works for live streams too"
- ],
- "y-rec-go": [
-  "С этого места",
-  "From here"
- ],
- "y-stop": [
-  "Остановить",
-  "Stop"
- ],
- "y-fav": [
-  "любимая",
-  "favorite"
- ],
- "y-back": [
-  "Вернуть во вкладку",
-  "Back to tab"
- ],
- "y-close": [
-  "Закрыть",
-  "Close"
- ],
- "y-time": [
-  "Время",
-  "Time"
- ],
- "y-b10": [
-  "Назад на 10 секунд",
-  "Back 10 seconds"
- ],
- "y-f10": [
-  "Вперёд на 10 секунд",
-  "Forward 10 seconds"
- ],
- "y-sound-on": [
-  "Звук",
-  "Sound"
- ],
- "y-volume": [
-  "Громкость",
-  "Volume"
- ],
- "y-cc": [
-  "Субтитры",
-  "Captions"
- ],
- "y-vot": [
-  "Перевести видео",
-  "Translate video"
- ],
- "y-get": [
-  "Скачать",
-  "Download"
- ],
- "y-full": [
-  "Во весь экран",
-  "Full screen"
- ]
+  "lang": [
+    "ru",
+    "en"
+  ],
+  "title": [
+    "Aether: каждый профиль — отдельный браузер",
+    "Aether: every profile is a browser of its own"
+  ],
+  "description": [
+    "Браузер на Chromium для Windows, где каждый профиль — отдельный браузер: свои вкладки, входы, расширения и прокси.",
+    "A Chromium browser for Windows where every profile is a browser of its own, with separate tabs, sign-ins, extensions and proxy."
+  ],
+  "url": [
+    "https://hezeka.github.io/aezer-hub/ru/",
+    "https://hezeka.github.io/aezer-hub/"
+  ],
+  "skip": [
+    "К содержанию",
+    "Skip to content"
+  ],
+  "other-href": [
+    "../",
+    "ru/"
+  ],
+  "other-lang": [
+    "en",
+    "ru"
+  ],
+  "other-name": [
+    "English",
+    "Русский"
+  ],
+  "other-short": [
+    "EN",
+    "RU"
+  ],
+  "readme": [
+    "https://github.com/hezeka/aezer-hub/blob/main/README.ru.md",
+    "https://github.com/hezeka/aezer-hub"
+  ],
+  "install": [
+    "https://github.com/hezeka/aezer-hub/blob/main/INSTALL.ru.md",
+    "https://github.com/hezeka/aezer-hub/blob/main/INSTALL.md"
+  ],
+  "privacy": [
+    "https://github.com/hezeka/aezer-hub/blob/main/PRIVACY.ru.md",
+    "https://github.com/hezeka/aezer-hub/blob/main/PRIVACY.md"
+  ],
+  "nav": [
+    "Разделы",
+    "Sections"
+  ],
+  "theme": [
+    "Сменить тему",
+    "Switch theme"
+  ],
+  "cta-short": [
+    "Скачать",
+    "Download"
+  ],
+  "h1": [
+    "Каждый профиль — <br>отдельный браузер",
+    "Every profile is <br>a browser of its own"
+  ],
+  "lead": [
+    "Работа, дом и пробный аккаунт стоят рядом и не путаются.",
+    "Work, home and a test account sit side by side and never mix."
+  ],
+  "cta-soon": [
+    "Следить за выпуском",
+    "Follow the release"
+  ],
+  "cta": [
+    "Скачать для Windows",
+    "Download for Windows"
+  ],
+  "cta-note": [
+    "Бесплатно · Windows 10 и 11 · около 200 МБ",
+    "Free · Windows 10 and 11 · about 200 MB"
+  ],
+  "before": [
+    "Перед установкой",
+    "Before you install"
+  ],
+  "personal": [
+    "Личное",
+    "Personal"
+  ],
+  "work": [
+    "Работа",
+    "Work"
+  ],
+  "test": [
+    "Пробный",
+    "Test"
+  ],
+  "new-tab": [
+    "Новая вкладка",
+    "New tab"
+  ],
+  "omni": [
+    "Поиск или адрес",
+    "Search or enter address"
+  ],
+  "search": [
+    "Найти в интернете",
+    "Search the web"
+  ],
+  "customize": [
+    "Настроить",
+    "Customize"
+  ],
+  "tab-recipes": [
+    "Рецепты на вечер",
+    "Dinner recipes"
+  ],
+  "tab-trip": [
+    "Билеты в Казань",
+    "Train tickets"
+  ],
+  "tab-mail": [
+    "Почта",
+    "Mail"
+  ],
+  "tab-plan": [
+    "План на январь",
+    "January plan"
+  ],
+  "tab-report": [
+    "Отчёт",
+    "Report"
+  ],
+  "inbox": [
+    "Входящие",
+    "Inbox"
+  ],
+  "sent": [
+    "Отправленные",
+    "Sent"
+  ],
+  "drafts": [
+    "Черновики",
+    "Drafts"
+  ],
+  "from-1": [
+    "Ирина, бухгалтерия",
+    "Irene, accounting"
+  ],
+  "mail-1": [
+    "Акты за декабрь подписаны, оригиналы у секретаря",
+    "December papers are signed, originals are at the front desk"
+  ],
+  "from-2": [
+    "Павел Орлов",
+    "Paul Orlov"
+  ],
+  "mail-2": [
+    "Созвон в четверг в 15:00, ссылка та же",
+    "Call on Thursday at 3 pm, same link"
+  ],
+  "from-3": [
+    "Мастерская «Север»",
+    "North Workshop"
+  ],
+  "mail-3": [
+    "Макет вывески, вторая версия",
+    "Sign layout, second version"
+  ],
+  "from-4": [
+    "Анна Смирнова",
+    "Anna Smith"
+  ],
+  "mail-4": [
+    "Правки к договору, посмотрите третий пункт",
+    "Contract edits, please check section three"
+  ],
+  "from-5": [
+    "Типография",
+    "Print shop"
+  ],
+  "mail-5": [
+    "Тираж готов, забрать можно с десяти утра",
+    "Your order is ready for pickup from 10 am"
+  ],
+  "from-6": [
+    "Отдел кадров",
+    "HR"
+  ],
+  "mail-6": [
+    "График отпусков на первое полугодие",
+    "Vacation schedule for the first half of the year"
+  ],
+  "signin": [
+    "Вход в почту",
+    "Sign in to Mail"
+  ],
+  "signin-mail": [
+    "Адрес почты",
+    "Email address"
+  ],
+  "signin-next": [
+    "Далее",
+    "Next"
+  ],
+  "s-q": [
+    "Насколько строго защищать",
+    "How strict to be"
+  ],
+  "s-off": [
+    "Выключена",
+    "Off"
+  ],
+  "s-off-d": [
+    "Сайты показывают всё, что хотят",
+    "Sites show whatever they want"
+  ],
+  "s-soft": [
+    "Мягкая",
+    "Light"
+  ],
+  "s-soft-d": [
+    "Убирает рекламу и счётчики",
+    "Removes ads and trackers"
+  ],
+  "s-mid": [
+    "Обычная",
+    "Standard"
+  ],
+  "s-mid-d": [
+    "Ещё убирает окна про cookie и метки слежки в ссылках",
+    "Also removes cookie pop‑ups and tracking tags in links"
+  ],
+  "n-name": [
+    "Утренний вестник",
+    "Morning Herald"
+  ],
+  "n-title": [
+    "Над Мурманском третью ночь видно сияние",
+    "Northern lights over Murmansk for a third night"
+  ],
+  "n-ad": [
+    "Реклама",
+    "Advertisement"
+  ],
+  "n-ad-t": [
+    "Диваны от фабрики",
+    "Sofas straight from the factory"
+  ],
+  "n-ad-s": [
+    "Скидка только сегодня",
+    "Today only"
+  ],
+  "n-cookie": [
+    "Мы используем cookie",
+    "We use cookies"
+  ],
+  "n-accept": [
+    "Принять все",
+    "Accept all"
+  ],
+  "n-signed": [
+    "Вы вошли как Анна",
+    "Signed in as Anna"
+  ],
+  "n-signin": [
+    "Войти",
+    "Sign in"
+  ],
+  "v-k1": [
+    "найти пароль",
+    "find a password"
+  ],
+  "v-k2": [
+    "вернуть скопированное",
+    "bring back something you copied"
+  ],
+  "v-find": [
+    "Поиск в Vault",
+    "Search in Vault"
+  ],
+  "v-pass": [
+    "Пароли",
+    "Passwords"
+  ],
+  "v-clip": [
+    "Скопированное",
+    "Copied"
+  ],
+  "v-c1": [
+    "Встречу перенесли на четверг, 15:00",
+    "The meeting moved to Thursday, 3 pm"
+  ],
+  "v-c1s": [
+    "Почта · 12 минут назад",
+    "Mail · 12 minutes ago"
+  ],
+  "v-c2s": [
+    "Похоже на пароль · 5 минут назад",
+    "Looks like a password · 5 minutes ago"
+  ],
+  "v-c3s": [
+    "Цвет · 40 минут назад",
+    "Color · 40 minutes ago"
+  ],
+  "v-c4": [
+    "Садовая, 12, кв. 45",
+    "12 Garden Street, apt. 45"
+  ],
+  "v-c4s": [
+    "Блокнот · час назад",
+    "Notepad · an hour ago"
+  ],
+  "d-who": [
+    "Кого вписать",
+    "Who’s flying"
+  ],
+  "d-p1": [
+    "Анна",
+    "Anna"
+  ],
+  "d-p2": [
+    "Павел",
+    "Paul"
+  ],
+  "d-p3": [
+    "Миша",
+    "Misha"
+  ],
+  "d-v1": [
+    "Смирнова|Анна Игоревна|14.03.1990|Загранпаспорт •• 482",
+    "Smith|Anna Grace|03/14/1990|Passport •• 482"
+  ],
+  "d-v2": [
+    "Смирнов|Павел Андреевич|02.11.1987|Загранпаспорт •• 157",
+    "Smith|Paul Andrew|11/02/1987|Passport •• 157"
+  ],
+  "d-v3": [
+    "Смирнов|Михаил Павлович|21.07.2018|Свидетельство •• 930",
+    "Smith|Misha James|07/21/2018|Passport •• 930"
+  ],
+  "d-f1": [
+    "Фамилия",
+    "Last name"
+  ],
+  "d-f2": [
+    "Имя и отчество",
+    "First and middle name"
+  ],
+  "d-f3": [
+    "Дата рождения",
+    "Date of birth"
+  ],
+  "d-f4": [
+    "Документ",
+    "Document"
+  ],
+  "w-text": [
+    "Добрый день! Посмотрели смету, всё устраивает, кроме сроков. Давайте сдвинем монтаж на вторую неделю января, тогда успеем",
+    "Hello! We’ve looked through the estimate and like everything except the dates. Let’s move the installation to the second week of January, so that we have time"
+  ],
+  "w-lost": [
+    "Вкладка закрылась. Набранный текст сохранён",
+    "The tab was closed. Your text is safe"
+  ],
+  "w-back": [
+    "Вернуть текст",
+    "Restore text"
+  ],
+  "w-close": [
+    "Закрыть вкладку",
+    "Close the tab"
+  ],
+  "k-h": [
+    "Рядом с другими <br>браузерами",
+    "Next to other <br>browsers"
+  ],
+  "k-1": [
+    "Что умеет каждый браузер сразу после установки, без расширений.",
+    "What each browser can do right after installation, without extensions."
+  ],
+  "k-what": [
+    "Возможность",
+    "Feature"
+  ],
+  "k-yandex": [
+    "Яндекс",
+    "Yandex"
+  ],
+  "m-y": [
+    "есть",
+    "yes"
+  ],
+  "m-p": [
+    "частично",
+    "partly"
+  ],
+  "m-n": [
+    "нет",
+    "no"
+  ],
+  "k-foot": [
+    "Версии для Windows. Проверено 30 декабря 2026 года по справке самих браузеров. Прочерк значит, что встроенной функции мы не нашли.",
+    "Windows versions. Checked on December 30, 2026 against the browsers’ own help pages. A dash means we found no such built-in feature."
+  ],
+  "k-src": [
+    "Источники",
+    "Sources"
+  ],
+  "k-src-href": [
+    "https://github.com/hezeka/aezer-hub/blob/main/COMPARISON.ru.md",
+    "https://github.com/hezeka/aezer-hub/blob/main/COMPARISON.md"
+  ],
+  "f-issue": [
+    "Сообщить о проблеме",
+    "Report a problem"
+  ],
+  "f-privacy": [
+    "Приватность",
+    "Privacy"
+  ],
+  "f-license": [
+    "Лицензия",
+    "License"
+  ],
+  "f-parts": [
+    "Открытые компоненты",
+    "Open-source parts"
+  ],
+  "nav-profiles": [
+    "Профили",
+    "Profiles"
+  ],
+  "nav-shield": [
+    "Защита",
+    "Protection"
+  ],
+  "nav-vault": [
+    "Пароли",
+    "Passwords"
+  ],
+  "nav-video": [
+    "Видео",
+    "Video"
+  ],
+  "nav-shot": [
+    "Скриншоты",
+    "Screenshots"
+  ],
+  "nav-compare": [
+    "Сравнение",
+    "Compare"
+  ],
+  "cta-soon-note": [
+    "Скоро для Windows 10 и 11. Бесплатно.",
+    "Coming soon to Windows 10 and 11. Free."
+  ],
+  "window": [
+    "Живое окно Aether",
+    "A live Aether window"
+  ],
+  "switch": [
+    "Профиль",
+    "Profile"
+  ],
+  "walls": [
+    "Фон",
+    "Background"
+  ],
+  "live": [
+    "Это окно живое. Понажимайте.",
+    "This window is live. Click around."
+  ],
+  "do-tune": [
+    "Настроить Табло",
+    "Customize the new tab"
+  ],
+  "do-profile": [
+    "Сменить профиль",
+    "Switch profile"
+  ],
+  "do-shield": [
+    "Посмотреть защиту",
+    "Check the shield"
+  ],
+  "do-set": [
+    "Открыть настройки",
+    "Open settings"
+  ],
+  "do-menu": [
+    "Открыть меню",
+    "Open the menu"
+  ],
+  "wall-dunes": [
+    "Дюны",
+    "Dunes"
+  ],
+  "wall-ridges": [
+    "Хребты",
+    "Ridges"
+  ],
+  "wall-lake": [
+    "Озеро",
+    "Lake"
+  ],
+  "p-h": [
+    "У каждого профиля <br>свой интернет",
+    "Every profile gets <br>its own internet"
+  ],
+  "p-1": [
+    "Свои вкладки, входы, расширения и прокси. Прокси включается для одного профиля, остальные его не замечают.",
+    "Its own tabs, sign-ins, extensions and proxy. Turn on a proxy for one profile and the others won’t notice."
+  ],
+  "p-try": [
+    "Выберите, откуда выйти в интернет",
+    "Choose where to go online from"
+  ],
+  "p-me": [
+    "этот профиль",
+    "this profile"
+  ],
+  "p-sites": [
+    "Сайты",
+    "Websites"
+  ],
+  "p-city": [
+    "Сайты видят город",
+    "City sites see"
+  ],
+  "p-time": [
+    "Время",
+    "Time"
+  ],
+  "p-lang": [
+    "Язык",
+    "Language"
+  ],
+  "p-safe": [
+    "Страницы не открываются. Ваш настоящий адрес никто не узнал.",
+    "Pages don’t load. Nobody has learned your real address."
+  ],
+  "pr-h": [
+    "Ссылка сразу <br>в нужный профиль",
+    "Links land in <br>the right profile"
+  ],
+  "pr-1": [
+    "Щёлкните ссылку в сообщении. Призма спросит, где её открыть, и запомнит ответ.",
+    "Click the link in the message. Prism asks where to open it and remembers your answer."
+  ],
+  "pr-m1": [
+    "Правки готовы, посмотри",
+    "The edits are ready, have a look"
+  ],
+  "pr-m2": [
+    "Спасибо, уже открываю",
+    "Thanks, opening it now"
+  ],
+  "pr-who": [
+    "Павел",
+    "Paul"
+  ],
+  "pr-from": [
+    "Мессенджер",
+    "Messenger"
+  ],
+  "pr-other": [
+    "Другой браузер",
+    "Another browser"
+  ],
+  "pr-done": [
+    "Открылось:",
+    "Opened in"
+  ],
+  "pr-remember": [
+    "Запомнить выбор",
+    "Remember my choice"
+  ],
+  "s-h": [
+    "Страницы <br>без лишнего",
+    "Pages without <br>the noise"
+  ],
+  "s-1": [
+    "Реклама, счётчики и окна про cookie исчезают, пока страница загружается. Переключайте уровни и смотрите, что останется.",
+    "Ads, trackers and cookie pop‑ups are removed while the page loads. Switch between levels and see what stays."
+  ],
+  "v-h": [
+    "Пароли остаются <br>у вас",
+    "Passwords that <br>stay with you"
+  ],
+  "v-1": [
+    "Aether Vault хранит пароли и документы зашифрованными на вашем компьютере. Открывается через Windows Hello в любой программе, не только в браузере.",
+    "Aether Vault keeps passwords and documents encrypted on your computer. It opens with Windows Hello in any app, not just the browser."
+  ],
+  "d-h": [
+    "Анкета на рейс за один выбор",
+    "Fill in a flight form in one go"
+  ],
+  "d-1": [
+    "Выберите, кто летит. Имя, дата рождения и паспорт впишутся из хранилища.",
+    "Choose who’s flying. The name, date of birth and passport come from the vault."
+  ],
+  "w-h": [
+    "Письмо переживёт закрытую вкладку",
+    "Your draft survives a closed tab"
+  ],
+  "w-1": [
+    "Напишите что-нибудь и закройте вкладку. Набранное вернётся одной кнопкой.",
+    "Type something and close the tab. One button brings it back."
+  ],
+  "m-h": [
+    "Видео поверх всего",
+    "Video on top of everything"
+  ],
+  "m-1": [
+    "Нажмите «В отдельное окно» и листайте дальше: видео останется с вами. Окно можно двигать, растягивать за угол и открыть во весь экран.",
+    "Press “Pop out” and keep scrolling: the video stays with you. Move the window, resize it by the corner or go full screen."
+  ],
+  "m-title": [
+    "Рассвет в горах",
+    "Dawn in the mountains"
+  ],
+  "m-out": [
+    "В отдельное окно",
+    "Pop out"
+  ],
+  "m-back": [
+    "Вернуть на страницу",
+    "Back to the page"
+  ],
+  "m-away": [
+    "Видео играет в отдельном окне",
+    "The video is playing in its own window"
+  ],
+  "m-keys": [
+    "медленнее и быстрее",
+    "slower and faster"
+  ],
+  "m-key-r": [
+    "обычная",
+    "normal"
+  ],
+  "m-f1": [
+    "Скачать",
+    "Download"
+  ],
+  "m-f1d": [
+    "Ролик со страницы сохраняется одним файлом, с выбором качества.",
+    "A clip from the page is saved as a single file, in the quality you choose."
+  ],
+  "m-f2": [
+    "Записать эфир",
+    "Record a stream"
+  ],
+  "m-f2d": [
+    "Трансляция пишется в фоне и не мешает закрыть вкладку.",
+    "A live stream is recorded in the background, even if you close the tab."
+  ],
+  "m-f3": [
+    "Запомнить скорость",
+    "Remember the speed"
+  ],
+  "m-f3d": [
+    "У каждого сайта своя. Она держится и на следующей серии.",
+    "Each site keeps its own, and it holds for the next episode."
+  ],
+  "h-h": [
+    "Быстрее, чем вы моргнёте",
+    "Faster than you can blink"
+  ],
+  "h-1": [
+    "Aether Shot замораживает экран сразу, как нажали PrtSc. Дальше всё под рукой, и настраивать ничего не нужно.",
+    "Aether Shot freezes the screen the moment you press PrtSc. Everything else is right there, with nothing to set up."
+  ],
+  "h-n1": [
+    "0,05 с",
+    "0.05 s"
+  ],
+  "h-n1d": [
+    "от нажатия до рамки на экране",
+    "from the key press to the frame on screen"
+  ],
+  "h-n2": [
+    "2,4 МБ",
+    "2.4 MB"
+  ],
+  "h-n2d": [
+    "вся программа, одним файлом",
+    "the whole app, in a single file"
+  ],
+  "h-n3": [
+    "0 %",
+    "0%"
+  ],
+  "h-n3d": [
+    "процессора, пока вы её не позвали",
+    "CPU until you call it"
+  ],
+  "h-n4": [
+    "60 к/с",
+    "60 fps"
+  ],
+  "h-n4d": [
+    "запись экрана со звуком и курсором",
+    "screen recording with sound and cursor"
+  ],
+  "h-foot": [
+    "Замерено на двух экранах 2560 × 1440 и видеокарте RTX 4070 Ti SUPER.",
+    "Measured on two 2560 × 1440 screens with an RTX 4070 Ti SUPER."
+  ],
+  "h-start": [
+    "Сделать снимок",
+    "Take a screenshot"
+  ],
+  "h-or": [
+    "Это рабочий стол. Снимок настоящий: его можно вставить в чат.",
+    "This is a desktop. The screenshot is real: paste it into a chat."
+  ],
+  "h-f1": [
+    "Видит окна и кнопки",
+    "Sees windows and buttons"
+  ],
+  "h-f1d": [
+    "Один щелчок, и рамка встаёт ровно по краю.",
+    "One click, and the frame snaps to the edge."
+  ],
+  "h-f2": [
+    "Читает текст",
+    "Reads text"
+  ],
+  "h-f2d": [
+    "Слова копируются прямо с картинки, без интернета.",
+    "Copies words straight from the picture, offline."
+  ],
+  "h-f3": [
+    "Склеивает длинное",
+    "Stitches long pages"
+  ],
+  "h-f3d": [
+    "Прокрутите переписку, и она станет одним снимком.",
+    "Scroll through a chat and get it as one picture."
+  ],
+  "h-f4": [
+    "Закрепляет сверху",
+    "Pins on top"
+  ],
+  "h-f4d": [
+    "Снимок висит над окнами, пока он нужен.",
+    "The shot stays above your windows while you need it."
+  ],
+  "x-pen": [
+    "Кисть",
+    "Brush"
+  ],
+  "x-rect": [
+    "Прямоугольник",
+    "Rectangle"
+  ],
+  "x-arrow": [
+    "Стрелка",
+    "Arrow"
+  ],
+  "x-line": [
+    "Линия",
+    "Line"
+  ],
+  "x-marker": [
+    "Маркер",
+    "Marker"
+  ],
+  "x-text": [
+    "Текст",
+    "Text"
+  ],
+  "x-step": [
+    "Номер шага",
+    "Step number"
+  ],
+  "x-blur": [
+    "Размытие",
+    "Blur"
+  ],
+  "x-undo": [
+    "Отменить",
+    "Undo"
+  ],
+  "x-redo": [
+    "Повторить",
+    "Redo"
+  ],
+  "x-close": [
+    "Закрыть",
+    "Close"
+  ],
+  "x-words": [
+    "Скопировать текст",
+    "Copy text"
+  ],
+  "x-pin": [
+    "Закрепить поверх окон",
+    "Pin on top"
+  ],
+  "x-rec": [
+    "Записать видео",
+    "Record video"
+  ],
+  "x-save": [
+    "Сохранить",
+    "Save"
+  ],
+  "x-copy": [
+    "Скопировать",
+    "Copy"
+  ],
+  "x-stop": [
+    "Стоп",
+    "Stop"
+  ],
+  "x-unpin": [
+    "Убрать",
+    "Remove"
+  ],
+  "x-size": [
+    "Толщина",
+    "Thickness"
+  ],
+  "x-color": [
+    "Цвет",
+    "Color"
+  ],
+  "x-paste": [
+    "Скопировано. Вставьте куда угодно",
+    "Copied. Paste it anywhere"
+  ],
+  "x-ready": [
+    "Снимок готов",
+    "Your screenshot is ready"
+  ],
+  "x-saved": [
+    "Снимок сохранён",
+    "Screenshot saved"
+  ],
+  "x-wordsdone": [
+    "Текст скопирован",
+    "Text copied"
+  ],
+  "x-nowords": [
+    "Здесь нет текста",
+    "No text here"
+  ],
+  "x-video": [
+    "Видео готово",
+    "Your video is ready"
+  ],
+  "x-hello": [
+    "встретишь?",
+    "meet me?"
+  ],
+  "a-h": [
+    "И ещё три программы",
+    "And three more apps"
+  ],
+  "calc": [
+    "Калькулятор",
+    "Calculator"
+  ],
+  "c-1": [
+    "Пишите как думаете: проценты, меры, даты.",
+    "Type the way you think: percentages, units, dates."
+  ],
+  "c-field": [
+    "Пример",
+    "Expression"
+  ],
+  "c-e1": [
+    "180 см в футах",
+    "180 cm in feet"
+  ],
+  "c-e2": [
+    "1500 − 15%",
+    "1500 − 15%"
+  ],
+  "c-e3": [
+    "сегодня + 45 дней",
+    "today + 45 days"
+  ],
+  "c-try": [
+    "Примеры",
+    "Examples"
+  ],
+  "duet-1": [
+    "Переводит переписку целиком и помнит, о чём речь. Работает с вашим ключом нейросети.",
+    "Translates whole conversations and remembers what they are about. Works with your own AI provider key."
+  ],
+  "hub-1": [
+    "Ставит и обновляет программы и сам браузер. Не понравилась новая версия программы — вернёт прежнюю.",
+    "Installs and updates the apps and the browser itself. Don’t like an app’s new version? It brings the old one back."
+  ],
+  "e-h": [
+    "Один Aether вместо <br>трёх браузеров",
+    "One Aether instead of <br>three browsers"
+  ],
+  "font": [
+    "cyrillic",
+    "latin"
+  ],
+  "s-hard": [
+    "Строгая",
+    "Strict"
+  ],
+  "s-hard-d": [
+    "Ещё отключает чужие cookie, кое-где придётся войти заново",
+    "Also blocks third-party cookies, so some sites may ask you to sign in again"
+  ],
+  "y-speed": [
+    "Скорость",
+    "Speed"
+  ],
+  "y-slower": [
+    "Медленнее",
+    "Slower"
+  ],
+  "y-faster": [
+    "Быстрее",
+    "Faster"
+  ],
+  "y-often": [
+    "Вы часто её выбираете",
+    "You often pick this one"
+  ],
+  "y-pause": [
+    "Пауза и пуск",
+    "Pause and play"
+  ],
+  "y-wheel": [
+    "Скорость, колесо мыши меняет",
+    "Speed, use the mouse wheel"
+  ],
+  "y-more": [
+    "Ещё",
+    "More"
+  ],
+  "y-dl": [
+    "Скачать это видео",
+    "Download this video"
+  ],
+  "y-dl-s": [
+    "Со звуком, одним файлом",
+    "With sound, as a single file"
+  ],
+  "y-s1": [
+    "184 МБ",
+    "184 MB"
+  ],
+  "y-s2": [
+    "61 МБ",
+    "61 MB"
+  ],
+  "y-s3": [
+    "3 МБ",
+    "3 MB"
+  ],
+  "y-sound": [
+    "Только звук",
+    "Sound only"
+  ],
+  "y-rec": [
+    "Записать это видео",
+    "Record this video"
+  ],
+  "y-rec-s": [
+    "Подходит и для прямого эфира",
+    "Works for live streams too"
+  ],
+  "y-rec-go": [
+    "С этого места",
+    "From here"
+  ],
+  "y-stop": [
+    "Остановить",
+    "Stop"
+  ],
+  "y-fav": [
+    "любимая",
+    "favorite"
+  ],
+  "y-back": [
+    "Вернуть во вкладку",
+    "Back to tab"
+  ],
+  "y-close": [
+    "Закрыть",
+    "Close"
+  ],
+  "y-time": [
+    "Время",
+    "Time"
+  ],
+  "y-b10": [
+    "Назад на 10 секунд",
+    "Back 10 seconds"
+  ],
+  "y-f10": [
+    "Вперёд на 10 секунд",
+    "Forward 10 seconds"
+  ],
+  "y-sound-on": [
+    "Звук",
+    "Sound"
+  ],
+  "y-volume": [
+    "Громкость",
+    "Volume"
+  ],
+  "y-cc": [
+    "Субтитры",
+    "Captions"
+  ],
+  "y-vot": [
+    "Перевести видео",
+    "Translate video"
+  ],
+  "y-get": [
+    "Скачать",
+    "Download"
+  ],
+  "y-full": [
+    "Во весь экран",
+    "Full screen"
+  ],
+  "pr-ghost": [
+    "Инкогнито",
+    "Incognito"
+  ],
+  "pr-copy": [
+    "Скопировать ссылку",
+    "Copy link"
+  ],
+  "pr-copied": [
+    "Ссылка скопирована",
+    "Link copied"
+  ],
+  "v-ph1": [
+    "Найти пароль",
+    "Find a password"
+  ],
+  "v-ph2": [
+    "Найти документ",
+    "Find a document"
+  ],
+  "v-ph3": [
+    "Найти",
+    "Search"
+  ],
+  "v-docs": [
+    "Документы",
+    "Documents"
+  ],
+  "v-lock": [
+    "Запереть",
+    "Lock"
+  ],
+  "v-none": [
+    "Ничего не нашлось",
+    "Nothing found"
+  ],
+  "v-login": [
+    "Скопировать логин",
+    "Copy login"
+  ],
+  "v-secret": [
+    "Скопировать пароль",
+    "Copy password"
+  ],
+  "v-s1": [
+    "Логин скопирован",
+    "Login copied"
+  ],
+  "v-s2": [
+    "Пароль скопирован",
+    "Password copied"
+  ],
+  "v-hold": [
+    "Закрепить",
+    "Pin"
+  ],
+  "v-drop": [
+    "Убрать",
+    "Remove"
+  ],
+  "v-h1": [
+    "пароль",
+    "password"
+  ],
+  "v-h2": [
+    "логин",
+    "login"
+  ],
+  "v-h3": [
+    "код",
+    "code"
+  ],
+  "v-h4": [
+    "открыть",
+    "open"
+  ],
+  "v-h5": [
+    "вставить",
+    "paste"
+  ],
+  "v-h6": [
+    "скопировать",
+    "copy"
+  ],
+  "v-h7": [
+    "убрать",
+    "remove"
+  ],
+  "v-people": [
+    "Люди",
+    "People"
+  ],
+  "v-cards": [
+    "Карты",
+    "Cards"
+  ],
+  "v-d1i": [
+    "АС",
+    "AS"
+  ],
+  "v-d1": [
+    "Анна Смирнова",
+    "Anna Smith"
+  ],
+  "v-d1s": [
+    "Вы · паспорт, загран, СНИЛС, ИНН",
+    "You · ID card, passport, driving license"
+  ],
+  "v-d2i": [
+    "ДС",
+    "DS"
+  ],
+  "v-d2": [
+    "Дмитрий Смирнов",
+    "Daniel Smith"
+  ],
+  "v-d2s": [
+    "Загранпаспорт истекает через 4 месяца",
+    "Passport expires in 4 months"
+  ],
+  "v-d3i": [
+    "ВК",
+    "VC"
+  ],
+  "v-d3": [
+    "Вера Кузнецова",
+    "Vera Cooper"
+  ],
+  "v-d3s": [
+    "Мама · паспорт, СНИЛС",
+    "Mom · ID card, health insurance"
+  ],
+  "v-d4": [
+    "Зарплатная •• 4821",
+    "Salary •• 4821"
+  ],
+  "v-d4s": [
+    "ANNA SMIRNOVA · до 08/29",
+    "ANNA SMITH · until 08/29"
+  ],
+  "v-d5": [
+    "Для поездок •• 1111",
+    "Travel •• 1111"
+  ],
+  "v-d5s": [
+    "ANNA SMIRNOVA · до 11/27",
+    "ANNA SMITH · until 11/27"
+  ],
+  "v-c0s": [
+    "Aether · 2 минуты назад",
+    "Aether · 2 minutes ago"
+  ],
+  "v-c5": [
+    "Анна, спасибо! Жду в субботу",
+    "Thanks, Anna! See you on Saturday"
+  ],
+  "v-c5s": [
+    "Почта · вчера",
+    "Mail · yesterday"
+  ],
+  "c-clear": [
+    "Очистить",
+    "Clear"
+  ],
+  "c-erase": [
+    "Стереть",
+    "Delete"
+  ],
+  "c-pad": [
+    "Кнопки",
+    "Keypad"
+  ],
+  "c-point": [
+    ",",
+    "."
+  ],
+  "c-t1": [
+    "1275",
+    "1,275"
+  ],
+  "c-t2": [
+    "5 миль в км",
+    "5 miles in km"
+  ],
+  "c-t2r": [
+    "8,05 км",
+    "8.05 km"
+  ],
+  "x-select": [
+    "Рамка и объекты",
+    "Frame and objects"
+  ],
+  "x-eraser": [
+    "Ластик для кисти",
+    "Brush eraser"
+  ],
+  "x-ellipse": [
+    "Овал",
+    "Oval"
+  ],
+  "x-long": [
+    "Длинный снимок с прокруткой",
+    "Scrolling screenshot"
+  ],
+  "x-longtip": [
+    "В программе: прокрутите окно, и оно станет одним снимком",
+    "In the app, scroll a window to get it as one picture"
+  ],
+  "x-any": [
+    "Свой цвет",
+    "Custom color"
+  ],
+  "x-drop": [
+    "Пипетка",
+    "Eyedropper"
+  ],
+  "x-smooth": [
+    "Сглаживание дрожания",
+    "Smooth out jitter"
+  ],
+  "x-way0": [
+    "Обычный вид",
+    "Regular style"
+  ],
+  "x-way1": [
+    "Другой вид",
+    "Alternative style"
+  ],
+  "x-area": [
+    "Выбрать другое место",
+    "Pick another area"
+  ],
+  "x-start": [
+    "Записать",
+    "Record"
+  ],
+  "x-pause": [
+    "Пауза",
+    "Pause"
+  ],
+  "x-sound": [
+    "Звук компьютера",
+    "Computer sound"
+  ],
+  "x-mic": [
+    "Микрофон",
+    "Microphone"
+  ],
+  "x-cursor": [
+    "Курсор в видео",
+    "Cursor in the video"
+  ],
+  "x-fix": [
+    "Править",
+    "Edit"
+  ],
+  "x-watch": [
+    "Смотреть",
+    "Watch"
+  ],
+  "win-duet": [
+    "Окно Aether Duet: переписка с переводом",
+    "Aether Duet window: a translated chat"
+  ],
+  "win-hub": [
+    "Окно Aether Hub: свои программы и браузер",
+    "Aether Hub window: your apps and the browser"
+  ]
 }

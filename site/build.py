@@ -8,9 +8,12 @@ page.html + texts.json + icons.json + compare.json -> docs/index.html (English),
 Стили и сценарий правятся сразу в docs/site.css и docs/site.js. docs/catalog.json сайт только читает:
 пока его нет, кнопка ведёт на GitHub, появился — на установщик.
 """
+import hashlib
 import json
 import re
 from pathlib import Path
+
+from PIL import Image
 
 HERE = Path(__file__).parent
 ROOT = HERE.parent
@@ -24,10 +27,14 @@ def load(name):
 
 page = (HERE / 'page.html').read_text('utf-8')
 texts, icons, compare = load('texts.json'), load('icons.json'), load('compare.json')
-used = {'m-y', 'm-p', 'm-n', 'k-what', 'k-foot', 'k-yandex', 'wall-dunes', 'wall-ridges', 'wall-lake'}
+used = {'m-y', 'm-p', 'm-n', 'k-what', 'k-foot', 'k-yandex', 'win-duet', 'win-hub', 'wall-dunes', 'wall-ridges', 'wall-lake'}
 
 
 def icon(name):
+    # Значки Aether Shot нарисованы на сетке 20 × 20, как в самой программе; после @ — инструмент, к которому значок относится
+    if name.startswith('g-'):
+        name, _, tool = name.partition('@')
+        return f'<svg class="g"{f' data-for="{tool}"' if tool else ''} viewBox="0 0 20 20" aria-hidden="true">{icons[name]}</svg>'
     return f'<svg class="i" viewBox="0 0 24 24" aria-hidden="true">{icons[name]}</svg>'
 
 
@@ -44,6 +51,16 @@ def rows(lang):
     return '\n'.join(out)
 
 
+def window(name, lang, root):
+    # Окно программы снято в двух темах и двух размерах: win-<имя>-<язык>-<тема>[-m].webp
+    out = ''
+    for theme in ('light', 'dark'):
+        f = f'{root}img/win-{name}-{("ru", "en")[lang]}-{theme}'
+        (w, h), (mw, mh) = (Image.open(DOCS / 'img' / f'win-{name}-ru-light{m}.webp').size for m in ('', '-m'))
+        out += f'<picture class="when-{theme}"><source media="(max-width: 720px)" srcset="{f}-m.webp" width="{mw}" height="{mh}"><img src="{f}.webp" width="{w}" height="{h}" alt="{texts["win-" + name][lang]}" loading="lazy"></picture>'
+    return out
+
+
 def fill(lang, root):
     def one(match):
         kind, name = match[1], match[2]
@@ -54,8 +71,10 @@ def fill(lang, root):
         used.add(name)
         return texts[name][lang]
     walls = ''.join(f'<button type="button" data-wall="{w}" aria-label="{texts["wall-" + w][lang]}" title="{texts["wall-" + w][lang]}"></button>' for w in WALLS)
-    html = page.replace('{{walls}}', walls).replace('{{rows}}', rows(lang))
-    return re.sub(r'\{\{(i|t):([\w-]+)\}\}', one, html)
+    html = page.replace('{{walls}}', walls).replace('{{win-duet}}', window('duet', lang, root)).replace('{{win-hub}}', window('hub', lang, root)).replace('{{rows}}', rows(lang))
+    html = re.sub(r'\{\{(i|t):([\w@-]+)\}\}', one, html)
+    # Версия в адресе: после обновления сайта старые стили из памяти браузера не подойдут к новой странице
+    return re.sub(r'((?:href|src)="(?:\.\./)?)([\w-]+\.(?:css|js))"', lambda m: f'{m[1]}{m[2]}?v={hashlib.sha256((DOCS / m[2]).read_bytes()).hexdigest()[:8]}"', html)
 
 
 def table(lang):

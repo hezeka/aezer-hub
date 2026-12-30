@@ -77,21 +77,40 @@
   one('#lands').append(...lands); press(lands, lands[0]); go(land);
 
   // ---------- Призма у ссылки ----------
-  const chat = one('#chat'), prism = one('#prism'), opened = one('#opened'), link = one('#link');
+  const chat = one('#chat'), prism = one('#prism'), opened = one('#opened'), link = one('#link'), picks = all('[data-open]', prism);
   const shut = back => { if (prism.hidden) return; prism.hidden = true; if (back) link.focus({ preventScroll: true }); };
+  const light = b => all('.pr-row', prism).forEach(r => r.classList.toggle('on', r === b.closest('.pr-row')));
   link.onclick = e => {
     e.preventDefault(); const c = chat.getBoundingClientRect(), l = link.getBoundingClientRect(), x = e.clientX || l.left + 40, y = e.clientY || l.bottom;
-    opened.hidden = true; prism.hidden = false; prism.style.left = Math.max(-10, Math.min(c.width - prism.offsetWidth + 20, x - c.left - 30)) + 'px'; prism.style.top = y - c.top + 14 + 'px'; one('button', prism).focus({ preventScroll: true });
+    opened.hidden = true; prism.hidden = false; const w = prism.offsetWidth; prism.style.left = Math.max(-c.left + 10, Math.min(innerWidth - c.left - w - 10, x - c.left - 30)) + 'px'; prism.style.top = y - c.top + 14 + 'px'; light(picks[0]); picks[0].focus({ preventScroll: true });
+    // Окно целиком на экране: у края телефона страница подъедет сама
+    const low = prism.getBoundingClientRect().bottom + 16 - innerHeight; if (low > 0) scrollBy({ top: low, behavior: still.matches ? 'auto' : 'smooth' });
   };
   const choose = b => { one('b', opened).textContent = b.dataset.open; shut(true); opened.hidden = false; };
-  all('[data-open]').forEach(b => b.onclick = () => choose(b));
-  prism.onkeydown = e => { const list = all('[data-open]'), n = list.indexOf(document.activeElement); if (/^[1-4]$/.test(e.key)) choose(list[e.key - 1]); else if (e.key === 'Escape') shut(true); else if (/Arrow(Up|Down)/.test(e.key)) { e.preventDefault(); list[(n + (e.key === 'ArrowDown' ? 1 : 3)) % 4].focus(); } };
+  picks.forEach(b => { b.onclick = () => choose(b); b.onfocus = b.onpointerenter = () => light(b); });
+  one('[data-shut]', prism).onclick = () => shut(true);
+  one('[data-link]', prism).onclick = async e => { const t = one('span', e.currentTarget), was = t.textContent; try { await navigator.clipboard.writeText(e.currentTarget.dataset.link); t.textContent = prism.dataset.copied; setTimeout(() => { t.textContent = was; }, 1600); } catch { /* браузер не дал буфер */ } };
+  prism.onkeydown = e => { const n = picks.indexOf(document.activeElement), k = picks.length; if (e.key === 'Escape') shut(true); else if (/Arrow(Up|Down)/.test(e.key)) { e.preventDefault(); picks[(n + (e.key === 'ArrowDown' ? 1 : k - 1)) % k].focus(); } };
   document.addEventListener('pointerdown', e => { if (!prism.contains(e.target) && e.target !== link) shut(); });
 
   // ---------- Щит, хранилище, анкета, письмо ----------
   const level = () => { root.dataset.shield = one('[name=level]:checked').value; };
   all('[name=level]').forEach(r => r.onchange = level);
-  all('[data-vault]').forEach(b => b.onclick = () => { one('.vault').dataset.tab = b.dataset.vault; all('[data-vault]').forEach(x => x.setAttribute('aria-pressed', x.dataset.vault === b.dataset.vault)); });
+  // Vault: разделы, поиск, выбранная строка, закрепить и убрать
+  const safe = one('#safe'), find = one('#find'), lists = Object.fromEntries(['pass', 'docs', 'clip'].map(k => [k, one(`ul.va-${k}`, safe)]));
+  const seek = () => {
+    const q = find.value.trim().toLowerCase(), rows = all('li:not(.va-cap)', lists[safe.dataset.tab]); rows.forEach(r => { r.hidden = !r.textContent.toLowerCase().includes(q); }); all('.va-cap', lists[safe.dataset.tab]).forEach(r => { r.hidden = !!q; });
+    const left = rows.filter(r => !r.hidden); one('.va-none', safe).hidden = !!left.length; if (left.length && !left.some(r => r.classList.contains('on'))) choice(left[0]);
+  };
+  const choice = r => all('.on', r.parentElement).concat(r).forEach(x => x.classList.toggle('on', x === r));
+  all('[data-vault]').forEach(b => b.onclick = () => { safe.dataset.tab = b.dataset.vault; find.value = ''; find.placeholder = find.dataset[b.dataset.vault]; all('[data-vault]').forEach(x => x.setAttribute('aria-pressed', x.dataset.vault === b.dataset.vault)); seek(); });
+  find.oninput = seek; let hush = 0;
+  find.onkeydown = e => { if (!/Arrow(Up|Down)/.test(e.key)) return; e.preventDefault(); const rows = all('li:not(.va-cap):not([hidden])', lists[safe.dataset.tab]), n = rows.findIndex(r => r.classList.contains('on')); if (rows.length) choice(rows[(n + (e.key === 'ArrowDown' ? 1 : rows.length - 1)) % rows.length]); };
+  Object.values(lists).forEach(l => { l.onclick = e => {
+    const r = e.target.closest('li:not(.va-cap)'), b = e.target.closest('button'); if (!r) return; choice(r); if (!b) return; const d = b.dataset;
+    if ('say' in d) { navigator.clipboard?.writeText(b.previousElementSibling ? 'aether-demo-password' : one('small', r).textContent).then(() => { const s = one('.va-said', safe); s.textContent = d.say; safe.classList.add('said'); clearTimeout(hush); hush = setTimeout(() => safe.classList.remove('said'), 1800); }).catch(() => {}); }
+    if ('hold' in d) { r.classList.toggle('held'); if (r.classList.contains('held')) l.prepend(r); } if ('drop' in d) { const next = r.nextElementSibling || r.previousElementSibling; r.remove(); if (next) choice(next); one('.va-none', safe).hidden = !!l.children.length; }
+  }; });
   const people = all('[data-who]'), fields = all('#who dd');
   const fill = b => { b.dataset.who.split('|').forEach((v, k) => { const f = fields[k]; f.textContent = v; f.classList.remove('in'); void f.offsetWidth; f.style.animationDelay = k * 70 + 'ms'; f.classList.add('in'); }); press(people, b); };
   people.forEach(b => b.onclick = () => fill(b));
@@ -116,8 +135,24 @@
     for (const [re, k, unit] of UNITS) { const m = s.match(re), v = m && math(m[1]); if (m && Number.isFinite(v)) { const r = Math.round(v * k * 100) / 100; return `${out(r)} ${unit(r)}`; } }
     return out(math(s));
   }
-  const expr = one('#expr'), sum = () => { one('#sum').textContent = count(expr.value) || '…'; }; expr.oninput = sum;
-  all('[data-sum]').forEach(b => b.onclick = () => { expr.value = b.textContent; sum(); });
+  // Калькулятор: ответ крупно и тонко, единица мельче; «=» кладёт пример в ленту
+  const ca = one('#ca'), expr = one('#expr'), answer = one('#sum'), tape = one('#tape'); let fresh = true;
+  const sum = () => { const r = count(expr.value), m = r.match(/^([\d\s.,\u00a0\u202f−-]*\d)\s?([^\d\s.,]\D*)?$/), num = document.createElement('span'); num.textContent = m ? m[1] : r || '…'; answer.replaceChildren(num); if (m?.[2]) answer.append(' ', Object.assign(document.createElement('small'), { textContent: m[2] })); answer.classList.toggle('date', !m && !!r); answer.classList.toggle('long', (m ? m[1] : '').length > 11); expr.scrollLeft = expr.scrollWidth; return r; };
+  const enter = () => { const r = sum(); if (!r) return; const p = document.createElement('p'), a = document.createElement('span'), b = document.createElement('b'); a.textContent = expr.value; b.textContent = '= ' + r; p.append(a, b); tape.append(p); while (tape.children.length > 3) tape.firstChild.remove(); fresh = true; };
+  const hit = k => {
+    if (k === '=') return enter(); let v = expr.value; const op = /^[%÷×−+]$/.test(k);
+    if (k === 'C') v = ''; else if (k === '<') v = v.slice(0, -1);
+    else if (k === '()') { const open = (v.match(/\(/g) || []).length > (v.match(/\)/g) || []).length && /[\d)%]$/.test(v); v = (fresh ? '' : v) + (open ? ')' : '('); }
+    else if (fresh) { const n = (count(v).match(/^[\d\s.,\u00a0\u202f−-]*\d$/) || [''])[0].replace(/[\s\u00a0\u202f]/g, ''); v = op ? (en ? n.replace(/,/g, '') : n) + k : k; }
+    else if (op && /[÷×−+]$/.test(v) && k !== '%') v = v.slice(0, -1) + k; else v += k;
+    fresh = false; expr.value = v; sum();
+  };
+  all('[data-key]', ca).forEach(b => { b.onpointerdown = e => { if (e.pointerType !== 'mouse') e.preventDefault(); }; b.onclick = () => hit(b.dataset.key); });
+  expr.oninput = () => { fresh = false; sum(); }; expr.onkeydown = e => { if (e.key === 'Enter') { e.preventDefault(); enter(); } else if (e.key === 'Escape') { expr.value = ''; sum(); } };
+  all('[data-sum]').forEach(b => b.onclick = () => { expr.value = b.textContent; fresh = true; sum(); });
+  one('#pad').onclick = e => { const on = ca.classList.toggle('short'); e.currentTarget.setAttribute('aria-pressed', !on); };
+  // Отсвет «=» на кнопках рядом с ней, как в самой программе
+  const shine = () => { const eq = one('.eq', ca).getBoundingClientRect(), z = eq.width / 74; all('[data-key]:not(.eq)', ca).forEach(k => { const r = k.getBoundingClientRect(), dx = eq.left - r.left, dy = eq.top - r.top, m = Math.max(Math.abs(dx), Math.abs(dy)) || 1; for (const [n, v] of [['ki', (Math.max(0, 1 - Math.hypot(dx, dy) / 190 / z) ** 1.6).toFixed(3)], ['ka', (Math.atan2(-dx, dy) * 180 / Math.PI).toFixed(1) + 'deg'], ['kx', 50 + 50 * dx / m + '%'], ['ky', 50 + 50 * dy / m + '%']]) k.style.setProperty('--' + n, v); }); }; shine();
 
   // ---------- Часы, движение, выпуск ----------
   const clock = () => {

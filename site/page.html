@@ -32,7 +32,7 @@
 <body>
 <a class="leap" href="#main">{{t:skip}}</a>
 
-<header class="bar">
+<header class="topbar">
   <a class="brand" href="#top"><img src="{{t:root}}img/logo-s.webp" width="28" height="26" alt="">Aether</a>
   <nav aria-label="{{t:nav}}">
     <a href="#profiles">{{t:nav-profiles}}</a><a href="#shield">{{t:nav-shield}}</a><a href="#vault">{{t:nav-vault}}</a><a href="#video">{{t:nav-video}}</a><a href="#shot">{{t:nav-shot}}</a><a href="#compare">{{t:nav-compare}}</a>
@@ -98,7 +98,7 @@
   </div>
 </section>
 <div class="try">
-  <p>{{t:live}}</p>
+  <p class="mouse">{{t:live}}</p>
   <div class="chips">
     <button type="button" data-try="tune">{{i:tune}}{{t:do-tune}}</button><button type="button" data-try="profile">{{i:people}}{{t:do-profile}}</button><button type="button" data-try="shield">{{i:shield}}{{t:do-shield}}</button><button type="button" data-try="menu">{{i:menu}}{{t:do-menu}}</button><button type="button" data-try="set">{{i:gear}}{{t:do-set}}</button>
   </div>
@@ -123,13 +123,17 @@
   <div class="chat" id="chat">
     <p class="in"><b>{{t:pr-who}}</b>{{t:pr-m1}}<br><a href="#links" id="link">code.example/notes/42</a></p>
     <p class="out">{{t:pr-m2}}</p>
-    <div class="menu" id="prism" hidden>
-      <p class="from"><b>code.example</b>{{t:pr-from}}</p>
-      <button type="button" data-open="{{t:personal}}"><img src="{{t:root}}img/logo-s.webp" alt="">{{t:personal}}<kbd>1</kbd></button>
-      <button type="button" data-open="{{t:work}}"><span class="face work">{{i:case}}</span>{{t:work}}<kbd>2</kbd></button>
-      <button type="button" data-open="{{t:test}}"><span class="face test">{{i:flask}}</span>{{t:test}}<kbd>3</kbd></button>
-      <button type="button" data-open="{{t:pr-other}}"><span class="face none">{{i:globe}}</span>{{t:pr-other}}<kbd>4</kbd></button>
-      <label class="tick"><input type="checkbox" checked>{{t:pr-remember}}</label>
+    <div class="over" id="prism" data-copied="{{t:pr-copied}}" hidden>
+      <div class="app pr">
+        <header><span><b>code.example{{i:down}}</b><small>{{i:chat}}{{t:pr-from}}</small></span><i aria-hidden="true">{{i:gear}}</i><button type="button" data-shut aria-label="{{t:x-close}}">{{i:x}}</button></header>
+        <div class="pr-row on"><button type="button" data-open="Aether"><img src="{{t:root}}img/logo-s.webp" alt="">Aether</button><button type="button" class="side-pick" data-open="{{t:pr-ghost}}">{{i:incognito}}{{t:pr-ghost}}</button></div>
+        <div class="pr-row own"><button type="button" data-open="{{t:personal}}"><img src="{{t:root}}img/logo-s.webp" alt="">{{t:personal}}</button></div>
+        <div class="pr-row own"><button type="button" data-open="{{t:work}}"><i style="--t:#e0703c">{{i:case}}</i>{{t:work}}</button></div>
+        <div class="pr-row own"><button type="button" data-open="{{t:test}}"><i style="--t:#0f9d8a">{{i:flask}}</i>{{t:test}}</button></div>
+        <hr>
+        <div class="pr-row"><button type="button" data-open="{{t:pr-other}}"><span class="pr-globe">{{i:globe}}</span>{{t:pr-other}}</button></div>
+        <footer><label><input type="checkbox">{{t:pr-remember}}</label><button type="button" data-link="https://code.example/notes/42">{{i:copy}}<span>{{t:pr-copy}}</span></button></footer>
+      </div>
     </div>
     <p class="done" id="opened" role="status" hidden>{{i:check}}<span>{{t:pr-done}} <b></b></span></p>
   </div>
@@ -171,22 +175,13 @@
       <button type="button" data-vault="clip" aria-pressed="false"><span><kbd>Win</kbd><kbd>V</kbd></span>{{t:v-k2}}</button>
     </div>
   </div>
-    <div class="glass vault" data-tab="pass">
-      <header>{{i:search}}<span class="find">{{t:v-find}}</span><div class="seg"><button type="button" data-vault="pass" aria-pressed="true">{{t:v-pass}}</button><button type="button" data-vault="clip" aria-pressed="false">{{t:v-clip}}</button></div></header>
-      <ul class="list pass">
-        <li><b class="ico" style="--c:#1a8f76">G</b><span>garden.example<small>anna@example.com</small></span></li>
-        <li class="on"><b class="ico" style="--c:#4c6bff">C</b><span>code.example<small>anna-dev</small></span><span class="otp"><em>324 550</em><i></i></span>{{i:user}}{{i:key}}</li>
-        <li><b class="ico" style="--c:#c8488f">D</b><span>design.example<small>anna@studio.example</small></span></li>
-        <li><b class="ico" style="--c:#7a55d8">F</b><span>films.example<small>anna@example.com</small></span></li>
-        <li><b class="ico" style="--c:#c4522f">M</b><span>mail.example<small>anna@studio.example</small></span></li>
-      </ul>
-      <ul class="list clip">
-        <li class="on"><b class="ico flat">{{i:link}}</b><span>https://code.example/notes/42<small>Aether · 14:30</small></span>{{i:copy}}</li>
-        <li><b class="ico flat">{{i:text}}</b><span>{{t:v-c1}}<small>{{t:v-c1s}}</small></span></li>
-        <li><b class="ico flat">{{i:key}}</b><span>••••••••••<small>{{t:v-c2s}}</small></span></li>
-        <li><b class="ico" style="--c:#4f6bff"></b><span>#4F6BFF<small>{{t:v-c3s}}</small></span></li>
-        <li><b class="ico flat">{{i:text}}</b><span>{{t:v-c4}}<small>{{t:v-c4s}}</small></span></li>
-      </ul>
+    <div class="app va" data-tab="pass" id="safe">
+      <header>{{i:search}}<input type="text" id="find" aria-label="{{t:v-find}}" data-pass="{{t:v-ph1}}" data-docs="{{t:v-ph2}}" data-clip="{{t:v-ph3}}" placeholder="{{t:v-ph1}}" spellcheck="false" autocomplete="off"><div class="va-seg"><button type="button" data-vault="pass" aria-pressed="true">{{t:v-pass}}</button><button type="button" data-vault="docs" aria-pressed="false">{{t:v-docs}}</button><button type="button" data-vault="clip" aria-pressed="false">{{t:v-clip}}</button></div><i class="va-gear" aria-hidden="true">{{i:gear}}</i></header>
+      <ul class="va-pass"><li><i class="va-tile" style="--t:#12a594">A</i><span><b>articles.example</b><small>anna_s</small></span><span class="va-acts"><button type="button" data-say="{{t:v-s1}}" aria-label="{{t:v-login}}" title="{{t:v-login}}">{{i:user}}</button><button type="button" data-say="{{t:v-s2}}" aria-label="{{t:v-secret}}" title="{{t:v-secret}}">{{i:round}}</button></span></li><li class=on><i class="va-tile" style="--t:#4f6bff">C</i><span><b>code.example</b><small>anna-dev</small></span><span class="va-code">324 550</span><span class="va-acts"><button type="button" data-say="{{t:v-s1}}" aria-label="{{t:v-login}}" title="{{t:v-login}}">{{i:user}}</button><button type="button" data-say="{{t:v-s2}}" aria-label="{{t:v-secret}}" title="{{t:v-secret}}">{{i:round}}</button></span></li><li><i class="va-tile" style="--t:#d6409f">C</i><span><b>codebase.example</b><small>anna-dev</small></span><span class="va-acts"><button type="button" data-say="{{t:v-s1}}" aria-label="{{t:v-login}}" title="{{t:v-login}}">{{i:user}}</button><button type="button" data-say="{{t:v-s2}}" aria-label="{{t:v-secret}}" title="{{t:v-secret}}">{{i:round}}</button></span></li><li><i class="va-tile" style="--t:#e5484d">D</i><span><b>design.example</b><small>anna@studio.example</small></span><span class="va-acts"><button type="button" data-say="{{t:v-s1}}" aria-label="{{t:v-login}}" title="{{t:v-login}}">{{i:user}}</button><button type="button" data-say="{{t:v-s2}}" aria-label="{{t:v-secret}}" title="{{t:v-secret}}">{{i:round}}</button></span></li><li><i class="va-tile" style="--t:#6e56cf">F</i><span><b>films.example</b><small>anna.s@post.example</small></span><span class="va-acts"><button type="button" data-say="{{t:v-s1}}" aria-label="{{t:v-login}}" title="{{t:v-login}}">{{i:user}}</button><button type="button" data-say="{{t:v-s2}}" aria-label="{{t:v-secret}}" title="{{t:v-secret}}">{{i:round}}</button></span></li><li><i class="va-tile" style="--t:#8e4ec6">M</i><span><b>mail.example</b><small>anna.smirnova@mail.example</small></span><span class="va-acts"><button type="button" data-say="{{t:v-s1}}" aria-label="{{t:v-login}}" title="{{t:v-login}}">{{i:user}}</button><button type="button" data-say="{{t:v-s2}}" aria-label="{{t:v-secret}}" title="{{t:v-secret}}">{{i:round}}</button></span></li></ul>
+      <ul class="va-docs"><li class="va-cap">{{t:v-people}}</li><li class=on><i class="va-tile face-tile" style="--t:#4f6bff">{{t:v-d1i}}</i><span><b>{{t:v-d1}}</b><small>{{t:v-d1s}}</small></span>{{i:right}}</li><li><i class="va-tile face-tile" style="--t:#0f8ff5">{{t:v-d2i}}</i><span><b>{{t:v-d2}}</b><small><em>{{t:v-d2s}}</em></small></span>{{i:right}}</li><li><i class="va-tile face-tile" style="--t:#8e4ec6">{{t:v-d3i}}</i><span><b>{{t:v-d3}}</b><small>{{t:v-d3s}}</small></span>{{i:right}}</li><li class="va-cap">{{t:v-cards}}</li><li><i class="va-tile bank" style="--t:#2a7d55">{{i:case}}</i><span><b>{{t:v-d4}}</b><small>{{t:v-d4s}}</small></span>{{i:right}}</li><li><i class="va-tile bank" style="--t:#3a4a9f">{{i:plane}}</i><span><b>{{t:v-d5}}</b><small>{{t:v-d5s}}</small></span>{{i:right}}</li></ul>
+      <ul class="va-clip"><li class=on><i class="va-tile flat">{{i:link}}</i><span><b>https://code.example/notes/42</b><small>{{t:v-c0s}}</small></span><span class="va-acts"><button type="button" data-hold aria-label="{{t:v-hold}}" title="{{t:v-hold}}">{{i:tack}}</button><button type="button" data-drop aria-label="{{t:v-drop}}" title="{{t:v-drop}}">{{i:trash}}</button></span></li><li><i class="va-tile flat key">{{i:round}}</i><span><b>••••••••••</b><small>{{t:v-c2s}}</small></span><span class="va-acts"><button type="button" data-hold aria-label="{{t:v-hold}}" title="{{t:v-hold}}">{{i:tack}}</button><button type="button" data-drop aria-label="{{t:v-drop}}" title="{{t:v-drop}}">{{i:trash}}</button></span></li><li><i class="va-tile flat">{{i:lines}}</i><span><b>{{t:v-c1}}</b><small>{{t:v-c1s}}</small></span><span class="va-acts"><button type="button" data-hold aria-label="{{t:v-hold}}" title="{{t:v-hold}}">{{i:tack}}</button><button type="button" data-drop aria-label="{{t:v-drop}}" title="{{t:v-drop}}">{{i:trash}}</button></span></li><li><i class="va-tile plain-tile" style="--t:#4f6bff"></i><span><b>#4F6BFF</b><small>{{t:v-c3s}}</small></span><span class="va-acts"><button type="button" data-hold aria-label="{{t:v-hold}}" title="{{t:v-hold}}">{{i:tack}}</button><button type="button" data-drop aria-label="{{t:v-drop}}" title="{{t:v-drop}}">{{i:trash}}</button></span></li><li><i class="va-tile flat">{{i:lines}}</i><span><b>{{t:v-c4}}</b><small>{{t:v-c4s}}</small></span><span class="va-acts"><button type="button" data-hold aria-label="{{t:v-hold}}" title="{{t:v-hold}}">{{i:tack}}</button><button type="button" data-drop aria-label="{{t:v-drop}}" title="{{t:v-drop}}">{{i:trash}}</button></span></li><li><i class="va-tile flat">{{i:lines}}</i><span><b>{{t:v-c5}}</b><small>{{t:v-c5s}}</small></span><span class="va-acts"><button type="button" data-hold aria-label="{{t:v-hold}}" title="{{t:v-hold}}">{{i:tack}}</button><button type="button" data-drop aria-label="{{t:v-drop}}" title="{{t:v-drop}}">{{i:trash}}</button></span></li></ul>
+      <p class="va-none" hidden>{{t:v-none}}</p>
+      <footer><span class="va-hint va-pass"><kbd>Enter</kbd>{{t:v-h1}}<kbd>Shift+Enter</kbd>{{t:v-h2}}<kbd>Ctrl+Enter</kbd>{{t:v-h3}}</span><span class="va-hint va-docs"><kbd>Enter</kbd>{{t:v-h4}}</span><span class="va-hint va-clip"><kbd>Enter</kbd>{{t:v-h5}}<kbd>Shift+Enter</kbd>{{t:v-h6}}<kbd>Del</kbd>{{t:v-h7}}</span><span class="va-said" role="status"></span><span class="va-lock">{{i:plus}}{{i:lock}}{{t:v-lock}}</span></footer>
     </div>
 </section>
 <div class="twins">
@@ -264,7 +259,7 @@
     <p class="away"><span>{{t:m-away}}</span><button type="button" class="plain" id="home">{{t:m-back}}</button></p>
   </div>
   <div class="under">
-    <div><h2>{{t:m-h}}</h2><p>{{t:m-1}}</p><p class="hot"><kbd>S</kbd><kbd>D</kbd> {{t:m-keys}} <kbd>R</kbd> {{t:m-key-r}}</p></div>
+    <div><h2>{{t:m-h}}</h2><p>{{t:m-1}}</p><p class="hot mouse"><kbd>S</kbd><kbd>D</kbd> {{t:m-keys}} <kbd>R</kbd> {{t:m-key-r}}</p></div>
     <dl><div><dt>{{t:m-f1}}</dt><dd>{{t:m-f1d}}</dd></div><div><dt>{{t:m-f2}}</dt><dd>{{t:m-f2d}}</dd></div><div><dt>{{t:m-f3}}</dt><dd>{{t:m-f3d}}</dd></div></dl>
   </div>
 </section>
@@ -272,17 +267,23 @@
 <section class="shots" id="shot">
   <img class="gem" data-drift="-.12" src="{{t:root}}img/shot.webp" width="560" height="558" alt="">
   <header><h2>{{t:h-h}}</h2><p>{{t:h-1}}</p></header>
-  <div class="desk" id="desk" data-text="{{t:x-text}}" data-copied="{{t:x-copied}}" data-paste="{{t:x-paste}}" data-ready="{{t:x-ready}}" data-saved="{{t:x-saved}}" data-words="{{t:x-wordsdone}}" data-nowords="{{t:x-nowords}}" data-video="{{t:x-video}}" data-hello="{{t:x-hello}}" data-unpin="{{t:x-unpin}}">
-    <img class="desk-img" src="{{t:root}}img/desk-{{t:lang}}.webp" alt="" loading="lazy" draggable="false">
+  <div class="desk" id="desk" data-text="{{t:x-text}}" data-paste="{{t:x-paste}}" data-ready="{{t:x-ready}}" data-saved="{{t:x-saved}}" data-words="{{t:x-wordsdone}}" data-nowords="{{t:x-nowords}}" data-video="{{t:x-video}}" data-hello="{{t:x-hello}}" data-unpin="{{t:x-unpin}}" data-watch="{{t:x-watch}}" data-fix="{{t:x-fix}}" data-longtip="{{t:x-longtip}}">
+    <img class="desk-img" data-src="{{t:root}}img/desk-{{t:lang}}.webp" alt="" loading="lazy" draggable="false">
     <canvas class="desk-ink" aria-hidden="true"></canvas>
-    <button type="button" class="sh-start"><kbd>PrtSc</kbd><span>{{t:h-start}}</span></button>
-    <span class="sh-tag" hidden></span>
-    <div class="sh-bar" hidden>
-      <div><button type="button" data-tool="pen" aria-pressed="false" aria-label="{{t:x-pen}}" title="{{t:x-pen}}">{{i:s-pen}}</button><button type="button" data-tool="rect" aria-pressed="false" aria-label="{{t:x-rect}}" title="{{t:x-rect}}">{{i:s-rect}}</button><button type="button" data-tool="oval" aria-pressed="false" aria-label="{{t:x-oval}}" title="{{t:x-oval}}">{{i:s-oval}}</button><button type="button" data-tool="arrow" aria-pressed="false" aria-label="{{t:x-arrow}}" title="{{t:x-arrow}}">{{i:s-arrow}}</button><button type="button" data-tool="line" aria-pressed="false" aria-label="{{t:x-line}}" title="{{t:x-line}}">{{i:s-line}}</button><button type="button" data-tool="marker" aria-pressed="false" aria-label="{{t:x-marker}}" title="{{t:x-marker}}">{{i:s-marker}}</button><button type="button" data-tool="text" aria-pressed="false" aria-label="{{t:x-text}}" title="{{t:x-text}}">{{i:s-text}}</button><button type="button" data-tool="step" aria-pressed="false" aria-label="{{t:x-step}}" title="{{t:x-step}}"><b>1</b></button><button type="button" data-tool="blur" aria-pressed="false" aria-label="{{t:x-blur}}" title="{{t:x-blur}}">{{i:s-blur}}</button><i></i><button type="button" data-do="undo" aria-label="{{t:x-undo}}" title="{{t:x-undo}}">{{i:s-undo}}</button><button type="button" data-do="redo" aria-label="{{t:x-redo}}" title="{{t:x-redo}}">{{i:s-redo}}</button><i></i><button type="button" data-do="close" aria-label="{{t:x-close}}" title="{{t:x-close}}">{{i:x}}</button><button type="button" data-do="words" aria-label="{{t:x-words}}" title="{{t:x-words}}">{{i:s-words}}</button><button type="button" data-do="pin" aria-label="{{t:x-pin}}" title="{{t:x-pin}}">{{i:s-pin}}</button><button type="button" data-do="rec" aria-label="{{t:x-rec}}" title="{{t:x-rec}}">{{i:s-rec}}</button><button type="button" data-do="save" aria-label="{{t:x-save}}" title="{{t:x-save}}">{{i:s-save}}</button><button type="button" data-do="copy" class="main" aria-label="{{t:x-copy}}" title="{{t:x-copy}}">{{i:copy}}</button></div>
-      <div><button type="button" data-color="#ff453a" aria-pressed="false" aria-label="{{t:x-color}}" style="--c:#ff453a"></button><button type="button" data-color="#ff9f0a" aria-pressed="false" aria-label="{{t:x-color}}" style="--c:#ff9f0a"></button><button type="button" data-color="#ffd60a" aria-pressed="false" aria-label="{{t:x-color}}" style="--c:#ffd60a"></button><button type="button" data-color="#30d158" aria-pressed="false" aria-label="{{t:x-color}}" style="--c:#30d158"></button><button type="button" data-color="#0a84ff" aria-pressed="false" aria-label="{{t:x-color}}" style="--c:#0a84ff"></button><button type="button" data-color="#bf5af2" aria-pressed="false" aria-label="{{t:x-color}}" style="--c:#bf5af2"></button><button type="button" data-color="#ffffff" aria-pressed="false" aria-label="{{t:x-color}}" style="--c:#ffffff"></button><button type="button" data-color="#1c1c1e" aria-pressed="false" aria-label="{{t:x-color}}" style="--c:#1c1c1e"></button><i></i><button type="button" data-size="0" aria-pressed="false" aria-label="{{t:x-size}}"><i style="--d:4px"></i></button><button type="button" data-size="1" aria-pressed="false" aria-label="{{t:x-size}}"><i style="--d:7px"></i></button><button type="button" data-size="2" aria-pressed="false" aria-label="{{t:x-size}}"><i style="--d:11px"></i></button></div>
+    <button type="button" class="sh-start"><kbd>PrtSc</kbd><img src="{{t:root}}img/shot.webp" alt=""><span>{{t:h-start}}</span></button>
+    <span class="sh-size" hidden></span>
+    <div class="sh-bars" hidden>
+      <div class="sh-cap sh-tools"><div class="sh-roll"><button type="button" data-tool="select" data-tip="{{t:x-select}}" data-key="V" aria-label="{{t:x-select}}">{{i:g-select}}</button><button type="button" data-tool="pen" data-tip="{{t:x-pen}}" data-key="P" aria-label="{{t:x-pen}}">{{i:g-pen}}</button><button type="button" data-tool="eraser" data-tip="{{t:x-eraser}}" data-key="E" aria-label="{{t:x-eraser}}">{{i:g-eraser}}</button><button type="button" data-tool="rect" data-tip="{{t:x-rect}}" data-key="R" aria-label="{{t:x-rect}}">{{i:g-rect}}</button><button type="button" data-tool="ellipse" data-tip="{{t:x-ellipse}}" data-key="O" aria-label="{{t:x-ellipse}}">{{i:g-ellipse}}</button><button type="button" data-tool="arrow" data-tip="{{t:x-arrow}}" data-key="A" aria-label="{{t:x-arrow}}">{{i:g-arrow}}</button><button type="button" data-tool="line" data-tip="{{t:x-line}}" data-key="L" aria-label="{{t:x-line}}">{{i:g-line}}</button><button type="button" data-tool="marker" data-tip="{{t:x-marker}}" data-key="M" aria-label="{{t:x-marker}}">{{i:g-marker}}</button><button type="button" data-tool="text" data-tip="{{t:x-text}}" data-key="T" aria-label="{{t:x-text}}">{{i:g-text}}</button><button type="button" data-tool="step" data-tip="{{t:x-step}}" data-key="N" aria-label="{{t:x-step}}">{{i:g-step}}</button><button type="button" data-tool="blur" data-tip="{{t:x-blur}}" data-key="B" aria-label="{{t:x-blur}}">{{i:g-blur}}</button><i></i><button type="button" data-do="undo" data-tip="{{t:x-undo}}" data-key="Ctrl+Z" aria-label="{{t:x-undo}}">{{i:g-undo}}</button><button type="button" data-do="redo" data-tip="{{t:x-redo}}" data-key="Ctrl+Shift+Z" aria-label="{{t:x-redo}}">{{i:g-redo}}</button><i></i><button type="button" data-do="close" data-tip="{{t:x-close}}" data-key="Esc" aria-label="{{t:x-close}}">{{i:g-close}}</button><button type="button" data-do="words" data-tip="{{t:x-words}}" data-key="Ctrl+Shift+C" aria-label="{{t:x-words}}">{{i:g-ocr}}</button><button type="button" data-do="pin" data-tip="{{t:x-pin}}" data-key="Ctrl+P" aria-label="{{t:x-pin}}">{{i:g-pin}}</button><button type="button" class=wide data-do="rec" data-tip="{{t:x-rec}}" data-key="" aria-label="{{t:x-rec}}">{{i:g-record}}</button><button type="button" data-do="long" data-tip="{{t:x-long}}" data-key="" aria-label="{{t:x-long}}">{{i:g-long}}</button><button type="button" data-do="save" data-tip="{{t:x-save}}" data-key="Ctrl+S" aria-label="{{t:x-save}}">{{i:g-save}}</button></div><button type="button" class=tight data-do="rec" data-tip="{{t:x-rec}}" data-key="" aria-label="{{t:x-rec}}">{{i:g-record}}</button><button type="button" class=go data-do="copy" data-tip="{{t:x-copy}}" data-key="Ctrl+C" aria-label="{{t:x-copy}}">{{i:g-copy}}</button></div>
+      <div class="sh-cap sh-props"><div class="sh-roll"><span class="sh-colors"><button type="button" data-color="#ff453a" aria-label="{{t:x-color}}" style="--c:#ff453a"></button><button type="button" data-color="#ff9f0a" aria-label="{{t:x-color}}" style="--c:#ff9f0a"></button><button type="button" data-color="#ffd60a" aria-label="{{t:x-color}}" style="--c:#ffd60a"></button><button type="button" data-color="#30d158" aria-label="{{t:x-color}}" style="--c:#30d158"></button><button type="button" data-color="#0a84ff" aria-label="{{t:x-color}}" style="--c:#0a84ff"></button><button type="button" data-color="#bf5af2" aria-label="{{t:x-color}}" style="--c:#bf5af2"></button><button type="button" data-color="#f5f5f7" aria-label="{{t:x-color}}" style="--c:#f5f5f7"></button><button type="button" data-color="#1c1c1e" aria-label="{{t:x-color}}" style="--c:#1c1c1e"></button><label class="sh-any" data-tip="{{t:x-any}}"><input type="color" aria-label="{{t:x-any}}"></label><button type="button" data-do="drop" data-tip="{{t:x-drop}}" data-key="" aria-label="{{t:x-drop}}">{{i:g-drop}}</button><i></i></span><span class="sh-brush"><em class="sh-tip-of"></em><input type="range" min="0" max="100" aria-label="{{t:x-size}}"></span><span class="sh-seg sizes"><button type="button" data-size="0" aria-label="{{t:x-size}}">{{i:g-dot1}}</button><button type="button" data-size="1" aria-label="{{t:x-size}}">{{i:g-dot2}}</button><button type="button" data-size="2" aria-label="{{t:x-size}}">{{i:g-dot3}}</button></span><small class="sh-px"></small><span class="sh-style"><i></i><span class="sh-seg"><button type="button" data-way="0" aria-label="{{t:x-way0}}" data-tip="{{t:x-way0}}">{{i:g-s-rect0@rect}}{{i:g-s-ellipse0@ellipse}}{{i:g-s-line0@line}}{{i:g-s-blur0@blur}}{{i:g-s-text0@text}}{{i:g-solid@arrow}}</button><button type="button" data-way="1" aria-label="{{t:x-way1}}" data-tip="{{t:x-way1}}">{{i:g-s-rect1@rect}}{{i:g-s-ellipse1@ellipse}}{{i:g-s-line1@line}}{{i:g-s-blur1@blur}}{{i:g-s-text1@text}}{{i:g-open@arrow}}</button></span></span><span class="sh-smooth"><i></i><button type="button" data-do="smooth" data-tip="{{t:x-smooth}}" data-key="" aria-label="{{t:x-smooth}}">{{i:g-smooth}}</button></span></div></div>
     </div>
-    <div class="sh-rec" hidden><i></i><time>0:00</time><span>{{t:x-recording}}</span><button type="button" data-do="stop">{{t:x-stop}}</button></div>
-    <div class="sh-card" role="status" hidden><figure></figure><div><b></b><small></small></div></div>
+    <div class="sh-cap sh-rec" hidden>
+      <div class="sh-wait"><button type="button" data-do="close" data-tip="{{t:x-close}}" data-key="Esc" aria-label="{{t:x-close}}">{{i:g-close}}</button><button type="button" class="sh-area" data-do="area" data-tip="{{t:x-area}}">{{i:g-full}}<span></span></button><i></i><button type="button" data-do="flip" data-of="sound" aria-pressed="true" data-tip="{{t:x-sound}}" aria-label="{{t:x-sound}}">{{i:g-sound}}</button><button type="button" data-do="flip" data-of="mic" aria-pressed="false" data-tip="{{t:x-mic}}" aria-label="{{t:x-mic}}">{{i:g-mic}}</button><button type="button" data-do="flip" data-of="cursor" aria-pressed="true" data-tip="{{t:x-cursor}}" aria-label="{{t:x-cursor}}">{{i:g-cursor}}</button><button type="button" class="sh-pill" data-do="take"><u></u>{{t:x-start}}</button></div>
+      <div class="sh-go" hidden><em></em><time>0:00</time><i></i><button type="button" class="sh-pause" data-do="pause" data-tip="{{t:x-pause}}" aria-label="{{t:x-pause}}"><u></u></button><button type="button" data-do="flip" data-of="sound" aria-pressed="true" data-tip="{{t:x-sound}}" aria-label="{{t:x-sound}}">{{i:g-sound}}</button><button type="button" data-do="flip" data-of="mic" aria-pressed="false" data-tip="{{t:x-mic}}" aria-label="{{t:x-mic}}">{{i:g-mic}}</button><button type="button" data-do="flip" data-of="cursor" aria-pressed="true" data-tip="{{t:x-cursor}}" aria-label="{{t:x-cursor}}">{{i:g-cursor}}</button><button type="button" class="sh-pill stop-pill" data-do="stop"><u></u>{{t:x-stop}}</button></div>
+    </div>
+    <div class="sh-card" role="status" hidden><p class="sh-note"></p><div class="sh-face"><figure></figure>
+      <div class="sh-acts"><button type="button" class="sh-first" data-do="first">{{i:g-pen}}<svg class="g tri" viewBox="0 0 20 20" aria-hidden="true"><path d="M6 4.500 15.500 10 6 15.500Z" fill="currentColor" stroke="none"/></svg><span></span></button><button type="button" class="sh-second" data-do="second">{{i:g-save}}{{t:x-save}}</button><button type="button" class="sh-x" data-do="hide" aria-label="{{t:x-close}}">{{i:g-close}}</button><button type="button" class="sh-p" data-do="cardpin" aria-label="{{t:x-pin}}">{{i:g-pin}}</button></div>
+      <span class="sh-len"><svg class="g" viewBox="0 0 20 20" aria-hidden="true"><path d="M7 5.500 14.500 10 7 14.500Z" fill="currentColor" stroke="none"/></svg><span></span></span></div></div>
+    <div class="sh-tip" hidden></div>
     <svg class="sh-hand" viewBox="0 0 24 32" width="24" height="32" aria-hidden="true"><path d="M1 1v23l5.5-5 4 9 4-1.700-4-8.800h7.500z" fill="#fff" stroke="#15171d" stroke-width="1.500" stroke-linejoin="round"/></svg>
   </div>
   <p class="desk-note">{{t:h-or}}</p>
@@ -293,16 +294,24 @@
 
 <section class="more" id="apps">
   <h2>{{t:a-h}}</h2>
-  <div class="calc">
-    <img src="{{t:root}}img/calc.webp" width="422" height="560" alt="" loading="lazy">
-    <div><h3>{{t:calc}}</h3><p>{{t:c-1}}</p>
-      <div class="sum"><input id="expr" value="{{t:c-e1}}" aria-label="{{t:c-field}}" spellcheck="false" autocomplete="off"><output id="sum" aria-live="polite"></output></div>
+  <div class="ware">
+    <div class="app ca" id="ca">
+      <header><img src="{{t:root}}img/calc.webp" alt=""><b>{{t:calc}}</b><i aria-hidden="true">{{i:function}}</i><button type="button" id="pad" aria-pressed="true" aria-label="{{t:c-pad}}" title="{{t:c-pad}}">{{i:calc}}</button><i aria-hidden="true">{{i:tack}}</i><i aria-hidden="true">{{i:x}}</i></header>
+      <div class="ca-tape" id="tape"><p><span>1500 − 15%</span><b>= {{t:c-t1}}</b></p><p><span>{{t:c-t2}}</span><b>= {{t:c-t2r}}</b></p><p><span>(1200 + 340) / 7</span><b>= 220</b></p></div>
+      <input id="expr" value="{{t:c-e1}}" aria-label="{{t:c-field}}" spellcheck="false" autocomplete="off"><output id="sum" aria-live="polite"></output>
+      <div class="ca-keys"><button type="button" class="clr" data-key="C" aria-label="{{t:c-clear}}">C</button><button type="button" class="clr" data-key="<" aria-label="{{t:c-erase}}">{{i:erase}}</button><button type="button" class=op data-key="%">%</button><button type="button" class=op data-key="÷">÷</button><button type="button" data-key="7">7</button><button type="button" data-key="8">8</button><button type="button" data-key="9">9</button><button type="button" class=op data-key="×">×</button><button type="button" data-key="4">4</button><button type="button" data-key="5">5</button><button type="button" data-key="6">6</button><button type="button" class=op data-key="−">−</button><button type="button" data-key="1">1</button><button type="button" data-key="2">2</button><button type="button" data-key="3">3</button><button type="button" class=op data-key="+">+</button><button type="button" class=op data-key="()">( )</button><button type="button" data-key="0">0</button><button type="button" data-key="{{t:c-point}}">{{t:c-point}}</button><button type="button" class=eq data-key="=">=</button></div>
+    </div>
+    <div class="tell"><h3>{{t:calc}}</h3><p>{{t:c-1}}</p>
       <div class="chips" role="group" aria-label="{{t:c-try}}"><button type="button" data-sum>{{t:c-e1}}</button><button type="button" data-sum>{{t:c-e2}}</button><button type="button" data-sum>{{t:c-e3}}</button></div>
     </div>
   </div>
-  <div class="duo">
-    <div><img src="{{t:root}}img/duet.webp" width="560" height="477" alt="" loading="lazy"><h3>Aether Duet</h3><p>{{t:duet-1}}</p></div>
-    <div><img src="{{t:root}}img/hub.webp" width="541" height="560" alt="" loading="lazy"><h3>Aether Hub</h3><p>{{t:hub-1}}</p></div>
+  <div class="ware back-to-front">
+    <div class="shotpic">{{win-duet}}</div>
+    <div class="tell"><h3>Aether Duet</h3><p>{{t:duet-1}}</p></div>
+  </div>
+  <div class="ware">
+    <div class="shotpic">{{win-hub}}</div>
+    <div class="tell"><h3>Aether Hub</h3><p>{{t:hub-1}}</p></div>
   </div>
 </section>
 
