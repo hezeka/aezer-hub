@@ -8,14 +8,9 @@ English · [Русский](README.ru.md)
 
 A Chromium browser for Windows where every profile is a browser of its own.
 
-<b>The first release is on its way.</b> Nothing to download yet.
-<br>
-<a href="https://hezeka.github.io/aezer-hub/">See Aether on its website</a>
-<!-- release
 <a href="https://github.com/hezeka/aezer-hub/releases/latest/download/AetherSetup.exe"><img src="assets/download-en.webp" height="48" alt="Download Aether"></a>
 <br><br>
-<sub>Free · Windows 10 and 11, 64-bit · about 220 MB · [Before you install](INSTALL.md)</sub>
--->
+<sub>Free · Windows 10 and 11, 64-bit · about 220 MB · [Before you install](INSTALL.md) · [Website](https://hezeka.github.io/aezer-hub/)</sub>
 <br><br>
 
 <picture>
