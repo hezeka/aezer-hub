@@ -4,6 +4,11 @@ English · [Русский](#русский)
 
 ## What’s new
 
+### 0.1.1 · December 31, 2026
+
+- Shows when Vault, Prism or Calculator is running
+- The main profile now has the same name everywhere: “Main”
+
 ### 0.1.0 · December 31, 2026
 
 - First version: every Aether app in one window
@@ -13,6 +18,11 @@ English · [Русский](#русский)
 - Checks every download and won’t install a damaged or tampered file
 
 ## Русский
+
+### 0.1.1 · 31 декабря 2026
+
+- Видно, что Vault, Призма или Калькулятор сейчас работают
+- Главный профиль везде называется одинаково: «Основной»
 
 ### 0.1.0 · 31 декабря 2026
 

@@ -4,6 +4,10 @@ English · [Русский](#русский)
 
 ## What’s new
 
+### 0.4.1 · December 31, 2026
+
+- If Windows is missing WebView2, Duet says so and opens the Microsoft page
+
 ### 0.4.0 · December 31, 2026
 
 - First public release: translates whole conversations and remembers the context
@@ -12,6 +16,10 @@ English · [Русский](#русский)
 - Works with your own AI provider key and shows what you spend
 
 ## Русский
+
+### 0.4.1 · 31 декабря 2026
+
+- Если в Windows не хватает WebView2, Duet объясняет это и открывает страницу Microsoft
 
 ### 0.4.0 · 31 декабря 2026
 

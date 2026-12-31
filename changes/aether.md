@@ -4,6 +4,14 @@ English · [Русский](#русский)
 
 ## What’s new
 
+### 159.0.8154.1003 · December 31, 2026
+
+- A calmer first start: Windows Settings no longer opens on top of the browser
+- Setup is easier to get through: you can see what to skip and what’s left
+- A new profile starts with the same search engine as yours
+- The “Make Aether your default browser” window no longer pops up at startup
+- Messages and the task manager now carry the Aether mark
+
 ### 159.0.8154.1002 · December 31, 2026
 
 - First public release: built on Chromium 159, with Chrome Web Store extensions
@@ -14,6 +22,14 @@ English · [Русский](#русский)
 - Make the new tab page yours: sites, weather, background, big colorful tiles
 
 ## Русский
+
+### 159.0.8154.1003 · 31 декабря 2026
+
+- Первый запуск спокойнее: Параметры Windows больше не открываются поверх браузера
+- Настройку легче пройти: видно, какие шаги можно пропустить и что осталось
+- Новый профиль сразу ищет в той же системе, что и ваш
+- Окно «Сделать браузером по умолчанию» больше не появляется при запуске
+- На плашках и в диспетчере задач — знак Aether
 
 ### 159.0.8154.1002 · 31 декабря 2026
 

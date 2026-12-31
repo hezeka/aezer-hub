@@ -38,7 +38,7 @@ Get-FileHash .\AetherSetup.exe
 - **Aether Vault** запускается вместе с Windows, показывает значок рядом с часами и хранит историю буфера обмена. Она открывается по Win + V вместо журнала Windows. Всё это выключается в настройках Vault.
 - **Aether Shot**, если не снять с него галочку в установщике, тоже запускается вместе с Windows и отвечает на клавишу PrtSc. И то и другое меняется в его настройках.
 
-Aether Duet нужен компонент Windows под названием WebView2. В Windows 11 он есть, в Windows 10 обычно приходит с обновлениями. Если Duet при запуске пишет «Could not find the WebView2 Runtime», поставьте его [с сайта Microsoft](https://developer.microsoft.com/microsoft-edge/webview2/).
+Aether Duet нужен компонент Windows под названием WebView2. В Windows 11 он есть, в Windows 10 обычно приходит с обновлениями. Если его нет, Duet скажет об этом сам и предложит открыть страницу, где его взять, — [сайт Microsoft](https://developer.microsoft.com/microsoft-edge/webview2/).
 
 ## Обновления
 
