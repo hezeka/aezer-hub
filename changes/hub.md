@@ -4,6 +4,11 @@ English · [Русский](#русский)
 
 ## What’s new
 
+### 0.1.2 · January 2, 2027
+
+- Clearer wording for installing and updating
+- Restarting into a new version of Aether now works offline
+
 ### 0.1.1 · December 31, 2026
 
 - Shows when Vault, Prism or Calculator is running
@@ -18,6 +23,11 @@ English · [Русский](#русский)
 - Checks every download and won’t install a damaged or tampered file
 
 ## Русский
+
+### 0.1.2 · 2 января 2027
+
+- Об установке и обновлении сказано понятнее
+- Перезапуск ради новой версии Aether работает и без интернета
 
 ### 0.1.1 · 31 декабря 2026
 

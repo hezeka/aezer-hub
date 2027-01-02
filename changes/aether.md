@@ -4,6 +4,11 @@ English · [Русский](#русский)
 
 ## What’s new
 
+### 159.0.8154.1004 · January 2, 2027
+
+- The installer no longer gets stuck at 99% when Shot or Duet was open
+- Clearer wording in the installer
+
 ### 159.0.8154.1003 · December 31, 2026
 
 - A calmer first start: Windows Settings no longer opens on top of the browser
@@ -22,6 +27,11 @@ English · [Русский](#русский)
 - Make the new tab page yours: sites, weather, background, big colorful tiles
 
 ## Русский
+
+### 159.0.8154.1004 · 2 января 2027
+
+- Установщик больше не застывает на 99 %, если были открыты Shot или Duet
+- Слова в установщике стали проще и понятнее
 
 ### 159.0.8154.1003 · 31 декабря 2026
 
